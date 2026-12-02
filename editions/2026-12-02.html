@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Wednesday, December 2, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:165px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.third{grid-column:span 4}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.players{font-size:12px !important;color:var(--muted) !important}.players strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}.sources span{font:500 10px/1.5 "DM Mono",monospace;text-transform:uppercase;color:var(--muted)}
+    .also-list{list-style:none;padding:0;margin:0;display:grid;gap:0}.also-list li{padding:18px 0;border-top:1px solid var(--line);font:500 14px/1.56 "Libre Franklin",sans-serif;color:var(--copy)}.also-list li:first-child{border-top:1px solid var(--ink)}.also-list strong{color:var(--ink);font-family:"Newsreader",serif;font-size:18px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.note-box a{font-weight:650}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.hero h1{font-size:clamp(40px,12vw,62px)}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.third,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Wednesday, December 2, 2026</div>
+      <div class="range">Covering Tuesday, December 1, 2026, plus late-breaking items from November 30 – December 2, 2026</div>
+    </div>
+
+    <div class="wrap hero" id="lead">
+      <h1>A huge December 1: open weights, sworn testimony, and a <em>$45B cash burn</em></h1>
+      <div><p class="dek">Amazon launched its first open-weights frontier model, Nvidia’s CEO admitted under oath that chips were diverted to China, OpenAI’s cash burn hit $45B, Anthropic sued the Pentagon, and OpenAI’s newest models swept the UK’s hardest cyber range.</p></div>
+    </div>
+
+    <div class="wrap editor-note"><strong>Editor’s note</strong>Several of today’s figures rest on unnamed or single sources and are flagged inline — OpenAI’s $45B cash-burn projection comes via The Information, the AISI cyber-range result came with safeguards disabled and a design flaw in the models’ favor, and Soket AI’s funding figures are single-sourced. The Anthropic–Pentagon dispute itself dates to February–March 2026; December 1 is when the designation took effect and the lawsuit landed. All caveats are recapped at the bottom of this edition.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#amazon-ergo">Amazon launches Ergo, its first open-weights frontier model</a></li>
+        <li><span class="num">02</span><a href="#nvidia-huang-china">Nvidia CEO Jensen Huang admits under oath that Nvidia chips were diverted to China</a></li>
+        <li><span class="num">03</span><a href="#openai-cash-burn">OpenAI’s 2026 cash burn hits $45B — 80% over plan — as its $20B raise struggles</a></li>
+        <li><span class="num">04</span><a href="#anthropic-pentagon-suit">Anthropic sues the Pentagon as its “supply-chain risk” designation takes effect</a></li>
+        <li><span class="num">05</span><a href="#gpt6-astra-cyber-range">GPT-6 Astra models crack the UK AI Security Institute’s hardest cyber range in every run</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="safety" aria-pressed="false">Safety &amp; Policy</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Model Releases</button>
+        <button class="filter" data-filter="company" aria-pressed="false">Company News</button>
+        <button class="filter" data-filter="products" aria-pressed="false">Products</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <!-- MODEL RELEASES -->
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">01 / MODEL RELEASES</div><h2>Amazon goes open; Nvidia looks to orbit</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="amazon-ergo" data-cat="models">
+          <div class="meta"><span class="tag">#1 · Model Releases · Amazon / AWS</span><span>Tue, Dec 1, 2026</span></div>
+          <h3>Amazon launches Ergo, its first open-weights frontier model</h3>
+          <p>AWS unveiled <strong>Ergo, a 1.1-trillion-parameter mixture-of-experts model (55B active per token) with a 1M-token context window</strong>, built for agentic coding and enterprise workflows — Amazon’s first major open-weights frontier model. Weights are published on Hugging Face under an open-weights licence, and it is also available on Amazon Bedrock at $1 per million input tokens / $3 per million output tokens. Alongside Ergo, AWS announced Trainium3SR, Bedrock Gateway in gated preview, and AWS Greenlight.</p>
+          <p><strong>Why it matters:</strong> Amazon’s most direct challenge yet to the closed frontier labs — the open-weights release plus aggressive pricing puts immediate pressure on the coding-agent market.</p>
+          <p class="players"><strong>Key companies:</strong> Amazon / AWS; Hugging Face.</p>
+          <div class="sources"><a href="http://softwr.com/news/amazon-ergo-open-weights-model-launch-2026" target="_blank" rel="noopener">Softwr ↗</a></div>
+        </article>
+
+        <article class="story side" id="nvidia-nemotron-kyber" data-cat="models">
+          <div class="meta"><span class="tag">#6 · Model Releases / Infrastructure · Nvidia / SpaceX</span><span>Tue, Dec 1, 2026 · GTC Washington</span></div>
+          <h3>Nvidia unveils Nemotron 4 and Kyber Galaxy orbital data centers with SpaceX</h3>
+          <p>At GTC Washington, Nvidia unveiled the <strong>Nemotron 4 open-model family for coding and knowledge-work agents — but the flagship Nemotron 4 Super is not due until early 2027</strong>; the nearer-term release is Nemotron 3.5 Decision, an 8B-parameter decision-only model planned for mid-December. Nvidia also announced Model Risk Bench, an open safety-evaluation suite, and a multiyear collaboration with Cerebras. In the show’s flashiest announcement, Nvidia and SpaceX unveiled <strong>Kyber Galaxy, a space-qualified Vera Rubin NVL72 system for orbital data centers</strong>, to fly on SpaceX’s solar-powered Starmind satellites, with first flights reported for 2027.</p>
+          <p><strong>Why it matters:</strong> Nvidia is pairing its open-model push with an orbital-computing bet — though the flagship model itself is still months away.</p>
+          <p class="players"><strong>Key companies:</strong> Nvidia; SpaceX; Cerebras.</p>
+          <div class="sources"><a href="https://www.techtimes.com/articles/331999/20261202/nvidia-unveils-nemotron-4-open-models-super-due-early-2027-ai-decision-model-due-december.htm" target="_blank" rel="noopener">TechTimes ↗</a><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex" target="_blank" rel="noopener">NVIDIA Newsroom ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- POLICY & SAFETY -->
+    <section class="wrap section" data-section="safety">
+      <div class="section-head"><div class="section-no">02 / POLICY &amp; SAFETY</div><h2>Chips, courts, and a data auction</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="nvidia-huang-china" data-cat="safety">
+          <div class="meta"><span class="tag">#2 · Policy / Chips · Nvidia</span><span>Tue, Dec 1, 2026</span></div>
+          <h3>Nvidia CEO Jensen Huang admits under oath that Nvidia chips were diverted to China</h3>
+          <p>In more than 11 hours of closed-door, transcribed questioning by the House Foreign Affairs Committee, <strong>Huang admitted under oath that some Nvidia chips had been diverted to China — reversing years of public denials that there was any evidence of smuggling</strong>. It was his first appearance before lawmakers since his November 12 resignation and November 23 reinstatement. A New York Times investigation published the same day found nearly 400 servers containing advanced Nvidia chips at companies in Inner Mongolia, Shanghai and Anhui. Huang maintained Nvidia broke no rules. Nasdaq futures fell ~1% on the news. He is due to testify publicly before a Senate panel on Thursday, December 3.</p>
+          <p><strong>Why it matters:</strong> the sworn admission undercuts years of “no evidence of diversion” messaging and puts export-control enforcement — and Nvidia itself — under a harsher spotlight ahead of Thursday’s public hearing.</p>
+          <p class="players"><strong>Key people/companies:</strong> Nvidia (Jensen Huang); House Foreign Affairs Committee.</p>
+          <div class="sources"><a href="https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        </article>
+
+        <article class="story full" id="anthropic-pentagon-suit" data-cat="safety">
+          <div class="meta"><span class="tag">#4 · Policy / Safety · Anthropic</span><span>Tue, Dec 1, 2026</span><span class="caveat">Dispute dates to Feb–Mar 2026</span></div>
+          <h3>Anthropic sues the Pentagon as its “supply-chain risk” designation takes effect</h3>
+          <p>The Pentagon’s designation of Anthropic as a <strong>“supply chain risk” — which limits its work with military contractors — took effect after negotiations collapsed, and Anthropic sued the DoD and other federal agencies</strong>, seeking a temporary restraining order to keep serving military partners. The dispute centers on Anthropic’s refusal to lift restrictions on Claude barring mass domestic surveillance and fully autonomous lethal weapons. Hours later, more than 30 OpenAI and Google researchers — including DeepMind chief scientist Jeff Dean — filed an amicus brief arguing the blacklisting chills professional debate. Anthropic says the designation could cost it billions in revenue.</p>
+          <p><strong>Why it matters:</strong> a frontier lab is now litigating against its own government over where the red lines on military AI use sit — with researchers from rival labs backing it in court.</p>
+          <p class="players"><strong>Key people/companies:</strong> Anthropic; US Department of Defense; Jeff Dean (Google DeepMind).</p>
+          <div class="sources"><a href="https://www.bitdoze.com/news/2026-12-02/" target="_blank" rel="noopener">Bitdoze ↗</a></div>
+        </article>
+
+        <article class="story half" id="cisa-hacking-agents" data-cat="safety">
+          <div class="meta"><span class="tag">#7 · Safety / Security · CISA / FBI</span><span>Mon, Nov 30, 2026 alert</span></div>
+          <h3>CISA warns AI hacking agents have hit “numerous” US agencies</h3>
+          <p>CISA warned that attackers are using <strong>“agentic offensive frameworks” — LLM-driven tools that automate stages of a cyberattack</strong> — against federal civilian agencies, state/local/tribal governments and critical infrastructure, and said it has “observed and responded to numerous incidents” as of November 2026. The five named frameworks are ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. CISA stresses the tools don’t change attacker tactics — they multiply speed and scale. CISA declined to say how many agencies were affected, and it has not tied specific breaches to specific frameworks.</p>
+          <p><strong>Why it matters:</strong> the first federal warning that AI-automated attack tooling is already being used against US government targets at scale.</p>
+          <p class="players"><strong>Key agencies:</strong> CISA; FBI.</p>
+          <div class="sources"><a href="https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/" target="_blank" rel="noopener">SecurityWeek ↗</a></div>
+        </article>
+
+        <article class="story half" id="character-ai-auction" data-cat="safety">
+          <div class="meta"><span class="tag">#8 · Policy / Privacy · Character.AI</span><span>Tue, Dec 1, 2026</span><span class="caveat">Hearing dates differ across sources</span></div>
+          <h3>Bankrupt Character.AI’s user chats go to auction; 42 attorneys general object</h3>
+          <p>Character.AI — once valued above $1 billion — held its bankruptcy auction on December 1, with the <strong>proposed sale of data from 21 million US accounts, including private conversations, IP addresses, location metadata and internal risk scores, for $10 million</strong> to Smirks and Pangs Acquisition LLC, a Delaware shell incorporated one day before its bid was selected. About 2.1 million of the accounts are registered to teens. A bipartisan coalition of 42 state attorneys general objected, arguing the buyer would not have to honor Character.AI’s privacy policy or deletion requests. A separate $20 million Disney offer would license part of the technology without user data. No auction result had been filed as of December 2.</p>
+          <p><strong>Why it matters:</strong> the case is becoming a test of whether intimate chatbot conversations are a sellable bankruptcy asset — and whether privacy promises survive a sale.</p>
+          <p class="players"><strong>Key companies:</strong> Character.AI; Smirks and Pangs Acquisition LLC; Disney.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        </article>
+
+        <article class="story full" id="frontier-slows-itself" data-cat="safety">
+          <div class="meta"><span class="tag">#9 · Policy / Safety · Anthropic / OpenAI</span><span>Mon, Nov 30, 2026</span></div>
+          <h3>Anthropic pauses its next model; OpenAI answers with a shared-limits essay — the frontier slows itself</h3>
+          <p>Anthropic CEO Dario Amodei announced the company is <strong>delaying pretraining of its next frontier model by at least six weeks</strong> to improve weight security and alignment, and published “We Must Pace the Frontier, Part 2,” proposing five principles for frontier-AI legislation. Hours later, OpenAI published “People must remain in control of the future,” signed by Sam Altman and Greg Brockman, proposing evolving limits on how far superintelligence may exceed human intelligence — and disclosing that OpenAI itself paused training and evaluation of its most capable models in September for safety work. Google said nothing and shipped: Gemini 4 Neon usage jumped 124% in a day on OpenRouter. The essays carry no enforcement mechanism, but two of the three frontier labs publicly arguing for brakes is a notable shift.</p>
+          <p><strong>Why it matters:</strong> the frontier’s two loudest labs spent the same day arguing for limits on their own race — voluntarily, for now.</p>
+          <p class="players"><strong>Key people/companies:</strong> Anthropic (Dario Amodei); OpenAI (Sam Altman; Greg Brockman); Google.</p>
+          <div class="sources"><a href="https://theaicontroller.substack.com/p/ai-daily-5-the-week-the-frontier" target="_blank" rel="noopener">The AI Controller ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FUNDING & BUSINESS -->
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">03 / FUNDING &amp; BUSINESS</div><h2>A $45B burn, and money still flowing in</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="openai-cash-burn" data-cat="funding">
+          <div class="meta"><span class="tag">#3 · Funding / Business · OpenAI</span><span>Tue, Dec 1, 2026</span><span class="caveat">Unnamed sources — OpenAI has not commented</span></div>
+          <h3>OpenAI’s 2026 cash burn hits $45B — 80% over plan — as its $20B raise struggles</h3>
+          <p>OpenAI is on track to <strong>burn $45 billion in cash in 2026, roughly 80% above the $25 billion it projected to investors in February</strong>, with another $40 billion projected for 2027, according to The Information. Revenue is forecast at $35 billion for 2026 and is expected to roughly triple to $105 billion in 2027 — but the burn underscores how compute and infrastructure costs are outpacing even steep revenue growth. Separately, the Financial Times reported OpenAI cut its funding-round target from $30 billion to $20 billion at a $1.25 trillion pre-money valuation.</p>
+          <p><strong>Why it matters:</strong> even triple-digit revenue growth isn’t closing the gap — OpenAI’s financing needs are growing faster than its business.</p>
+          <p class="players"><strong>Key companies:</strong> OpenAI; The Information; Financial Times.</p>
+          <div class="sources"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/" target="_blank" rel="noopener">PYMNTS ↗</a></div>
+        </article>
+
+        <article class="story full" id="funding-roundup" data-cat="funding">
+          <div class="meta"><span class="tag">#12 · Funding · Roundup</span><span>Dec 1–2, 2026</span><span class="caveat">Soket AI figures single-sourced</span></div>
+          <h3>Funding roundup: Augment $100M, Kernel $60M, Soket AI $27M, Eon $250M</h3>
+          <p><strong>Augment</strong> raised a $100M Series B for its agentic AI platform for supply-chain workflows. <strong>Kernel</strong> raised $60M (led by Lightspeed; $600M valuation) for browser infrastructure that lets AI agents make payments. <strong>Soket AI</strong> of Bengaluru raised a $27M seed — mostly (~$21M) Indian government support via the IndiaAI Mission — alongside its open-weight Eka-1 model for 22 Indian languages. <strong>Eon</strong> closed a $250M Series E+ at a $7B valuation. Seattle’s <strong>Talus Bio</strong> raised $14M for AI drug discovery, and <strong>Narrative</strong> exited stealth with $30M for AI compliance.</p>
+          <p><strong>Why it matters:</strong> agent infrastructure — supply chains, payments, compliance — is where the week’s venture money concentrated.</p>
+          <p class="players"><strong>Key companies:</strong> Augment; Kernel; Soket AI; Eon; Talus Bio; Narrative.</p>
+          <div class="sources"><a href="https://www.thesaasnews.com/news/augment-raises-100m-series-b/" target="_blank" rel="noopener">The SaaS News ↗</a><a href="https://www.pymnts.com/news/artificial-intelligence/2026/kernel-raises-60-million-to-help-ai-agents-make-payments/" target="_blank" rel="noopener">PYMNTS ↗</a><a href="https://www.techupsider.com/articles/soket-ai-27m-seed-round-government-backed" target="_blank" rel="noopener">Tech UpSider ↗</a><a href="https://www.fathom.news/ai-funding-tracker/" target="_blank" rel="noopener">Fathom ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">04 / RESEARCH</div><h2>A cyber range falls; a cell model opens up</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="gpt6-astra-cyber-range" data-cat="research safety">
+          <div class="meta"><span class="tag">#5 · Research / Safety · OpenAI / UK AISI</span><span>Tue, Dec 1, 2026</span><span class="caveat">Safeguards off · No live defenders · Range design flaw</span></div>
+          <h3>GPT-6 Astra models crack the UK AI Security Institute’s hardest cyber range in every run</h3>
+          <p>The UK AI Security Institute reported that OpenAI’s <strong>GPT-6.2 Astra solved its hardest cyber range, “Zero Energy,” in all 12 runs, and GPT-6 Astra in all 11 completed runs — while the older GPT-5.6 Sol failed every attempt</strong>. The models, starting with no credentials, autonomously found their own way to domain-admin control; GPT-6.2 Astra’s median solve took 15.4 hours at about $168 in tokens. AISI had predicted no 2026 model would solve the range. AISI estimates open-weight models will reach comparable cyber capability during 2027.</p>
+          <p><strong>Why it matters:</strong> a step-change in autonomous offensive capability — though the caveats below mean it is not proof the models could compromise a defended real-world network.</p>
+          <p class="players"><strong>Key companies:</strong> OpenAI; UK AI Security Institute (AISI).</p>
+          <div class="sources"><a href="https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/" target="_blank" rel="noopener">Help Net Security ↗</a></div>
+        </article>
+
+        <article class="story full" id="deepmind-cellgemma" data-cat="research">
+          <div class="meta"><span class="tag">#11 · Research · Google DeepMind</span><span>Tue, Dec 1, 2026</span></div>
+          <h3>Google DeepMind releases CellGemma, an open model for cell drug response</h3>
+          <p>DeepMind released <strong>CellGemma, an Apache 2.0 open model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits</strong>. It is designed to run on a single workstation GPU, putting cancer-research-grade cell-response modeling within reach of ordinary labs rather than only large pharma.</p>
+          <p><strong>Why it matters:</strong> open weights plus modest hardware requirements could widen who gets to run serious drug-response modeling.</p>
+          <p class="players"><strong>Key companies:</strong> Google DeepMind.</p>
+          <div class="sources"><a href="https://www.marktechpost.com/category/technology/artificial-intelligence/applications/" target="_blank" rel="noopener">MarkTechPost ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="wrap section" data-section="products">
+      <div class="section-head"><div class="section-no">05 / PRODUCTS</div><h2>Apple pays for its answers</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="apple-siri-publishers" data-cat="products">
+          <div class="meta"><span class="tag">#10 · Products · Apple</span><span>Mon, Nov 30, 2026</span></div>
+          <h3>Apple signs 21 news publishers to feed Siri AI answers, with source links</h3>
+          <p>Apple announced commercial partnerships with <strong>21 named news publisher groups so their current and archived reporting feeds Siri AI answers, each answer linking to its sources</strong>. Partners include AP, BBC, CNN, The Atlantic, Axios, The Guardian, The Washington Post, Condé Nast and USA TODAY Co. Publishers are reportedly paid from a revenue pool based on usage (per The Information; terms undisclosed). Siri AI remains in beta, requiring iOS 27.2 or later and an Apple Intelligence device.</p>
+          <p><strong>Why it matters:</strong> a notable contrast to the scraping fights of other AI labs — Apple is paying for licensed news to ground its assistant’s answers.</p>
+          <p class="players"><strong>Key companies:</strong> Apple; AP; BBC; CNN; The Atlantic; Axios; The Guardian; The Washington Post; Condé Nast; USA TODAY Co.</p>
+          <div class="sources"><a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" target="_blank" rel="noopener">Apple Newsroom ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ALSO NOTED -->
+    <section class="wrap section" data-section="also">
+      <div class="section-head"><div class="section-no">06 / ALSO NOTED</div><h2>Brief mentions</h2></div>
+      <ul class="also-list">
+        <li><strong>Google reverses its AI-training policy.</strong> Search history no longer implies consent to train. (Nov 30, 2026)</li>
+        <li><strong>OpenAI puts GPT-6 Cyber on Amazon Bedrock</strong> behind Daybreak vetting, with $25M in credits. (Dec 1, 2026)</li>
+        <li><strong>EU AI Act Article 50(2) content-marking deadline</strong> arrives. (Dec 2, 2026)</li>
+        <li><strong>Ai2 releases DR Tulu 2,</strong> a 4B-parameter open deep-research agent. (Dec 1, 2026)</li>
+        <li><strong>Mistral releases Multimodal Embed (Clipstral),</strong> a 1.24B open-weight embedding model. (Nov 30, 2026)</li>
+        <li><strong>Nvidia creates a chief compliance officer role</strong> and will require non-US neocloud customers to run monitoring software. (Nov 30, 2026)</li>
+        <li><strong>Toyota launches a robotics division</strong> (Jan 1, 2027), planning ~400,000 robots by 2040.</li>
+        <li><strong>Microsoft Freehand.</strong> <span class="caveat">Single-sourced</span> Flagged as such — no further detail verified.</li>
+        <li><strong>Amazon Quick Docs/Sheets/Slides</strong> — AI-native office tools under AWS Quick. (Dec 1, 2026)</li>
+      </ul>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>Caveats &amp; single-source flags</h3>
+        <ul>
+          <li>Coverage window: Tuesday, December 1, 2026, plus late-breaking items from November 30 – December 2, 2026.</li>
+          <li><strong>OpenAI cash burn (#3):</strong> the $45B / $40B burn and revenue figures are attributed to unnamed sources via The Information; OpenAI has not published them and did not comment. The $20B raise target and $1.25T valuation are per the Financial Times.</li>
+          <li><strong>Anthropic–Pentagon suit (#4):</strong> the underlying dispute dates to February–March 2026; Dec 1 is the designation taking effect plus the court challenge, not the origin of the fight.</li>
+          <li><strong>GPT-6 Astra cyber range (#5):</strong> safeguards were disabled, there was no live security team responding, and a design flaw gave the models more starting access than intended — not proof the models could compromise a defended real-world network.</li>
+          <li><strong>Character.AI auction (#8):</strong> sale-hearing dates differ across sources (Dec 3–4 vs Dec 7–8); the Dec 7–8 date comes from a Nov 30 court notice. No auction result had been filed as of Dec 2.</li>
+          <li><strong>Soket AI (#12) — SINGLE-SOURCED:</strong> funding figures come from TechCrunch via its CEO, with only ~$152K in cash received so far.</li>
+          <li><strong>Microsoft Freehand (Also Noted) — SINGLE-SOURCED:</strong> flagged as such; no further detail verified.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are unverified, single-sourced, or still unconfirmed — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition compiled Dec 2, 2026 from the sources linked above; single-sourced items are flagged.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 2, 2026.<br>12 stories + Also Noted.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

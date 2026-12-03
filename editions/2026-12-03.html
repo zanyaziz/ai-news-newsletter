@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Thursday, December 3, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:165px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.players{font-size:12px !important;color:var(--muted) !important}.players strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .also-list{list-style:none;padding:0;margin:0}.also-list li{padding:18px 0;border-top:1px solid var(--line);font:500 14px/1.56 "Libre Franklin",sans-serif;color:var(--copy)}.also-list li:first-child{border-top:1px solid var(--ink)}.also-list strong{color:var(--ink);font-family:"Newsreader",serif;font-size:18px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Thursday, December 3, 2026</div>
+      <div class="range">Covering Wednesday, December 2, 2026, plus significant late-breaking items from December 1–3, 2026</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>A record seed, real-time voices, and agents for everyone: a <em>busy Dec 2</em></h1>
+      <div><p class="dek">A record $1.2B seed round for Jeff Dean's AI-for-science startup, Google's real-time Gemini 4 Live models, and ChatGPT Dots reaching Plus users worldwide headline a busy Dec 2.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>Editor’s note</strong>Several figures in this edition are vendor-reported and flagged inline — Google's Gemini 4 Live latency claims have no independent reproduction yet, Amazon's Ergo benchmarks are its own, Ai2's MolmoWeb 2 lead was graded by an OpenAI model that also supplied its training rewards, and Z.ai's GLM-5.4 is single-sourced from a release tracker. Anthropic's quantum-cryptography papers are not peer-reviewed. All caveats are recapped at the bottom.</div>
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#discovery-loop">Jeff Dean's Discovery Loop raises a $1.2B seed round</a></li>
+        <li><span class="num">02</span><a href="#gemini-4-live">Google launches Gemini 4 Live and Gemini 4 Live Translate</a></li>
+        <li><span class="num">03</span><a href="#chatgpt-dots">OpenAI brings ChatGPT Dots to Plus worldwide — and into Europe</a></li>
+        <li><span class="num">04</span><a href="#anthropic-delay">Anthropic delays its next model's pretraining by at least six weeks</a></li>
+        <li><span class="num">05</span><a href="#aws-claude-onprem">AWS brings Anthropic's Claude on-premises for the first time</a></li>
+      </ol>
+    </section>
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="safety" aria-pressed="false">Safety &amp; Policy</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Model Releases</button>
+        <button class="filter" data-filter="company" aria-pressed="false">Company News</button>
+        <button class="filter" data-filter="products" aria-pressed="false">Products</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">01 / FUNDING</div><h2>Investors bet on automating research itself</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="discovery-loop" data-cat="funding">
+          <div class="meta"><span class="tag">#1 · Funding · Discovery Loop</span><span>Wed, Dec 2, 2026</span></div>
+          <h3>Jeff Dean's Discovery Loop raises a $1.2B seed round — one of the largest seed rounds ever</h3>
+          <p>Discovery Loop, the AI-for-science startup founded in August 2026 by former Google chief scientist <strong>Jeff Dean with Sanjay Ghemawat, Quoc Le and Oriol Vinyals, closed an oversubscribed $1.2 billion seed round</strong> led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet participating. The four-month-old, 43-person public benefit company aims to automate the experimental loop of scientific and engineering research. No valuation was disclosed.</p>
+          <p><strong>Why it matters:</strong> a seed round rivaling mega-rounds signals investors' conviction that automating research itself is the next frontier-lab race.</p>
+          <p class="players"><strong>Key people/companies:</strong> Jeff Dean; Sanjay Ghemawat; Quoc Le; Oriol Vinyals; Radical Ventures; Khosla Ventures.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        </article>
+        <article class="story side" id="ora-stealth" data-cat="funding">
+          <div class="meta"><span class="tag">#9 · Funding · Ora</span><span>Wed, Dec 2, 2026</span></div>
+          <h3>Ora emerges from stealth with $75M to rebuild the web for AI agents</h3>
+          <p>Ora, a six-month-old San Francisco startup, emerged from stealth with <strong>$75 million across a $25M seed (Sequoia, Index Ventures) and a $50M Series A (Bessemer), at a $435M valuation</strong>, to build infrastructure that makes websites usable by AI agents without rebuilding them. Its pitch: agents on human-designed sites burn ~45× more tokens (Ora's internal research), and agent traffic could exceed human traffic 1,000× within five years. Ora works with Google, Anthropic and OpenAI on agent research and co-maintains the open AgentReady standard.</p>
+          <p><strong>Why it matters:</strong> if agent traffic really dwarfs human traffic, the web's plumbing — not just its models — becomes a major investment category.</p>
+          <p class="players"><strong>Key companies:</strong> Ora; Sequoia; Index Ventures; Bessemer.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODEL RELEASES</div><h2>Real-time voice, open weights, and a new flagship from Z.ai</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="gemini-4-live" data-cat="models">
+          <div class="meta"><span class="tag">#2 · Model Releases · Google</span><span>Wed, Dec 2, 2026</span><span class="caveat">Google-reported figures</span></div>
+          <h3>Google launches Gemini 4 Live and Gemini 4 Live Translate</h3>
+          <p>Google unveiled two real-time audio models: <strong>Gemini 4 Live, which cuts time to first spoken audio to 0.39 seconds (over 3× faster than Gemini 3.8 Live)</strong> and adds proactive video and custom voice replication, and <strong>Gemini 4 Live Translate, which halves live-translation start time to under two seconds across 70+ languages</strong> with improved accuracy. Both roll out across the Gemini app, Search Live, Google Translate, Google Meet, AI Studio and the Gemini Live API, and will power Google's intelligent eyewear launching Dec 10. Google claims the models are priced at about one-fifth of OpenAI's comparable real-time voice offering.</p>
+          <p><strong>Why it matters:</strong> sub-half-second voice latency at a fifth of the rival price would reset expectations for voice agents — if the Google-reported numbers hold up independently.</p>
+          <p class="players"><strong>Key companies:</strong> Google.</p>
+          <div class="sources"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Google Blog ↗</a></div>
+        </article>
+        <article class="story half" id="amazon-ergo" data-cat="models">
+          <div class="meta"><span class="tag">#6 · Model Releases · Amazon / AWS</span><span>Mon, Dec 1, 2026 · re:Invent</span><span class="caveat">Amazon's own benchmarks</span></div>
+          <h3>Amazon launches Ergo, a 1.1T-parameter open-weight coding model</h3>
+          <p>Amazon unveiled <strong>Ergo-1.0 at AWS re:Invent, its first internally built open-weight flagship: a 1.1-trillion-parameter mixture-of-experts model (55B active per token, 256 experts) with a 1M-token context</strong>, built by Amazon Frontier Model Research for software engineering and long-running agentic work. Weights are downloadable (Hugging Face, under the Amazon Ergo Open-Weights License) and it's on Bedrock at $1/$3 per million input/output tokens, running on Trainium3 chips with claimed speeds up to 2,200 tokens/sec in Turbo mode. Notably, Amazon's own benchmark chart shows Moonshot's Kimi K3.1 Pro beating Ergo on several coding tests.</p>
+          <p><strong>Why it matters:</strong> Amazon is now a direct open-weights competitor — and unusually candid about where a rival still leads.</p>
+          <p class="players"><strong>Key companies:</strong> Amazon / AWS; Hugging Face; Moonshot.</p>
+          <div class="sources"><a href="https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting/" target="_blank" rel="noopener">TechRepublic ↗</a></div>
+        </article>
+        <article class="story half" id="glm-54" data-cat="models">
+          <div class="meta"><span class="tag">#12 · Model Releases · Z.ai</span><span>Wed, Dec 2, 2026</span><span class="caveat">Single-sourced</span></div>
+          <h3>Z.ai launches GLM-5.4, its new flagship coding model, on Mistral Cloud day zero</h3>
+          <p>Z.ai released <strong>GLM-5.4, its latest flagship coding and agentic model and the first built on its Loop Transformer architecture, with a 1M-token context, image input and advanced reasoning</strong>. It launched simultaneously on Mistral Cloud at the same pricing as GLM-5.3 ($1.40/$4.40 per million input/output tokens).</p>
+          <p><strong>Why it matters:</strong> another 1M-context flagship coding model — though this one arrives via a tracker listing rather than a primary announcement.</p>
+          <p class="players"><strong>Key companies:</strong> Z.ai; Mistral.</p>
+          <div class="sources"><a href="https://www.promptzone.com/ai-model-releases" target="_blank" rel="noopener">PromptZone ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="products">
+      <div class="section-head"><div class="section-no">03 / PRODUCTS</div><h2>Proactive agents go mainstream</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="chatgpt-dots" data-cat="products">
+          <div class="meta"><span class="tag">#3 · Products · OpenAI</span><span>Wed, Dec 2, 2026</span></div>
+          <h3>OpenAI brings ChatGPT Dots to Plus worldwide — and into Europe for the first time</h3>
+          <p>OpenAI expanded <strong>Dots, its proactive always-on personal agents, from the $100/month Pro tier to ChatGPT Plus ($20/month) worldwide, and to eligible plans in the EEA, UK and Switzerland for the first time</strong>. Dots monitor email, calendar and connected apps and take ongoing actions (tracking bills, price drops, follow-ups); the update adds website sign-in via 1Password/ChatGPT Password Manager and purchases via ChatGPT Wallet, plus a refreshed mobile app. ChatGPT has passed 100 million paying users. Plus Dots run predominantly on the cheaper GPT-6.2 Sol model, per OpenAI's system card.</p>
+          <p><strong>Why it matters:</strong> always-on agents that can sign in and pay on your behalf just moved from a premium experiment to a $20 mass-market feature.</p>
+          <p class="players"><strong>Key companies:</strong> OpenAI; 1Password.</p>
+          <div class="sources"><a href="https://www.gadgets360.com/ai/news/chatgpt-dots-roll-out-globally-with-website-login-support-and-wallet-payments-12410684" target="_blank" rel="noopener">Gadgets360 ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="safety">
+      <div class="section-head"><div class="section-no">04 / POLICY &amp; SAFETY</div><h2>A deliberate pause at the frontier</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="anthropic-delay" data-cat="safety">
+          <div class="meta"><span class="tag">#4 · Policy / Safety · Anthropic</span><span>Mon, Dec 1, 2026 · Essay Nov 30</span></div>
+          <h3>Anthropic delays its next model's pretraining by at least six weeks for safety</h3>
+          <p>Anthropic CEO Dario Amodei announced the company is <strong>delaying pretraining of its next frontier model from November to January — at least six weeks — to improve model-weight security and alignment quality</strong>, stressing the delay was proactive and not triggered by any incident. The essay “We Must Pace the Frontier, Part 2” also proposes five principles for AI legislation (including mandatory government/third-party testing and a speed limit on recursive self-improvement), a 14-day internal waiting period before using a new frontier model to build its successor, and reassigning 100+ technical staff to safety work.</p>
+          <p><strong>Why it matters:</strong> a frontier lab voluntarily slowing its own flagship schedule — and proposing that the pause be written into law for everyone.</p>
+          <p class="players"><strong>Key people/companies:</strong> Anthropic (Dario Amodei).</p>
+          <div class="sources"><a href="https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.pdf" target="_blank" rel="noopener">Tech Xplore (AP) ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="company">
+      <div class="section-head"><div class="section-no">05 / COMPANY ANNOUNCEMENTS</div><h2>Claude goes on-prem; compute goes to orbit</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="aws-claude-onprem" data-cat="company">
+          <div class="meta"><span class="tag">#5 · Company · AWS / Anthropic</span><span>Wed, Dec 2, 2026 · re:Invent</span></div>
+          <h3>AWS brings Anthropic's Claude on-premises for the first time</h3>
+          <p>At AWS re:Invent, AWS and Anthropic announced <strong>enterprises can now run Claude (Opus, Sonnet, Haiku and Fable) inside their own data centers via AWS AI Factories and Amazon Bedrock — the first time Claude has been available on-premises</strong>. AWS manages the infrastructure (Trainium chips, Nvidia GPUs) while Nitro v7 hardware isolation promises “Zero Operator Access,” so neither AWS nor Anthropic can see prompts or outputs. Claude Managed Agents for Amazon Bedrock also entered preview. AWS announced a parallel on-premises offering with OpenAI.</p>
+          <p><strong>Why it matters:</strong> on-prem Claude unlocks regulated and air-gapped customers who could not send data to a hosted API — a major enterprise expansion for Anthropic.</p>
+          <p class="players"><strong>Key companies:</strong> AWS; Anthropic; OpenAI.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        </article>
+        <article class="story half" id="nvidia-kyber-galaxy" data-cat="company">
+          <div class="meta"><span class="tag">#7 · Company · Nvidia / SpaceX</span><span>Mon, Dec 1, 2026 · GTC Washington</span><span class="caveat">2027 target, not flown</span></div>
+          <h3>Nvidia unveils Kyber Galaxy, a space-rated Vera Rubin system for SpaceX's Starmind orbital data centers</h3>
+          <p>Nvidia unveiled <strong>Kyber Galaxy at GTC Washington, D.C. — a space-qualified version of its Vera Rubin NVL72 system (72 Rubin GPUs, 36 Vera CPUs) co-designed with SpaceX</strong>, packing the same compute density into about one-third the size with radiation tolerance. It will fly on SpaceX's Starmind satellites, the orbital AI data-center constellation the FCC authorized on Nov 25 for up to 1 million satellites, with first launches targeted for 2027.</p>
+          <p><strong>Why it matters:</strong> the orbital data-center race now has named, space-rated hardware — though nothing has flown yet.</p>
+          <p class="players"><strong>Key companies:</strong> Nvidia; SpaceX.</p>
+          <div class="sources"><a href="https://satnews.com/2026/12/02/nvidia-unveils-kyber-galaxy-space-supercomputer-with-spacex-for-starmind/" target="_blank" rel="noopener">SatNews ↗</a></div>
+        </article>
+        <article class="story half" id="chatgptforce" data-cat="company">
+          <div class="meta"><span class="tag">#8 · Company · OpenAI / Salesforce</span><span>Wed, Dec 2, 2026</span></div>
+          <h3>OpenAI and Salesforce launch ChatGPTforce, embedding CRM inside ChatGPT</h3>
+          <p>Salesforce and OpenAI expanded their partnership with <strong>ChatGPTforce: an enhanced Salesforce plugin for ChatGPT (Sales, Revenue and Marketing Cloud skills via Salesforce's MCP server)</strong> that lets teams work pipeline, prep meetings, build campaigns and delegate follow-ups to Dots without leaving ChatGPT, plus Tableau visualizations and a MuleSoft MCP Bridge. Salesforce Data 360 can now send conversion signals to OpenAI's ads platform. Salesforce cites ChatGPT at 1.2 billion weekly users.</p>
+          <p><strong>Why it matters:</strong> CRM work moving inside the chat window — and Salesforce feeding conversion data into OpenAI's ads business — tightens the two companies' enterprise embrace.</p>
+          <p class="players"><strong>Key companies:</strong> Salesforce; OpenAI.</p>
+          <div class="sources"><a href="https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html" target="_blank" rel="noopener">CIO ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">06 / RESEARCH</div><h2>Open web agents, and AI turns cryptanalyst</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="molmoweb2" data-cat="research">
+          <div class="meta"><span class="tag">#10 · Research · Ai2</span><span>Wed, Dec 2, 2026</span><span class="caveat">Ai2's own scores · OpenAI-graded</span></div>
+          <h3>Ai2 releases MolmoWeb 2, fully open visual web agents trained with RL on live sites</h3>
+          <p>The Allen Institute for AI released <strong>MolmoWeb 2, a family of open visual web agents in 4B, 9B and 27B sizes built on Qwen3.5, trained with two stages of supervised fine-tuning plus reinforcement learning on live websites</strong>. The 27B model scores 75.3% on Online-Mind2Web and 46.0% error-free completion on the long multi-site Odysseys benchmark, edging Claude Opus 4.6 (44.5%). Ai2 published weights, the ~34K-trajectory MolmoWebMix 2 dataset, training code and evaluation harness under Apache 2.0.</p>
+          <p><strong>Why it matters:</strong> a fully open agent stack claiming to edge a frontier closed model — with the grading caveat below.</p>
+          <p class="players"><strong>Key companies:</strong> Allen Institute for AI (Ai2).</p>
+          <div class="sources"><a href="https://www.techtimes.com/articles/332113/20261203/ai2-releases-open-molmoweb2-web-agent-closed-openai-judge-grades-its-753-score.htm" target="_blank" rel="noopener">Tech Times ↗</a></div>
+        </article>
+        <article class="story full" id="anthropic-quantum" data-cat="research safety">
+          <div class="meta"><span class="tag">#11 · Research / Safety · Anthropic</span><span>Sun, Nov 30, 2026 · Reported Dec 1–2</span><span class="caveat">Not peer-reviewed</span></div>
+          <h3>Anthropic publishes AI-discovered quantum attack on post-quantum encryption math — but it doesn't break today's standards</h3>
+          <p>Anthropic published four papers on lattice-based cryptography, saying <strong>an unreleased internal Claude research model discovered a theoretical quantum algorithm against the module-lattice problems behind NIST's ML-KEM and ML-DSA post-quantum standards</strong>. The algorithm is asymptotic — Anthropic itself says it is not practical at the parameter sizes used in ML-KEM/ML-DSA — and the 21-member Cryptography Incident Review Group concluded it does not compromise current NIST standards. The episode shows frontier AI systems contributing original cryptanalysis.</p>
+          <p><strong>Why it matters:</strong> the headline sounds alarming; the substance is a theoretical result that leaves today's post-quantum standards intact — and a sign AI is now producing novel attacks for experts to assess.</p>
+          <p class="players"><strong>Key companies:</strong> Anthropic; NIST; Cryptography Incident Review Group.</p>
+          <div class="sources"><a href="https://www.datacamp.com/blog/anthropic-post-quantum-cryptography-breakthrough" target="_blank" rel="noopener">DataCamp ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="also">
+      <div class="section-head"><div class="section-no">07 / ALSO NOTED</div><h2>Brief mentions</h2></div>
+      <ul class="also-list">
+        <li><strong>OpenAI enterprise data.</strong> Weekly requests to its newest GPT-5.5/5.6/6 models grew 3.5× faster than overall model requests among business users between April and November. <a href="https://asamkhya.com/news" target="_blank" rel="noopener">Source ↗</a></li>
+        <li><strong>Jio–Accenture $480M AI joint venture,</strong> $240M each, to sell enterprise AI in the US and Europe. <a href="https://metarix.io/news/2026-12-02" target="_blank" rel="noopener">Source ↗</a></li>
+        <li><strong>Google $17B Georgia data-center campus,</strong> with 450 long-term jobs. <a href="https://metarix.io/news/2026-12-02" target="_blank" rel="noopener">Source ↗</a></li>
+      </ul>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>Caveats &amp; single-source flags</h3>
+        <ul>
+          <li>Coverage window: Wednesday, December 2, 2026, plus significant late-breaking items from December 1–3, 2026.</li>
+          <li><strong>Gemini 4 Live (#2):</strong> latency and benchmark figures are Google-reported; no independent reproduction yet.</li>
+          <li><strong>Amazon Ergo (#6):</strong> benchmark claims are Amazon's own; independent evaluations are still thin.</li>
+          <li><strong>Kyber Galaxy (#7):</strong> first launch is a 2027 target, not a flown system.</li>
+          <li><strong>MolmoWeb 2 (#10):</strong> benchmark scores are Ai2's own; the Online-Mind2Web score was graded by OpenAI's closed GPT-6 Luna model, which also supplied training rewards — treat the lead as provisional.</li>
+          <li><strong>Anthropic quantum papers (#11):</strong> not peer-reviewed; claims are Anthropic's own, though CIRG's independent assessment concurs on the practical impact.</li>
+          <li><strong>GLM-5.4 (#12) — SINGLE-SOURCED:</strong> sourced from a release tracker aggregating the Zhipu API listing; no primary Z.ai announcement URL retrieved.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are unverified, single-sourced, or still unconfirmed — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition compiled Dec 3, 2026 from the sources linked above; single-sourced items are flagged.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 3, 2026.<br>12 stories + Also Noted.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

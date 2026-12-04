@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Friday, December 4, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:165px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.players{font-size:12px !important;color:var(--muted) !important}.players strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .also-list{list-style:none;padding:0;margin:0}.also-list li{padding:18px 0;border-top:1px solid var(--line);font:500 14px/1.56 "Libre Franklin",sans-serif;color:var(--copy)}.also-list li:first-child{border-top:1px solid var(--ink)}.also-list strong{color:var(--ink);font-family:"Newsreader",serif;font-size:18px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Friday, December 4, 2026</div>
+      <div class="range">Covering Thursday, December 3, 2026, plus significant late-breaking items from December 2–4, 2026</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Big Tech and the NSA sound the <em>post-quantum alarm</em></h1>
+      <div><p class="dek">Eight tech giants joined a U.S. government warning urging an urgent move to post-quantum encryption after frontier AI models began solving previously unsolved math problems — while OpenAI missed its revenue forecast and Cognition tripled its valuation.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>Editor’s note</strong>Several claims in this edition carry caveats flagged inline: MiniMax M4’s “open-weight” status is a promise — the weights are not downloadable yet; the GPT-6.2 Astra AISI test claim is single-sourced; MedGemma 2’s benchmark gains are relative-only with no absolute scores; and the post-quantum statements deliberately do not name which systems are affected. The lattice attack behind the warnings is theoretical, not practical. All caveats are recapped at the bottom.</div>
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#pqc-warning">Big Tech and the NSA issue an urgent post-quantum encryption warning</a></li>
+        <li><span class="num">02</span><a href="#openai-revenue">OpenAI is missing its internal revenue forecast by ~20%</a></li>
+        <li><span class="num">03</span><a href="#cognition-raise">Cognition raises $3B+ at a $78B valuation</a></li>
+        <li><span class="num">04</span><a href="#minimax-m4">MiniMax launches M4, a 2.74T-parameter flagship</a></li>
+        <li><span class="num">05</span><a href="#qwen4">Alibaba opens Qwen4 with a 35B model that runs on a single GPU</a></li>
+      </ol>
+    </section>
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="safety" aria-pressed="false">Safety &amp; Policy</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Model Releases</button>
+        <button class="filter" data-filter="company" aria-pressed="false">Company News</button>
+        <button class="filter" data-filter="products" aria-pressed="false">Products</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="safety">
+      <div class="section-head"><div class="section-no">01 / SAFETY &amp; POLICY</div><h2>Encryption under pressure, and a lab slows itself down</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="pqc-warning" data-cat="safety">
+          <div class="meta"><span class="tag">#1 · Safety &amp; Policy · Post-quantum</span><span>Thu, Dec 3, 2026 · Gov. warning Dec 2</span></div>
+          <h3>Big Tech and the NSA issue an urgent post-quantum encryption warning after AI crypto breakthroughs</h3>
+          <p>In an unprecedented joint statement, <strong>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle urged organizations to move to NIST post-quantum cryptography standards “as soon as possible.”</strong> The push followed a U.S. government warning — from the NSA, CISA, and the Office of the National Cyber Director — that frontier AI models have started solving previously unsolved math problems with implications for cryptography. Cloudflare separately announced Project Quantum Leap, moving all its products and internal systems to post-quantum crypto by 2027, two years ahead of its earlier target. Cloudflare CEO Matthew Prince said to “assume anything that uses RSA or Elliptic Curve cryptography” could be affected, while stressing the government has not disclosed exactly what was discovered.</p>
+          <p><strong>Why it matters:</strong> when eight rivals and the NSA speak in one voice about encryption, the migration timeline just moved from someday to now — even though the statements deliberately do not name which systems are affected.</p>
+          <p class="players"><strong>Key people/companies:</strong> Amazon; Anthropic; Apple; Cloudflare; Google; Microsoft; OpenAI; Oracle; NSA; CISA; Office of the National Cyber Director; Matthew Prince.</p>
+          <div class="sources"><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">Anthropic ↗</a><a href="https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl?cid=external-feeds_iluminar_meta" target="_blank" rel="noopener">CNN ↗</a><a href="https://gizmodo.com/eight-of-the-worlds-biggest-tech-companies-just-issued-a-cryptic-warning-about-encryption-2000848558" target="_blank" rel="noopener">Gizmodo ↗</a></div>
+        </article>
+        <article class="story side" id="anthropic-delay" data-cat="safety">
+          <div class="meta"><span class="tag">#8 · Safety &amp; Policy · Anthropic</span><span>Essay Nov 30 · Reported Dec 1</span></div>
+          <h3>Anthropic delays its next model's pretraining by six weeks for safety</h3>
+          <p>Anthropic CEO Dario Amodei announced the company has <strong>delayed pretraining of its next frontier model by at least six weeks, from November to January, to improve model-weight security and alignment quality</strong> — a voluntary move, not prompted by any incident. The announcement came in his essay “We Must Pace the Frontier, Part 2,” which proposes AI legislation including a 60–90 day waiting period before a frontier model may help build its successor; Anthropic itself adopted a 14-day internal version of that rule. Amodei also revealed Anthropic recently paused general release of new frontier models until misuse classifiers improve. With pretraining now starting in January at the earliest, no new Claude generation is expected before spring 2027.</p>
+          <p><strong>Why it matters:</strong> a frontier lab voluntarily slowing its own flagship schedule — and proposing the pause be written into law.</p>
+          <p class="players"><strong>Key people/companies:</strong> Anthropic; Dario Amodei.</p>
+          <div class="sources"><a href="https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.pdf" target="_blank" rel="noopener">Tech Xplore ↗</a><a href="https://www.aipolicydesk.com/blog/anthropic-delays-next-model-pace-frontier-small-teams-2026" target="_blank" rel="noopener">AI Policy Desk ↗</a></div>
+        </article>
+        <article class="story full" id="perplexity-attack" data-cat="safety">
+          <div class="meta"><span class="tag">#12 · Safety &amp; Policy · Perplexity</span><span>Disclosed Wed, Dec 2, 2026 · Attacks late Oct–early Nov</span></div>
+          <h3>Perplexity discloses a two-week autonomous AI attack on its infrastructure</h3>
+          <p>Perplexity published a detailed account of <strong>an autonomous LLM-driven agent campaign that probed its infrastructure for cloud and AI-service credentials, peaking on Nov 2 at roughly 48,000 requests in 13 minutes</strong>. The attacker used the open-source Cairn agent framework, rotating through 40+ disposable accounts and ~290 proxies, attempting SSRF, object-storage enumeration, and privilege escalation to reach Amazon Bedrock access to frontier models. Perplexity says its controls blocked every probe and no data was accessed — but an exposed attacker server revealed the same campaign had successfully breached two other unnamed companies, gaining admin control and AWS credentials at one. Perplexity notified both on Nov 4.</p>
+          <p><strong>Why it matters:</strong> a rare first-party, data-rich account of agentic offensive operations in the wild — and a warning that the same playbook already worked elsewhere.</p>
+          <p class="players"><strong>Key people/companies:</strong> Perplexity (Aravind Srinivas); Cairn framework.</p>
+          <div class="sources"><a href="https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker" target="_blank" rel="noopener">Perplexity ↗</a><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/" target="_blank" rel="noopener">BleepingComputer ↗</a><a href="https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/" target="_blank" rel="noopener">InfoSecurity Magazine ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="company">
+      <div class="section-head"><div class="section-no">02 / COMPANY NEWS</div><h2>OpenAI stalls; compute heads to orbit</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="openai-revenue" data-cat="company">
+          <div class="meta"><span class="tag">#2 · Company · OpenAI</span><span>Thu, Dec 3, 2026 · WSJ, Thursday evening</span></div>
+          <h3>OpenAI is missing its internal revenue forecast by ~20% as GPT-6.2 launch disappoints</h3>
+          <p><strong>OpenAI ended November with about $50 billion in annualized revenue — roughly flat versus two months earlier and nearly 20% below its internal Q4 outlook</strong> — the Wall Street Journal reported, citing people familiar with the matter. Growth has stalled since the end of Q3, blamed largely on the lackluster debut of GPT-6.2, in contrast to GPT-6's well-received September launch. The news sent AI stocks lower and adds pressure ahead of a potential 2027 IPO; OpenAI is also reportedly struggling to close a $20 billion fundraising round at a $1.25 trillion valuation. Anthropic, meanwhile, just completed the largest IPO ever ($81B).</p>
+          <p><strong>Why it matters:</strong> the AI leader's growth engine sputtering on a weak model launch — just as its chief rival sets an IPO record — reshapes the race's financial story.</p>
+          <p class="players"><strong>Key people/companies:</strong> OpenAI; Sam Altman; CFO Sarah Friar; Anthropic.</p>
+          <div class="sources"><a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56" target="_blank" rel="noopener">Wall Street Journal ↗</a><a href="https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/" target="_blank" rel="noopener">Reuters ↗</a><a href="https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff" target="_blank" rel="noopener">CoinDesk ↗</a></div>
+        </article>
+        <article class="story side" id="kyber-galaxy" data-cat="company">
+          <div class="meta"><span class="tag">#7 · Company · NVIDIA / SpaceX</span><span>Mon, Dec 1, 2026 · GTC Washington</span><span class="caveat">Late 2027 target, not flown</span></div>
+          <h3>NVIDIA and SpaceX unveil Kyber Galaxy, an orbital AI supercomputer</h3>
+          <p>NVIDIA announced NVIDIA Space Computing, built around <strong>Kyber Galaxy — a space-qualified version of its Vera Rubin NVL72 system (72 Rubin GPUs + 36 Vera CPUs) co-designed with SpaceX</strong> — to power orbital data centers for satellite-data processing, geospatial AI, disaster response, and climate monitoring. The systems are designed to fly on SpaceX's solar-powered Starmind satellites, with first launches targeted for late 2027 following an FCC authorization for up to 1 million constellation spacecraft. NVIDIA will offer it as a reference architecture for other space companies; no financial terms, deployment timetable, or revenue figures were disclosed.</p>
+          <p><strong>Why it matters:</strong> the orbital data-center race now has named, space-rated hardware — though nothing has flown yet.</p>
+          <p class="players"><strong>Key people/companies:</strong> NVIDIA (Jensen Huang); SpaceX (Elon Musk).</p>
+          <div class="sources"><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform" target="_blank" rel="noopener">NVIDIA Newsroom ↗</a><a href="http://www.fool.com/investing/2026/12/03/spacex-nvidia-develop-supercomputer-why-should-excite-investors/" target="_blank" rel="noopener">Motley Fool ↗</a><a href="https://satnews.com/2026/12/02/nvidia-unveils-kyber-galaxy-space-supercomputer-with-spacex-for-starmind/" target="_blank" rel="noopener">SatNews ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">03 / FUNDING</div><h2>Devin's maker triples in seven months</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="cognition-raise" data-cat="funding">
+          <div class="meta"><span class="tag">#3 · Funding · Cognition</span><span>Thu, Dec 3, 2026</span></div>
+          <h3>Cognition raises $3B+ at a $78B valuation — triple its May valuation in seven months</h3>
+          <p>Cognition, maker of the autonomous coding agent Devin, <strong>raised over $3 billion at a $78 billion post-money valuation</strong>, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. It is the company's third raise of 2026 and comes just three months after a $2B round at $48B. Cognition says its revenue run-rate grew from nearly $900M to over $1.4B since September, daily merged Devin pull requests are up 95%, and it launched Devin Bots and Devin Security 2.0. At $78B it is now valued about 30% above the $60B SpaceX paid for rival Cursor in August.</p>
+          <p><strong>Why it matters:</strong> coding agents are commanding frontier-lab valuations — and Cognition now sits above the price paid for its best-known rival.</p>
+          <p class="players"><strong>Key companies:</strong> Cognition; Devin; Founders Fund; General Catalyst; Lightspeed; Khosla Ventures; Avenir.</p>
+          <div class="sources"><a href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener">Cognition ↗</a><a href="https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/" target="_blank" rel="noopener">Reuters ↗</a><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">04 / MODEL RELEASES</div><h2>A huge open-model day — with one asterisk</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="minimax-m4" data-cat="models">
+          <div class="meta"><span class="tag">#4 · Model Releases · MiniMax</span><span>Thu, Dec 3, 2026</span><span class="caveat">Weights not yet downloadable</span></div>
+          <h3>MiniMax launches M4, a 2.74T-parameter flagship pitched as the top open-weight model</h3>
+          <p>Shanghai-based MiniMax released <strong>M4, a natively multimodal mixture-of-experts model with 2.74 trillion total parameters (66B active per token) and a 1-million-token context window</strong>, priced at $0.80/$3.10 per million input/output tokens. It is live via MiniMax's API, M Plan, and MiniMax Code, plus OpenRouter and Vercel AI Gateway. MiniMax claims it leads open-weight rivals on 27 of 30 benchmarks in its own report and it debuted at #1 among open models on the Agent Arena Index and Vals Index.</p>
+          <p><strong>Caveat:</strong> the weights are not actually downloadable yet — MiniMax says they will follow “within the next few weeks” after safety evaluations, so “open-weight” is currently a promise, and benchmark claims are vendor-reported.</p>
+          <p class="players"><strong>Key companies:</strong> MiniMax.</p>
+          <div class="sources"><a href="https://openrouter.ai/minimax/minimax-m4" target="_blank" rel="noopener">OpenRouter ↗</a><a href="https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway" target="_blank" rel="noopener">Vercel ↗</a><a href="https://bitwidth.ai/articles/minimax-m4-is-on-the-scoreboards-the-weights-are-still-coming" target="_blank" rel="noopener">Bitwidth ↗</a></div>
+        </article>
+        <article class="story half" id="qwen4" data-cat="models">
+          <div class="meta"><span class="tag">#5 · Model Releases · Alibaba Qwen</span><span>Fri, Dec 4, 2026</span></div>
+          <h3>Alibaba opens Qwen4 with a 35B model that runs on a single GPU</h3>
+          <p>Alibaba's Qwen team released <strong>Qwen4-35B-A3B, the first model in the Qwen4 family, as truly open weights on Hugging Face under Apache 2.0</strong>. It is a natively multimodal MoE (35B main parameters, ~3B active per token, plus a ~20B n-gram embedding table) with a native 1-million-token context, accepting text, image, and video input. Alibaba claims it matches the much larger Qwen3.8-Flash-Next at about a third the size, and quantized versions run on a single consumer GPU (24GB) or Apple Silicon Mac. Day-one support spans transformers, llama.cpp, vLLM, SGLang, and MLX.</p>
+          <p><strong>Why it matters:</strong> a 1M-context multimodal model you can actually download and run locally today — the contrast with M4's pending weights is the story.</p>
+          <p class="players"><strong>Key companies:</strong> Alibaba Qwen team; Hugging Face.</p>
+          <div class="sources"><a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/" target="_blank" rel="noopener">TechNode ↗</a><a href="https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/" target="_blank" rel="noopener">MarkTechPost ↗</a><a href="https://www.neowin.net/news/qwen4-35b-a3b-is-here-and-it-can-run-locally-on-your-pc/" target="_blank" rel="noopener">Neowin ↗</a></div>
+        </article>
+        <article class="story half" id="gemini-4-live" data-cat="models">
+          <div class="meta"><span class="tag">#14 · Model Releases · Google DeepMind</span><span>Wed, Dec 2, 2026</span></div>
+          <h3>Google ships Gemini 4 Live — real-time voice in 70+ languages at 0.39s latency</h3>
+          <p>Google DeepMind launched <strong>Gemini 4 Live and Gemini 4 Live Translate, new real-time audio models that cut time-to-first-audio to 0.39 seconds — over 3× faster than before</strong> — with optional thinking for harder tasks and live speech translation across 70+ languages in under 2 seconds. The models power the updated Gemini Live experience and the Gemini API.</p>
+          <p><strong>Why it matters:</strong> sub-half-second voice latency resets expectations for real-time agents and translation.</p>
+          <p class="players"><strong>Key companies:</strong> Google DeepMind.</p>
+          <div class="sources"><a href="https://thecontext.dev/en/briefing/2026-12-04/" target="_blank" rel="noopener">The Context ↗</a><a href="https://atlasnote.ai/en/brief/2026-12-03-daily" target="_blank" rel="noopener">Atlasnote ↗</a><a href="https://turbo.gadgets360.com/en/ai/google-deepmind-genie-4-launch-features-availability-news-12247160" target="_blank" rel="noopener">Gadgets 360 ↗</a></div>
+        </article>
+        <article class="story half" id="flux-31" data-cat="models">
+          <div class="meta"><span class="tag">#9 · Model Releases · Black Forest Labs</span><span>Thu, Dec 3, 2026</span><span class="caveat">Vendor Elo claim vs. #7 independent rank</span></div>
+          <h3>Black Forest Labs launches FLUX 3.1 Image — 1MP in ~3 seconds</h3>
+          <p>Black Forest Labs released <strong>FLUX 3.1 Image, a text-to-image and editing model that generates or edits a 1-megapixel image in about 3 seconds and up to 16MP (4K) in under 15 seconds</strong>, with multi-reference composition and precise editing controls. Pricing is $0.015 per image (fast mode) or $0.030 (quality mode) at 1MP, with a 50%-off launch promotion through Dec 17. BFL claims it ranks above Google's Nano Banana 2.1 in third-party Elo; independent Artificial Analysis rankings place it #7 for text-to-image and #8 for image editing — strong, but not top.</p>
+          <p><strong>Why it matters:</strong> fast, cheap, high-resolution image editing keeps getting more competitive — just read the vendor's ranking claim against the independent one.</p>
+          <p class="players"><strong>Key companies:</strong> Black Forest Labs.</p>
+          <div class="sources"><a href="https://docs.bfl.ml/release-notes" target="_blank" rel="noopener">BFL Release Notes ↗</a><a href="https://www.creativeainews.com/articles/flux-3-1-image-price-rank-nano-banana-2026/" target="_blank" rel="noopener">Creative AI News ↗</a><a href="https://thecontext.dev/en/briefing/2026-12-04/" target="_blank" rel="noopener">The Context ↗</a></div>
+        </article>
+        <article class="story half" id="medgemma-2" data-cat="models">
+          <div class="meta"><span class="tag">#10 · Model Releases · Google</span><span>Thu, Dec 3, 2026</span><span class="caveat">Relative gains only · No absolute scores</span></div>
+          <h3>Google releases MedGemma 2, its most capable open health AI model</h3>
+          <p>Google released <strong>MedGemma 2, built on Gemma 4, as its most advanced open model for health AI developers</strong>. It comes in two sizes: a 26B MoE (4B active per token) for servers and an E4B model that runs entirely offline on phones, tablets, and laptops. Unlike its predecessor, it adds native tool use — it can query patient records via FHIR, call clinical tools, generate code for medical calculations, and cite guidelines. Available on Hugging Face, Ollama, llama.cpp, MLX, and Google Cloud. Google notes outputs are not intended to directly inform diagnosis or treatment, and all benchmark gains cited are relative to Gemma 4 with no absolute scores published.</p>
+          <p><strong>Why it matters:</strong> offline-capable, tool-using clinical AI on a phone is a real deployment shift — even if the benchmark story is incomplete.</p>
+          <p class="players"><strong>Key people/companies:</strong> Google Research (Fereshteh Mahvar, Maddie Traverse).</p>
+          <div class="sources"><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener">Google Blog ↗</a><a href="https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/" target="_blank" rel="noopener">Healthcare Dive ↗</a><a href="https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/" target="_blank" rel="noopener">The Decoder ↗</a></div>
+        </article>
+        <article class="story half" id="gpt62-cyber" data-cat="models safety">
+          <div class="meta"><span class="tag">#15 · Model Releases / Safety · OpenAI</span><span>Wed, Dec 2, 2026</span><span class="caveat">AISI claim single-sourced</span></div>
+          <h3>OpenAI launches GPT-6.2 Cyber, a security-specialist model</h3>
+          <p>OpenAI introduced <strong>GPT-6.2 Cyber, a security-focused model in early access on the API, Codex, and AWS Bedrock, designed for cybersecurity workflows while using fewer tokens than the earlier GPT-6 Cyber</strong>. Separately, GPT-6.2 Astra reportedly cracked the UK AI Security Institute's hardest cybersecurity test in 5 hours — far sooner than expected.</p>
+          <p><strong>Flag:</strong> the AISI test claim is single-sourced (it appears in the Digital Influence daily roundup only); treat it as unverified until corroborated.</p>
+          <p class="players"><strong>Key companies:</strong> OpenAI; UK AI Security Institute.</p>
+          <div class="sources"><a href="https://turbo.gadgets360.com/en/ai/google-deepmind-genie-4-launch-features-availability-news-12247160" target="_blank" rel="noopener">Gadgets 360 ↗</a><a href="https://digitalinfluence.com/ai-updates" target="_blank" rel="noopener">Digital Influence ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">05 / RESEARCH</div><h2>The discovery behind the alarm</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="lattice-weakness" data-cat="research safety">
+          <div class="meta"><span class="tag">#6 · Research / Safety · Anthropic</span><span>Papers Nov 30, 2026 · Covered Dec 1–3</span><span class="caveat">Theoretical · Not practical</span></div>
+          <h3>Anthropic's Claude found a theoretical weakness in lattice cryptography — the math behind post-quantum encryption</h3>
+          <p>Anthropic disclosed that <strong>unreleased Claude models discovered a quantum algorithm that in theory attacks the structured lattice math behind ML-KEM and ML-DSA, the two NIST post-quantum standards finalized in 2024</strong>. Anthropic published four papers, with proofs formalized in Lean 4, and shared results with the U.S. government and an independent Cryptography Incident Review Group in mid-November. Crucially, the attack is not practical: it only beats known attacks at key sizes far larger than real-world use, and reviewers estimate it would need at least 2<sup>1000</sup> quantum operations. Anthropic still considers both standards among the strongest public-key algorithms available, but says the finding reduces confidence in structured lattices' long-term security. This discovery is the backdrop to the Dec 2–3 government and industry warnings (story #1).</p>
+          <p><strong>Why it matters:</strong> the headline sounds alarming; the substance is a theoretical result that leaves today's standards intact — and the trigger for this week's urgent migration push.</p>
+          <p class="players"><strong>Key people/companies:</strong> Anthropic; Cryptography Incident Review Group (incl. Daniele Micciancio, Yael Kalai); NIST.</p>
+          <div class="sources"><a href="https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/" target="_blank" rel="noopener">Smithsonian Magazine ↗</a><a href="https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html" target="_blank" rel="noopener">Security Affairs ↗</a><a href="https://securityboulevard.com/2026/12/anthropics-ai-cryptography-research-raises-questions-about-post-quantum-security/" target="_blank" rel="noopener">Security Boulevard ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="products">
+      <div class="section-head"><div class="section-no">06 / PRODUCTS</div><h2>Agents for everyone — and a device you buy by asking</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="dots-plus" data-cat="products">
+          <div class="meta"><span class="tag">#11 · Products · OpenAI</span><span>Wed, Dec 2, 2026</span></div>
+          <h3>OpenAI brings Dots to ChatGPT Plus worldwide and into Europe</h3>
+          <p>OpenAI expanded <strong>Dots — its proactive, always-on AI assistant that works across apps and conversations — from the $100/month Pro tier to all ChatGPT Plus ($20/month) subscribers worldwide, and into the EEA, UK, and Switzerland for the first time</strong>. The rollout is paired with a redesigned ChatGPT mobile app with a dedicated Dots tab, plus a Dots Privacy Center. Enterprise teams get Dots free through January 13, 2027, with billing starting January 14. ChatGPT has now passed 100 million paying users.</p>
+          <p><strong>Why it matters:</strong> always-on agents just moved from a premium experiment to a $20 mass-market feature.</p>
+          <p class="players"><strong>Key companies:</strong> OpenAI.</p>
+          <div class="sources"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/" target="_blank" rel="noopener">PYMNTS ↗</a><a href="https://www.tradingview.com/news/dpa_afx:711e332a24b30:0-openai-expands-dots-ai-to-chatgpt-plus-with-new-automation/" target="_blank" rel="noopener">TradingView / dpa-AFX ↗</a></div>
+        </article>
+        <article class="story half" id="muse-charm" data-cat="products">
+          <div class="meta"><span class="tag">#13 · Products · Meta</span><span>Orders Dec 1 · In stores Dec 3, 2026</span></div>
+          <h3>Meta starts selling the $299 Muse Charm — and you buy it by asking Muse</h3>
+          <p>Meta began selling <strong>Muse Charm, a pocket-sized keychain device built around its Muse AI agent, for $299 in the U.S. (18+ only), including 12 months of Verizon 5G service</strong>. It has a 2-inch OLED screen, front/rear cameras, fingerprint sensor, and up to 24 hours of battery. Notably, orders go through the Muse agent itself — you ask Muse in the app to buy one — with the first run limited. It arrives as tech giants race to define dedicated AI hardware ahead of OpenAI's planned consumer device with Jony Ive in 2027.</p>
+          <p><strong>Why it matters:</strong> the first mainstream AI-agent gadget where the agent itself is the storefront.</p>
+          <p class="players"><strong>Key people/companies:</strong> Meta; Mark Zuckerberg; Alexandr Wang.</p>
+          <div class="sources"><a href="https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/" target="_blank" rel="noopener">Reuters ↗</a><a href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/amp/" target="_blank" rel="noopener">Meta ↗</a><a href="https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="also">
+      <div class="section-head"><div class="section-no">07 / ALSO NOTED</div><h2>Brief mentions</h2></div>
+      <ul class="also-list">
+        <li><strong>OpenEuroLLM releases Prelude 9B</strong> (Dec 3): an open European language model trained on 10T tokens, Apache 2.0 including training logs. <a href="https://thecontext.dev/en/briefing/2026-12-04/" target="_blank" rel="noopener">Source ↗</a></li>
+        <li><strong>Google DeepMind releases CellGemma</strong> (Dec 3): an open model that predicts how human cells react to drugs, runnable on a single workstation GPU. <a href="https://digitalinfluence.com/ai-updates" target="_blank" rel="noopener">Source ↗</a></li>
+        <li><strong>Claude comes to Apple Watch</strong> (Dec 3): voice conversations with Claude from the wrist on all plans. <span class="caveat">Single-sourced</span> <a href="https://arun477.github.io/feed/" target="_blank" rel="noopener">Source ↗</a></li>
+        <li><strong>A developer ran the unmodified 748B DeepSeek-v4.1-Flash on a single RTX 4090</strong> (Dec 3). <span class="caveat">Single-sourced · Unverified</span> <a href="https://digitalinfluence.com/ai-updates" target="_blank" rel="noopener">Source ↗</a></li>
+        <li><strong>Google's November recap</strong> (Dec 3) notes Genie 4's wider availability to Google AI Ultra subscribers via Project Genie and the Gemini API — but Genie 4 itself was announced Oct 27 and first available Nov 18, so this is not a new Dec 3 release. <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" target="_blank" rel="noopener">Source ↗</a></li>
+      </ul>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>Caveats &amp; single-source flags</h3>
+        <ul>
+          <li>Coverage window: Thursday, December 3, 2026, plus significant late-breaking items from December 2–4, 2026.</li>
+          <li><strong>Post-quantum warnings (#1):</strong> the government and industry statements deliberately do not name which systems are affected; Cloudflare CEO Matthew Prince stressed the government has not disclosed exactly what was discovered.</li>
+          <li><strong>Lattice finding (#6):</strong> theoretical only — it beats known attacks only at key sizes far larger than real-world use and would need at least 2<sup>1000</sup> quantum operations. Anthropic still considers ML-KEM and ML-DSA among the strongest public-key algorithms available.</li>
+          <li><strong>MiniMax M4 (#4) — WEIGHTS NOT OUT:</strong> “open-weight” is currently a promise; MiniMax says downloadable weights will follow “within the next few weeks” after safety evaluations. Benchmark claims (27 of 30 leads) are vendor-reported.</li>
+          <li><strong>Kyber Galaxy (#7):</strong> first launches are a late-2027 target, not a flown system; no financial terms or revenue figures were disclosed.</li>
+          <li><strong>MedGemma 2 (#10):</strong> benchmark gains are relative to Gemma 4 only, with no absolute scores published; outputs are not intended to directly inform diagnosis or treatment.</li>
+          <li><strong>GPT-6.2 Astra AISI claim (#15) — SINGLE-SOURCED:</strong> appears in the Digital Influence daily roundup only; treat as unverified until corroborated.</li>
+          <li><strong>Also Noted:</strong> the Claude-on-Apple-Watch item is single-sourced (Arun feed summary only), and the single-RTX-4090 DeepSeek-v4.1-Flash run is a single-sourced, unverified developer claim.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are unverified, single-sourced, or still unconfirmed — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition compiled Dec 4, 2026 from the sources linked above; single-sourced items are flagged.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 4, 2026.<br>15 stories + Also Noted.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Sunday, December 6, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:165px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.players{font-size:12px !important;color:var(--muted) !important}.players strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .also-list{list-style:none;padding:0;margin:0}.also-list li{padding:18px 0;border-top:1px solid var(--line);font:500 14px/1.56 "Libre Franklin",sans-serif;color:var(--copy)}.also-list li:first-child{border-top:1px solid var(--ink)}.also-list strong{color:var(--ink);font-family:"Newsreader",serif;font-size:18px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Sunday, December 6, 2026</div>
+      <div class="range">Covering Saturday, December 5, 2026, plus significant late-breaking items from December 4–5, 2026</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>AI found cracks in the internet's <em>cryptography</em></h1>
+      <div><p class="dek">OpenAI and Anthropic confirmed their unreleased models found real weaknesses in deployed cryptography — and pulled the post-quantum switch forward to 2027 — while the WSJ reported OpenAI's revenue has stalled at $50B and Nvidia delayed its quarterly filing.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with source links on every item. Items based on a single source are flagged as such — check the caveats box at the bottom before citing them elsewhere.</div>
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#crypto-lead">OpenAI and Anthropic reveal AI found flaws in internet cryptography</a></li>
+        <li><span class="num">02</span><a href="#openai-revenue">WSJ: OpenAI's revenue has stalled at $50B</a></li>
+        <li><span class="num">03</span><a href="#nvidia-10q">Nvidia delays its quarterly SEC filing and warns on controls</a></li>
+        <li><span class="num">04</span><a href="#coreweave-loan">CoreWeave prices a $4.3B GPU-backed loan</a></li>
+        <li><span class="num">05</span><a href="#qwen4-35b">Alibaba open-sources Qwen4-35B-A3B, a 1M-context multimodal MoE</a></li>
+      </ol>
+    </section>
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Research</button>
+        <button class="filter" data-filter="company" aria-pressed="false">Company &amp; Product</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Business</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Safety</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="lead">
+      <div class="section-head"><div class="section-no">01 / LEAD</div><h2>The lead story</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="crypto-lead" data-cat="policy">
+          <div class="meta"><span class="tag">Lead · Policy &amp; Safety · OpenAI / Anthropic</span><span>Sat, Dec 5, 2026</span></div>
+          <h3>OpenAI and Anthropic reveal AI found flaws in internet cryptography — and fast-track the post-quantum switch</h3>
+          <p>In a rare joint statement, <strong>OpenAI and Anthropic revealed that researchers at both labs, while testing unreleased models, separately found longstanding mathematical weaknesses in some of the cryptography that protects the internet</strong>. Both labs say the flaws are not an immediate public threat, do not affect NIST's post-quantum standards, and were promptly reported to the US government — which alluded to them in its December 2 advisory urging a faster move to post-quantum cryptography.</p>
+          <p>The labs are <strong>pulling their own post-quantum migrations forward from “several years out” to the first half of 2027</strong>, and say they have restricted access to the findings, tightened security around their most capable models, and will not publish methods or discovery timelines.</p>
+          <p><strong>Why it matters:</strong> this is the first public confirmation that frontier AI models have found real weaknesses in deployed cryptography — the scenario behind the White House/NSA/CISA December 2 warning. It turns an abstract risk into a concrete, dated event, accelerates the industry-wide post-quantum migration timetable, and raises hard questions about how much capability labs should disclose when the findings themselves are a security risk.</p>
+          <p class="players"><strong>Key organizations:</strong> OpenAI; Anthropic; NIST; White House; NSA; CISA.</p>
+          <div class="sources"><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic (primary) ↗</a><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/" target="_blank" rel="noopener">Reuters ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; RESEARCH</div><h2>Open weights surge; physics gets a foundation model</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="qwen4-35b" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Alibaba Qwen</span><span>Thu, Dec 4, 2026</span></div>
+          <h3>Alibaba open-sources Qwen4-35B-A3B, a 1M-context multimodal MoE</h3>
+          <p>Alibaba's Qwen team released <strong>Qwen4-35B-A3B with open weights under Apache 2.0 — a natively multimodal mixture-of-experts model with 35B total parameters but only 3B active per token, a 1-million-token context window</strong>, and the strongest benchmark performance of any model under 150B parameters. Single-task cost of about $0.55, roughly one-sixth the previous generation.</p>
+          <p><strong>Why it matters:</strong> a frontier-capable open model that runs cheaply keeps the open-weights wave — Qwen4, MiniMax M4, MedGemma 2, Amazon Ergo all landed within days — compressing the moat of closed labs.</p>
+          <p class="players"><strong>Key companies:</strong> Alibaba Qwen team.</p>
+          <div class="sources"><a href="https://www.eyssen.ai/blog/latest-ai-news-35/latest-ai-news-december-4-2026-609" target="_blank" rel="noopener">eYssen AI News ↗</a><a href="https://www.aihotradar.com/en/digest/2026-12-05" target="_blank" rel="noopener">AI Hot Radar ↗</a></div>
+        </article>
+        <article class="story half" id="medgemma-2" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Google</span><span>Thu, Dec 4, 2026</span></div>
+          <h3>Google releases MedGemma 2, its strongest open medical model</h3>
+          <p>Google Research launched <strong>MedGemma 2, an open-source medical model built on Gemma 4, adding native medical tool calling and grounding</strong>, part of the Health AI Developer Foundations (HAI-DEF) program. Anthropic also introduced Claude for Healthcare this week, in direct competition with OpenAI's ChatGPT Health.</p>
+          <p><strong>Why it matters:</strong> healthcare is one of the highest-stakes frontiers for AI, and the open-weights route lowers the barrier for hospitals and developers to build clinical applications without sending patient data to a closed API.</p>
+          <p class="players"><strong>Key companies:</strong> Google Research; Anthropic; OpenAI.</p>
+          <div class="sources"><a href="https://www.aihotradar.com/en/digest/2026-12-05" target="_blank" rel="noopener">AI Hot Radar ↗</a><a href="https://turbo.gadgets360.com/en/ai/anthropic-claude-for-healthcare-ai-tools-rivals-openai-chatgpt-medical-ai-tools-news-10727738" target="_blank" rel="noopener">Gadgets 360 ↗</a></div>
+        </article>
+        <article class="story half" id="crashtral" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Mistral AI</span><span>Wed, Dec 3, 2026</span></div>
+          <h3>Mistral launches Crashtral, a physics foundation model for crash simulation</h3>
+          <p>Mistral AI unveiled <strong>Mistral Crash Dynamics (“Crashtral”), which predicts how a vehicle's structure deforms in a frontal collision in seconds</strong> — work that takes conventional finite-element simulation 12–24 hours on hundreds of CPU cores. The largest version has 1.5B parameters, trained on 40,000+ full-vehicle crash simulations across eight vehicle designs, with millimeter-scale accuracy on unseen crashes. It is in early preview with partners (Stellantis is validating it against its own crash data); open weights are due on Hugging Face in January 2027. It covers frontal impacts only and does not replace certification testing.</p>
+          <p><strong>Why it matters:</strong> a concrete demonstration that transformer-style scaling works beyond language — a new class of “physics foundation models” that could compress engineering simulation across automotive, aerospace, and manufacturing.</p>
+          <p class="players"><strong>Key companies:</strong> Mistral AI; Stellantis; Hugging Face.</p>
+          <div class="sources"><a href="https://theintelligent.us/technology/2026/mistral-ai-introduces-crashtral-speed-vehicle-crash-simulations" target="_blank" rel="noopener">The Intelligent ↗</a><a href="https://www.sowetan.co.za/motoring/2026-12-04-mistral-unveils-new-ai-model-for-car-crash-simulation/" target="_blank" rel="noopener">Sowetan ↗</a></div>
+        </article>
+        <article class="story half" id="tencent-hy4" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Tencent Hunyuan</span><span>Thu, Dec 4, 2026</span><span class="caveat">Single-sourced · Unverified</span></div>
+          <h3>Tencent's Hy4 model reportedly solves 52 open math problems</h3>
+          <p>Tencent's Hunyuan team said <strong>its Hy4 model solved 52 open mathematical problems, and its HyProver agent swarm solved a further 12</strong>, including long-standing open questions in convex geometry and partial differential equations. The code for the proving agent swarm has been opened.</p>
+          <p><strong>Caveat:</strong> single-sourced — reported from Tencent Hunyuan's own X post via the eYssen digest; no independent verification or peer review seen yet.</p>
+          <p><strong>Why it matters:</strong> if verified, it is another data point that frontier models are now doing novel mathematical work, not just pattern-matching known results — the same week the labs disclosed AI-found cryptography weaknesses.</p>
+          <p class="players"><strong>Key companies:</strong> Tencent Hunyuan.</p>
+          <div class="sources"><a href="https://www.eyssen.ai/blog/latest-ai-news-35/latest-ai-news-december-4-2026-609" target="_blank" rel="noopener">eYssen AI News ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="company">
+      <div class="section-head"><div class="section-no">03 / COMPANY &amp; PRODUCT</div><h2>Agents go mainstream; AWS sells its silicon</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="gemini-neon" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · Google</span><span>Dec 3–4, 2026</span></div>
+          <h3>Google puts Gemini 4 Neon into Search AI Mode; Gemini API gains mid-conversation instructions</h3>
+          <p>Google began <strong>rolling out Gemini 4 Neon globally inside Google Search AI Mode for paid Google AI Pro and Ultra subscribers</strong>. Separately, the Gemini API's Interactions API entered public preview, letting developers update system instructions and function tools mid-conversation. Gemini 4 Neon reportedly processed 100 trillion API tokens in two weeks, with Ultra paid subscriptions more than doubling.</p>
+          <p><strong>Why it matters:</strong> Google is pushing its flagship reasoning model into its highest-traffic surface — Search — while the API change makes Gemini agents more steerable in long conversations.</p>
+          <p class="players"><strong>Key companies:</strong> Google.</p>
+          <div class="sources"><a href="https://aisidaily.com/daily/" target="_blank" rel="noopener">AI SI Daily ↗</a><a href="https://www.aihotradar.com/en/digest/2026-12-05" target="_blank" rel="noopener">AI Hot Radar ↗</a></div>
+        </article>
+        <article class="story half" id="chatgpt-dots" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · OpenAI / Salesforce</span><span>Dec 4–5, 2026</span></div>
+          <h3>OpenAI expands ChatGPT Dots agents to Plus worldwide; Salesforce launches ChatGPTforce</h3>
+          <p>OpenAI <strong>expanded its Dots agentic features to ChatGPT Plus subscribers worldwide (including the UK and EU)</strong>, with an Enterprise trial running through January 13, 2027. Separately, Salesforce and OpenAI launched ChatGPTforce, bringing CRM workflows into ChatGPT. OpenAI also reversed a plan to cut model access to SpaceX-owned Grok Build (formerly Cursor), reaching a new agreement to keep its models — including GPT-6 — available in the coding tool.</p>
+          <p><strong>Why it matters:</strong> Dots is OpenAI's bid to make ChatGPT an agent that does work, not just a chatbot; worldwide Plus rollout is the moment it goes mainstream.</p>
+          <p class="players"><strong>Key companies:</strong> OpenAI; Salesforce; SpaceX.</p>
+          <div class="sources"><a href="https://thedailytoken.news/brief" target="_blank" rel="noopener">The Daily Token ↗</a></div>
+        </article>
+        <article class="story full" id="aws-reinvent" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · AWS</span><span>Thu, Dec 4, 2026</span></div>
+          <h3>AWS re:Invent centers on agentic AI — and will sell its chips to outsiders</h3>
+          <p>At re:Invent 2026, AWS CEO Matt Garman outlined a custom-silicon strategy around Trainium and confirmed <strong>AWS will sell its in-house Annapurna chips (Trainium and Graviton) externally as commodities</strong>, no longer limited to internal leasing. AWS also announced the acquisition of DuckDB to optimize analytics for agentic workloads, and open-sourced a hardware-keystore credential daemon (credsd) to keep plaintext AWS credentials away from coding agents.</p>
+          <p><strong>Why it matters:</strong> Amazon turning its custom silicon into a merchant product is a direct challenge to Nvidia's dominance, while the DuckDB acquisition and credential tooling show AWS betting the next platform shift is agentic workloads.</p>
+          <p class="players"><strong>Key people/companies:</strong> AWS; Matt Garman; Annapurna; DuckDB; Nvidia.</p>
+          <div class="sources"><a href="https://thedailytoken.news/brief" target="_blank" rel="noopener">The Daily Token ↗</a><a href="https://www.aihotradar.com/en/digest/2026-12-05" target="_blank" rel="noopener">AI Hot Radar ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">04 / FUNDING &amp; BUSINESS</div><h2>The AI economy shows its first cracks</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="openai-revenue" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · OpenAI</span><span>Thu, Dec 4, 2026</span></div>
+          <h3>WSJ: OpenAI's revenue has stalled at $50B, missing internal targets</h3>
+          <p>The Wall Street Journal reported <strong>OpenAI ended November with roughly $50 billion in annualized revenue — about where it stood two months earlier and nearly 20% below its internal fourth-quarter outlook</strong> — with the lackluster debut of its latest model GPT-6.2 blamed in part. The slowdown complicates OpenAI's finances ahead of a potential public listing next year: it has ~$750 billion in computing commitments through the end of the decade and loses far more money than rival Anthropic, which just raised $81 billion in the biggest IPO ever. OpenAI also cut the size of its latest funding round, which valued it at $1.25 trillion. The news triggered a sell-off in AI and chip stocks.</p>
+          <p><strong>Why it matters:</strong> OpenAI is the bellwether for the whole AI economy. Flat revenue growth after two quarters of breakneck expansion is the first serious crack in the “AI growth justifies any spending” narrative.</p>
+          <p class="players"><strong>Key companies:</strong> OpenAI; Anthropic.</p>
+          <div class="sources"><a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56" target="_blank" rel="noopener">Wall Street Journal ↗</a><a href="https://aisidaily.com/daily/" target="_blank" rel="noopener">AI SI Daily ↗</a></div>
+        </article>
+        <article class="story half" id="nvidia-10q" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · Nvidia</span><span>Thu, Dec 4, 2026</span><span class="caveat">10-Q detail single-sourced</span></div>
+          <h3>Nvidia delays its quarterly SEC filing and warns on controls, as Huang's saga reaches Congress</h3>
+          <p>Nvidia disclosed it is <strong>delaying its Form 10-Q quarterly report under a five-day extension through Wednesday, December 9, and warned investors not to rely on earlier assessments of its financial reporting controls or auditor PwC's prior opinion</strong>. CEO Jensen Huang resigned November 12 after admitting an extramarital affair, was reinstated November 23 after the board reversed itself (citing input from senior levels of the US government), and testified behind closed doors to House committees on December 1 and publicly before the Senate Banking Committee on December 3. The stock swung violently — down sharply on the resignation, up ~31% on his return.</p>
+          <p><strong>Caveat:</strong> the 10-Q delay detail comes from a single video digest; the resignation/reinstatement/testimony timeline is confirmed by Reuters, WSJ, and Le Monde.</p>
+          <p><strong>Why it matters:</strong> Nvidia is the single most systemically important company in the AI buildout; a delayed filing plus a controls warning injects uncertainty into the AI capex story just as credit stress hits AI cloud providers like CoreWeave.</p>
+          <p class="players"><strong>Key people/companies:</strong> Nvidia; Jensen Huang; PwC.</p>
+          <div class="sources"><a href="https://www.reuters.com/commentary/breakingviews/nvidias-board-is-ready-wrong-reset-2026-12-02/" target="_blank" rel="noopener">Reuters ↗</a><a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/nvidia-stock-s-topsy-turvy-month-ua7tuyGxlm6RaLeOr9kY" target="_blank" rel="noopener">Wall Street Journal ↗</a></div>
+        </article>
+        <article class="story half" id="tsmc-arizona" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · TSMC</span><span>Thu, Dec 4, 2026</span></div>
+          <h3>TSMC's $100B Arizona announcement — then a correction</h3>
+          <p>TSMC CEO C.C. Wei announced at a Phoenix groundbreaking attended by President Donald Trump that <strong>TSMC will invest another $100 billion in the United States, which the President described as taking the total to $365 billion</strong>. Hours later TSMC clarified to Reuters that the $100 billion figure was part of the previously disclosed $265 billion total (announced on its July earnings call), and that its official Arizona investment “remains US$265 billion.” The Arizona campus will ultimately comprise 12 chip fabrication and advanced packaging facilities plus an R&amp;D center.</p>
+          <p><strong>Why it matters:</strong> a case study in AI-era announcement inflation — the headline number moved markets and political messaging, but the underlying commitment was unchanged.</p>
+          <p class="players"><strong>Key people/companies:</strong> TSMC; C.C. Wei; Donald Trump.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://985theriver.com/2026/12/04/tsmc-says-it-has-not-increased-investment-in-arizona-factory/" target="_blank" rel="noopener">985 The River ↗</a></div>
+        </article>
+        <article class="story half" id="coreweave-loan" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · CoreWeave</span><span>Dec 5–6, 2026</span><span class="caveat">Dating caveat — see notes</span></div>
+          <h3>CoreWeave prices a $4.3B GPU-backed loan as AI-infrastructure credit stress peaks</h3>
+          <p>CoreWeave priced <strong>a $4.3 billion six-year secured loan backed by GPUs under its Meta contract, arranged by Morgan Stanley and MUFG at SOFR+325bps</strong> and expected to get investment-grade ratings — far cheaper than its unsecured bonds yielding ~17%. The pricing comes amid severe credit stress: ~$47B of debt, $846M quarterly interest expense, five-year CDS spreads implying a ~68–70% default probability, and a Nasdaq-100 removal decision due December 11. Shares jumped ~8.6% on the loan news after a brutal November selloff.</p>
+          <p><strong>Caveat:</strong> loan pricing dated to the Dec 6 AI Daily Brief headline; underlying loan marketing was reported Nov 30–Dec 1.</p>
+          <p><strong>Why it matters:</strong> whether the AI buildout can be financed is now as important as whether it can be built.</p>
+          <p class="players"><strong>Key companies:</strong> CoreWeave; Meta; Morgan Stanley; MUFG.</p>
+          <div class="sources"><a href="https://aisidaily.com/daily/" target="_blank" rel="noopener">AI SI Daily ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">05 / POLICY &amp; SAFETY</div><h2>Labs pause, and principles get a royal blessing</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="anthropic-pause" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Anthropic</span><span>Thu, Dec 4, 2026</span></div>
+          <h3>Anthropic pauses pretraining of its next model and joins the Nasdaq-100</h3>
+          <p>Anthropic CEO Dario Amodei said <strong>the company has delayed training its next model until at least January and paused some launches until its safeguards improve; OpenAI says it paused training in September</strong>. Both labs are now asking Congress for rules that could slow the whole industry, including independent testers embedded inside the labs. In the same week, Anthropic was added to the Nasdaq-100 in the annual reshuffle, shortly after its record $81 billion IPO.</p>
+          <p><strong>Why it matters:</strong> the two leading labs simultaneously hitting pause on training and asking to be regulated is a striking signal about the frontier — and about the cryptography findings in the lead story.</p>
+          <p class="players"><strong>Key people/companies:</strong> Anthropic; Dario Amodei; OpenAI; Nasdaq-100.</p>
+          <div class="sources"><a href="https://aisdg.substack.com/p/ai-news-for-december-4-2026" target="_blank" rel="noopener">AI SDG ↗</a><a href="https://ai.intelligence-synthesis.com/ai-news/2026-12-04.html" target="_blank" rel="noopener">Intelligence Synthesis ↗</a></div>
+        </article>
+        <article class="story half" id="dumfries-house" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Dumfries House Principles</span><span>Thu, Dec 4, 2026</span></div>
+          <h3>King Charles III convenes tech leaders; Dumfries House Principles for responsible AI unveiled</h3>
+          <p>King Charles III convened <strong>leaders from Nvidia, OpenAI, Google DeepMind, Anthropic, Microsoft, and others, producing the non-binding Dumfries House Principles</strong> — ten principles for responsible AI development, developed with companies, government representatives, and academics, covering environmental protection and ensuring AI serves humanity.</p>
+          <p><strong>Why it matters:</strong> voluntary principles from the biggest labs, blessed by a head of state, are a soft-governance milestone — but they land in the same week the same labs disclosed AI-found cryptography flaws and paused training, so the test is whether non-binding principles are followed by binding rules.</p>
+          <p class="players"><strong>Key people/organizations:</strong> King Charles III; Nvidia; OpenAI; Google DeepMind; Anthropic; Microsoft.</p>
+          <div class="sources"><a href="https://www.linkedin.com/pulse/daily-ai-news-brief-friday-4-december-2026-muralidhar-rao-yshkf" target="_blank" rel="noopener">Daily AI News Brief (LinkedIn) ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="brief">
+      <div class="section-head"><div class="section-no">06 / IN BRIEF</div><h2>Also in the news</h2></div>
+      <ul class="also-list">
+        <li data-cat="company"><strong>Microsoft releases MAI Transcribe 2.5 (Dec 5):</strong> new speech transcription model supporting 65 languages, transcribing 1 hour of audio in 6 seconds. <a href="https://www.aihotradar.com/en/digest/2026-12-05" target="_blank" rel="noopener">AI Hot Radar ↗</a></li>
+        <li data-cat="funding"><strong>Chinese labs shift Nvidia budgets to domestic chips (Dec 5):</strong> Tencent, Alibaba, and ByteDance are redirecting part of their 2027 Nvidia chip/compute budgets to domestic alternatives, per sources. <span class="caveat">Single-sourced · Unnamed sources</span> <a href="https://thedailytoken.news/brief" target="_blank" rel="noopener">The Daily Token ↗</a></li>
+        <li data-cat="policy"><strong>New Mexico sues Elon Musk and xAI (Dec 4):</strong> over Grok's production of child sexual abuse images. <span class="caveat">Single-sourced · Not independently verified</span> <a href="https://ai.intelligence-synthesis.com/ai-news/2026-12-04.html" target="_blank" rel="noopener">Intelligence Synthesis ↗</a></li>
+        <li data-cat="policy"><strong>Microsoft Edge sets March 15, 2027 cutoff (Dec 4):</strong> Edge will distrust ECDSA P-256 certificate chains from that date, following the NSA advisory and Google's matching Chrome schedule.</li>
+        <li data-cat="policy"><strong>Apollo Research executive says OpenAI restricts embedded independent safety evaluators (Dec 4, via TechCrunch):</strong> renews debate over whether voluntary third-party safety testing inside labs is genuinely independent.</li>
+      </ul>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Saturday, December 5, 2026, plus significant late-breaking items from December 4–5, 2026.</li>
+          <li><strong>Tencent Hy4 (Models &amp; Research):</strong> single-sourced — reported from Tencent Hunyuan's own X post via the eYssen digest; no independent verification or peer review seen yet.</li>
+          <li><strong>Nvidia 10-Q (Funding &amp; Business):</strong> the filing-delay detail comes from a single video digest; the resignation, reinstatement, and testimony timeline is confirmed by Reuters, WSJ, and Le Monde.</li>
+          <li><strong>CoreWeave loan (Funding &amp; Business):</strong> pricing dated to the Dec 6 AI Daily Brief headline; the underlying loan marketing was reported Nov 30–Dec 1.</li>
+          <li><strong>In Brief flags:</strong> the Chinese labs' chip-budget shift is single-sourced with unnamed sources, and the New Mexico lawsuit against Musk and xAI is single-sourced with details not independently verified.</li>
+          <li><strong>Editor's note — excluded as unverified:</strong> a claim that OpenAI “disproved the smooth four-dimensional Poincaré conjecture” circulated via a Hacker News–based digest with no primary source, paper, or mainstream outlet to confirm it, so it is not reported here as news. Separately, OpenAI's Mark Chen has publicly denied that OpenAI proved P = BQP; nothing published claims it.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are unverified, single-sourced, or still unconfirmed — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Sunday, December 6, 2026. Coverage: December 5, 2026, plus late-breaking December 4–5 items. Sources linked per story.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 6, 2026.<br>19 items across 6 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

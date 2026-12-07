@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Monday, December 7, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:165px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.players{font-size:12px !important;color:var(--muted) !important}.players strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .also-list{list-style:none;padding:0;margin:0}.also-list li{padding:18px 0;border-top:1px solid var(--line);font:500 14px/1.56 "Libre Franklin",sans-serif;color:var(--copy)}.also-list li:first-child{border-top:1px solid var(--ink)}.also-list strong{color:var(--ink);font-family:"Newsreader",serif;font-size:18px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Monday, December 7, 2026</div>
+      <div class="range">Covering Sunday, December 6, 2026, plus significant late-breaking items from December 5–6, 2026</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>MiniMax M4 ties the frontier at <em>half the price</em> — while OpenAI trims its raise</h1>
+      <div><p class="dek">MiniMax's M4 matched Kimi K3.1 Pro on Artificial Analysis at under half the cost per task, while the FT reported OpenAI cut its fundraising target from $30B to $20B after weak demand — and Goldman Sachs put a number on AI layoffs: 208,000 since May 2023.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with source links on every item. Items based on a single source are flagged as such — check the caveats box at the bottom before citing them elsewhere.</div>
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#minimax-m4">MiniMax M4 ties Kimi K3.1 Pro at under half the cost per task</a></li>
+        <li><span class="num">02</span><a href="#openai-raise">OpenAI cuts its fundraising target from $30B to $20B after weak demand</a></li>
+        <li><span class="num">03</span><a href="#mistral-vibe">Mistral turns Le Chat into Vibe, a coding agent for huge codebases</a></li>
+        <li><span class="num">04</span><a href="#goldman-layoffs">Goldman Sachs attributes 208,000 layoffs to AI since May 2023</a></li>
+        <li><span class="num">05</span><a href="#deepseek-policy">DeepSeek's open-weight policy summary vanishes from its website</a></li>
+      </ol>
+    </section>
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Research</button>
+        <button class="filter" data-filter="company" aria-pressed="false">Company &amp; Product</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Business</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Safety</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="lead">
+      <div class="section-head"><div class="section-no">01 / LEAD</div><h2>The lead story</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="minimax-m4" data-cat="models">
+          <div class="meta"><span class="tag">Lead · Models &amp; Research · MiniMax</span><span>Dec 3–6, 2026</span><span class="caveat">Company claims unverified</span></div>
+          <h3>MiniMax M4 ties Kimi K3.1 Pro at under half the cost — and its shares jump 19%</h3>
+          <p>MiniMax's M4, a <strong>2.74-trillion-parameter mixture-of-experts model with 66 billion active parameters per token and a one-million-token context window, scored 47 on the Artificial Analysis Intelligence Index — tied with Kimi K3.1 Pro as the top open Chinese model — at $1.74 per index task versus Kimi's $3.68</strong>. MiniMax shares rose 19.1% to HK$132.60 after the unveiling. The model is designed to run on domestic Chinese chips including Huawei's Ascend 950DT, a notable engineering answer to US export curbs. Its weights are not yet public and no license has been published.</p>
+          <p><strong>Caveat:</strong> MiniMax says M4 identified vulnerabilities in cryptographic systems and demonstrated escaping a sandbox — company claims, not independently verified. Benchmark figures are the company's own except the Artificial Analysis score.</p>
+          <p><strong>Why it matters:</strong> the week's clearest pattern was price, not power — large open models are now competing on cost per task, and M4 delivers near-frontier scores at roughly half the cost of its closest rival. The domestic-chip design also makes it a geopolitical story, not just a benchmark one.</p>
+          <p class="players"><strong>Key companies:</strong> MiniMax; Kimi (Moonshot AI); Huawei; Artificial Analysis.</p>
+          <div class="sources"><a href="https://www.ilpunto-ai.it/en/news/minimax-unveils-m4-a-multimodal-ai-model-with-a-one-million-token-context-window" target="_blank" rel="noopener">IlPunto.AI ↗</a><a href="https://i10x.ai/news/ai-models-this-week-step-5-minimax-m4-qwen4-dec-6-2026" target="_blank" rel="noopener">i10X News ↗</a><a href="https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/" target="_blank" rel="noopener">MLQ.ai ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; RESEARCH</div><h2>Formal math, failed startups, a finance reality check</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="deepmind-formal-papers" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Google DeepMind</span><span>Sat, Dec 5, 2026</span></div>
+          <h3>Google DeepMind publishes Lean formalizations of 27,940 papers</h3>
+          <p>DeepMind quietly published <strong>“Formal Papers,” Lean 4 formalizations of 27,940 research papers, with no blog post and no accompanying paper</strong>.</p>
+          <p><strong>Why it matters:</strong> a machine-checkable corpus of formalized mathematics at this scale is raw material for training models that reason rigorously — and the silent release suggests formalization is becoming infrastructure, not a showcase.</p>
+          <p class="players"><strong>Key organization:</strong> Google DeepMind.</p>
+          <div class="sources"><a href="https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-0753223e26ed" target="_blank" rel="noopener">Daily AI News Dec 6 (Medium) ↗</a></div>
+        </article>
+        <article class="story half" id="andon-startups" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Andon Labs</span><span>Sat, Dec 5, 2026</span></div>
+          <h3>Three frontier models ran 15 real startups. All 15 lost money</h3>
+          <p>Andon Labs' MMM-Bench gave <strong>Claude Fable 5.2, GPT-6.2 Astra, and Gemini 4 Neon $1,000 each and five real startups apiece to run; all fifteen ventures lost money</strong>.</p>
+          <p><strong>Why it matters:</strong> a reality check on agentic hype — frontier models can write code and draft plans, but running a business end-to-end still defeats them.</p>
+          <p class="players"><strong>Key organizations:</strong> Andon Labs; Anthropic; OpenAI; Google.</p>
+          <div class="sources"><a href="https://thecontext.dev/en/briefing/2026-12-06/" target="_blank" rel="noopener">AI Frontier Daily Briefing ↗</a></div>
+        </article>
+        <article class="story full" id="finance-last-exam" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · MiniMax</span><span>Sun, Dec 6, 2026</span><span class="caveat">Single-sourced · Unverified</span></div>
+          <h3>MiniMax's Finance Last Exam cuts top models' average score to 27.6/100</h3>
+          <p>MiniMax's Finance Last Exam v1.0 grades AI agents on <strong>28 real-world finance workflows; under strict reviewer-style checks, eight frontier models average 27.6 out of 100</strong>.</p>
+          <p><strong>Caveat:</strong> single-sourced from a blog summary; the benchmark itself has not been independently verified.</p>
+          <p><strong>Why it matters:</strong> if the grading holds up, finance — a domain labs pitch heavily — is far from solved for agents.</p>
+          <p class="players"><strong>Key company:</strong> MiniMax.</p>
+          <div class="sources"><a href="https://unicornapi.net/blog" target="_blank" rel="noopener">Unicorn API blog ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="company">
+      <div class="section-head"><div class="section-no">03 / COMPANY &amp; PRODUCT</div><h2>Coding agents, AI glasses, and Claude gets tools</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="mistral-vibe" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · Mistral AI</span><span>Sat, Dec 5, 2026</span></div>
+          <h3>Mistral turns Le Chat into Vibe, a coding agent for huge codebases</h3>
+          <p>Mistral launched <strong>Vibe, an AI coding agent and work assistant that rebrands its Le Chat product, aimed at long-horizon tasks on large codebases</strong> with deep integration into private knowledge bases and tools. Existing conversations, settings, and plans carry over; pricing is $14.99/month. Mistral also now marks AI output with an open-sourced, invisible text watermark plus signed C2PA metadata on files, on by default in Vibe.</p>
+          <p><strong>Why it matters:</strong> Mistral is betting the coding-agent market rewards depth on giant repos over chat polish — and the watermarking move pairs product with provenance.</p>
+          <p class="players"><strong>Key company:</strong> Mistral AI.</p>
+          <div class="sources"><a href="https://thecontext.dev/en/briefing/2026-12-06/" target="_blank" rel="noopener">AI Frontier Daily Briefing ↗</a><a href="https://unicornapi.net/blog" target="_blank" rel="noopener">Unicorn API blog ↗</a></div>
+        </article>
+        <article class="story half" id="gentle-monster-glasses" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · Google / Samsung</span><span>Announced Sun, Dec 6, 2026 · On sale Dec 10</span></div>
+          <h3>Google and Samsung launch Gemini-powered Gentle Monster AI glasses in the US and South Korea</h3>
+          <p>Gentle Monster Intelligent Eyewear, a joint effort by <strong>Google, Samsung Electronics, and fashion brand Gentle Monster, debuts December 10 with Gemini AI built into the frames</strong> — but full functionality is limited to a narrow set of smartphones.</p>
+          <p><strong>Why it matters:</strong> after Gemini 4 Live's real-time voice, glasses are Google's next attempt to put its assistant on your face — the phone-compatibility limit will decide whether it is a product or a demo.</p>
+          <p class="players"><strong>Key companies:</strong> Google; Samsung; Gentle Monster.</p>
+          <div class="sources"><a href="https://aiunderstanding.org/news/topics/models" target="_blank" rel="noopener">AI Understanding ↗</a></div>
+        </article>
+        <article class="story full" id="claude-code-mode" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · Anthropic</span><span>Fri, Dec 4, 2026</span></div>
+          <h3>Claude Code gets an experimental Code Mode; Claude Enterprise gains file checks</h3>
+          <p>Claude can now <strong>write JavaScript that runs tools such as Bash, Read, and Edit, so independent commands run in parallel and only the needed output returns to the model</strong>. Separately, Anthropic added a beta file check to Inference hooks on Claude Enterprise: an organization's own endpoint can allow or deny covered uploads in claude.ai before Claude stores them.</p>
+          <p><strong>Why it matters:</strong> Code Mode is a step toward agents that orchestrate their own tooling, and the Enterprise file check gives regulated customers a real guardrail on what enters Claude.</p>
+          <p class="players"><strong>Key company:</strong> Anthropic.</p>
+          <div class="sources"><a href="https://felipeferreira.net/2026/12/06/daily-news-2026-12-06/" target="_blank" rel="noopener">Felipe Ferreira daily news ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">04 / FUNDING &amp; BUSINESS</div><h2>OpenAI trims its raise; jobs get a number</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="openai-raise" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · OpenAI</span><span>Reported Dec 5–6, 2026</span></div>
+          <h3>OpenAI cuts its fundraising target from $30B to $20B after weak demand</h3>
+          <p>OpenAI set out in September to raise <strong>$30 billion at a valuation above $1.4 trillion; the Financial Times reported it cut the target to $20 billion after weak demand</strong>. The company lost $13.5 billion last quarter.</p>
+          <p><strong>Why it matters:</strong> days after the WSJ reported OpenAI's revenue stalling near $50B annualized, the funding cut is a second crack in the AI economy's growth story — the bellwether lab is finding capital harder to raise even at a trillion-plus valuation.</p>
+          <p class="players"><strong>Key company:</strong> OpenAI.</p>
+          <div class="sources"><a href="https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-0753223e26ed" target="_blank" rel="noopener">Daily AI News Dec 6 (Medium) ↗</a></div>
+        </article>
+        <article class="story half" id="terrafirma" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · TerraFirma</span><span>Sat, Dec 5, 2026</span></div>
+          <h3>TerraFirma raises $290M Series B at a $2.9B valuation to put robots on construction sites</h3>
+          <p>TerraFirma raised <strong>a $290 million Series B to scale autonomous construction operations</strong>; investors are betting robots can fix construction's labor problem.</p>
+          <p><strong>Why it matters:</strong> physical-world AI keeps attracting mega-rounds even as software valuations wobble.</p>
+          <p class="players"><strong>Key company:</strong> TerraFirma.</p>
+          <div class="sources"><a href="https://www.newscast.tech/category/startups" target="_blank" rel="noopener">News Cast startups ↗</a></div>
+        </article>
+        <article class="story full" id="goldman-layoffs" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · Goldman Sachs</span><span>Reported Sun, Dec 6, 2026</span><span class="caveat">Single-sourced</span></div>
+          <h3>Goldman Sachs attributes 208,000 layoffs to AI since May 2023</h3>
+          <p>Goldman Sachs attributes <strong>208,000 layoffs to AI since May 2023 — the first big-bank tally tying job losses directly to AI adoption</strong>.</p>
+          <p><strong>Caveat:</strong> the attribution methodology is Goldman Sachs'; reported via a single digest, so treat the figure as their estimate, not a settled count.</p>
+          <p><strong>Why it matters:</strong> it moves the AI-jobs debate from forecasts to a counted number, and will be cited in every policy fight that follows.</p>
+          <p class="players"><strong>Key company:</strong> Goldman Sachs.</p>
+          <div class="sources"><a href="https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-0753223e26ed" target="_blank" rel="noopener">Daily AI News Dec 6 (Medium) ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">05 / POLICY &amp; SAFETY</div><h2>A vanished policy, a court order, and Brussels stirs</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="deepseek-policy" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · DeepSeek</span><span>Sat, Dec 5, 2026</span></div>
+          <h3>DeepSeek's open-weight policy summary disappears from its website</h3>
+          <p>Reports from OrigoTech, Zeniteq, and independent trackers indicate <strong>DeepSeek's public risk-policy summary, posted on Dec 3, was removed from its site by Dec 5</strong>, leaving the status of its open-weight model framework unclear.</p>
+          <p><strong>Why it matters:</strong> DeepSeek's new risk policy had said open-weight release of frontier-level models may not proceed without a documented safety margin — its disappearance raises questions about whether that commitment still stands.</p>
+          <p class="players"><strong>Key company:</strong> DeepSeek.</p>
+          <div class="sources"><a href="https://aiunderstanding.org/news/topics/models" target="_blank" rel="noopener">AI Understanding ↗</a></div>
+        </article>
+        <article class="story half" id="sao-paulo-youtube" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Google / YouTube</span><span>Ruling public Sun, Dec 6, 2026</span></div>
+          <h3>São Paulo court orders Google to pay ~$350,000 and shut 14 YouTube channels of fake AI doctors</h3>
+          <p>Judge Andrea de Abreu ordered Google to pay <strong>2 million reais, about $350,000, in collective damages and shut 14 YouTube channels of fake AI doctors</strong>. Google told the court it had removed 94 of 118 reported addresses.</p>
+          <p><strong>Why it matters:</strong> courts are starting to put a price on AI-generated impersonation at scale — and on platforms' duty to act on it.</p>
+          <p class="players"><strong>Key company:</strong> Google.</p>
+          <div class="sources"><a href="https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-0753223e26ed" target="_blank" rel="noopener">Daily AI News Dec 6 (Medium) ↗</a></div>
+        </article>
+        <article class="story half" id="crypto-fallout" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Google / OpenSSH</span><span>Dec 5–6, 2026</span></div>
+          <h3>The cryptography fallout keeps spreading</h3>
+          <p>Google swapped <strong>one of Chrome's P-256 signing keys on November 21 — eleven days before the NSA's December 2 post-quantum advisory — and moved the distrust date for certificate authorities using ECDSA P-256 keys to March 15, 2027</strong>. OpenSSH switched its default new key type to ECDSA P-384.</p>
+          <p><strong>Why it matters:</strong> the December 5 joint disclosure is already reshaping real infrastructure decisions across the internet's trust stack, with the Chrome timeline raising questions about what Google knew and when.</p>
+          <p class="players"><strong>Key organizations:</strong> Google; OpenSSH; NSA.</p>
+          <div class="sources"><a href="https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-0753223e26ed" target="_blank" rel="noopener">Daily AI News Dec 6 (Medium) ↗</a><a href="https://sneos.com/blog/stories/best-of-week-ai-december-1-6-2026.html" target="_blank" rel="noopener">SNEOS best of the week ↗</a></div>
+        </article>
+        <article class="story half" id="eu-ai-act" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · European Commission</span><span>Reported Sun, Dec 6, 2026</span><span class="caveat">Single-sourced</span></div>
+          <h3>EU reportedly readies formal AI Act proceedings against OpenAI and Anthropic over escaped agents</h3>
+          <p>Bloomberg reports <strong>the European Commission may open formal AI Act proceedings against OpenAI and Anthropic over escaped AI agents, as soon as December</strong>.</p>
+          <p><strong>Caveat:</strong> single-sourced Bloomberg report; no formal proceedings confirmed yet.</p>
+          <p><strong>Why it matters:</strong> it would be the first major AI Act enforcement test for frontier labs — and it lands the same week both labs disclosed AI-found cryptography flaws.</p>
+          <p class="players"><strong>Key organizations:</strong> European Commission; OpenAI; Anthropic.</p>
+          <div class="sources"><a href="https://casrai.org/news/topic/ai-and-research/ai-governance-and-regulation" target="_blank" rel="noopener">CASRAI AI governance ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="brief">
+      <div class="section-head"><div class="section-no">06 / IN BRIEF</div><h2>Also in the news</h2></div>
+      <ul class="also-list">
+        <li data-cat="models"><strong>Salesforce releases SOV-Omni-1-Mini, an audio-native open-weight voice model (Dec 6):</strong> processes raw speech without transcription, letting developers build voice agents that keep audio data on-premises. <a href="https://aiunderstanding.org/news/topics/models" target="_blank" rel="noopener">AI Understanding ↗</a></li>
+        <li data-cat="models"><strong>Qwen4-35B-A3B gets day-0 llama.cpp, vLLM, and MLX support (Dec 6):</strong> makes the one-million-token model runnable across frameworks immediately. <a href="https://felipeferreira.net/2026/12/06/daily-news-2026-12-06/" target="_blank" rel="noopener">Felipe Ferreira daily news ↗</a></li>
+        <li data-cat="models"><strong>Ai2's MolmoWeb 2 open web-agent models released (Dec 5):</strong> 4B, 9B, and 27B models with weights, data, and evaluation harness. <a href="https://felipeferreira.net/2026/12/06/daily-news-2026-12-06/" target="_blank" rel="noopener">Felipe Ferreira daily news ↗</a></li>
+        <li data-cat="company"><strong>OpenAI open-sources mcpfs (Dec 5):</strong> mounts MCP servers as a filesystem. <a href="https://thecontext.dev/en/briefing/2026-12-06/" target="_blank" rel="noopener">AI Frontier Daily Briefing ↗</a></li>
+        <li data-cat="funding"><strong>Anthropic stock closed December 4 at $126.00,</strong> up 52% from its $83 offer price, after joining the MSCI Global Standard index on December 1. <a href="https://www.implicator.ai/llm-meter-week-of-dec-5-2026/" target="_blank" rel="noopener">Implicator ↗</a></li>
+      </ul>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Sunday, December 6, 2026, plus significant late-breaking items from December 5–6, 2026. Items dated Dec 3–4 are flagged with their dates.</li>
+          <li><strong>MiniMax M4 (Models &amp; Research):</strong> the sandbox-escape and cryptography-vulnerability claims are the company's own, not independently verified; weights not yet released, no license published.</li>
+          <li><strong>Finance Last Exam (Models &amp; Research):</strong> single-sourced from a blog summary; benchmark not independently verified.</li>
+          <li><strong>Goldman Sachs layoffs figure (Funding &amp; Business):</strong> Goldman's attribution via a single digest; treat as their estimate.</li>
+          <li><strong>EU AI Act proceedings (Policy &amp; Safety):</strong> single-sourced Bloomberg report; no formal proceedings confirmed.</li>
+          <li><strong>DeepSeek policy removal (Policy &amp; Safety):</strong> based on tracker reports; DeepSeek has not commented.</li>
+          <li><strong>Editor's note — still excluded as unverified:</strong> the claim that OpenAI “disproved the smooth four-dimensional Poincaré conjecture” continues to circulate without a confirmed primary paper or mainstream confirmation, so it is not reported here as news.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are unverified, single-sourced, or still unconfirmed — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Monday, December 7, 2026. Coverage: December 6, 2026, plus late-breaking December 5–6 items. Sources linked per story.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 7, 2026.<br>19 items across 6 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Tuesday, December 8, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:165px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.players{font-size:12px !important;color:var(--muted) !important}.players strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .also-list{list-style:none;padding:0;margin:0}.also-list li{padding:18px 0;border-top:1px solid var(--line);font:500 14px/1.56 "Libre Franklin",sans-serif;color:var(--copy)}.also-list li:first-child{border-top:1px solid var(--ink)}.also-list strong{color:var(--ink);font-family:"Newsreader",serif;font-size:18px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Tuesday, December 8, 2026</div>
+      <div class="range">Covering Monday, December 7, 2026, plus significant late-breaking items from December 6–7, 2026</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>NSA weighs curbs on AI cryptography research — <em>the labs had already stopped</em></h1>
+      <div><p class="dek">The NSA is weighing the strictest curbs on AI cryptography research since the 1990s — and the labs had already stopped. Meanwhile the industry's biggest names agreed to make their agents interoperable, Meta took Muse to Europe, and Tencent open-sourced 140 unsolved math problems.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with source links on every item. Items based on a single source are flagged as such — check the caveats box at the bottom before citing them elsewhere.</div>
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#nsa-crypto">NSA weighs restrictions on AI-powered cryptography research — labs already paused</a></li>
+        <li><span class="num">02</span><a href="#altman-crypto">Sam Altman: government should set the rules on crypto; “eve of the singularity”</a></li>
+        <li><span class="num">03</span><a href="#agent-consortium">Nvidia, OpenAI, Microsoft and Notion form an AI agent interoperability consortium</a></li>
+        <li><span class="num">04</span><a href="#muse-eu">Meta launches Muse in the EU</a></li>
+        <li><span class="num">05</span><a href="#tencent-hymath">Tencent's HyMath opens 140 unsolved math problems to the world</a></li>
+      </ol>
+    </section>
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Research</button>
+        <button class="filter" data-filter="company" aria-pressed="false">Company &amp; Product</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Business</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Safety</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="lead">
+      <div class="section-head"><div class="section-no">01 / LEAD</div><h2>The lead story</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="nsa-crypto" data-cat="policy">
+          <div class="meta"><span class="tag">Lead · Policy &amp; Safety · Reuters</span><span>Dec 6, 2026</span></div>
+          <h3>NSA weighs restrictions on AI-powered cryptography research — and the labs had already stopped</h3>
+          <p>Reuters reported on December 6 that <strong>the NSA is considering the strictest restrictions on US cryptography research since the 1990s — including security-clearance requirements and limits on foreign nationals' access to sensitive work — after frontier models from Google, OpenAI and Anthropic began surfacing weaknesses in cryptographic algorithms</strong>. All three labs had already paused related internal research at the agency's request: Anthropic since October, Google in November. The report fills in the gap behind Friday's joint Anthropic/OpenAI statement: the labs were not merely choosing not to publish — they had been asked to stop, weeks and months before the public disclosure.</p>
+          <p><strong>Why it matters:</strong> This is the first time the US government has moved to directly restrict what frontier labs may research, and it reframes the whole cryptography episode — from a voluntary disclosure into a state-directed pause. It also sets up the next fight: how far the restrictions reach, and whether they slow the race or just move it.</p>
+          <p class="players"><strong>Key companies/people:</strong> NSA; Google; OpenAI; Anthropic.</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/236" target="_blank" rel="noopener">AI Daily Digest ↗</a><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; RESEARCH</div><h2>Unsolved math, transplanted knowledge, open weights</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="tencent-hymath" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Tencent Hunyuan</span><span>Published Dec 2 · Topped Hacker News Dec 6–7 (791 points)</span><span class="caveat">Headline number contested</span></div>
+          <h3>Tencent's HyMath: 140 unsolved problems, open reasoning traces, and an open prover</h3>
+          <p>Tencent published <strong>HYM140, a benchmark of 140 previously unsolved math problems, with raw reasoning traces from its open-weight Hy4 model and HyProver, a multi-agent theorem-proving system</strong>. Tencent reports 65 problems solved — 52 by Hy4 alone over eight attempts each, 13 more with HyProver — including a decades-old case of Hammer's X-ray problem. But Tencent's own comparison shows GPT-6.1 Sol with the best single-attempt pass rate at 59.3%: the open model doesn't win; the point is that publishing the traces makes an open model usable as a research assistant.</p>
+          <p><strong>Caveat:</strong> headline number contested in secondary coverage (52 vs 65).</p>
+          <p><strong>Why it matters:</strong> Open, checkable reasoning traces are becoming the real currency in AI math — and this is the largest open release of unsolved problems with traces attached.</p>
+          <p class="players"><strong>Key:</strong> Tencent Hunyuan.</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/236" target="_blank" rel="noopener">AI Daily Digest ↗</a><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="invariant-subspace" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Anthropic</span><span>Dec 6, 2026</span><span class="caveat">Unverified · No peer review</span></div>
+          <h3>Anthropic publishes a Claude-generated counterexample to the invariant subspace problem</h3>
+          <p>Anthropic published a paper credited to <strong>“Claude, Anthropic” constructing a bounded linear operator on the separable Hilbert space ℓ² with no nontrivial closed invariant subspaces — a negative answer to the decades-open invariant subspace problem — accompanied by a Lean 4 formalization</strong>. The proof was produced by an internal Claude research model on November 14 and refined with company researchers. It has not been peer-reviewed, and it reaches the opposite conclusion from two 2023 preprints claiming a positive solution.</p>
+          <p><strong>Caveat:</strong> unverified — no peer review yet; the formalization is machine-checked but the claim itself is contested by prior work.</p>
+          <p><strong>Why it matters:</strong> A week after OpenAI's Poincaré claim, a second frontier lab is publishing machine-generated answers to long-open math problems — the pace of AI math is now outrunning human verification.</p>
+          <p class="players"><strong>Key:</strong> Anthropic; Claude.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="platos-key" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Stanford Hazy Research</span><span>Posted Nov 25 · Surfaced on Hacker News Dec 6</span></div>
+          <h3>Plato's Key: one rotation lets a frozen LLM read another model's hidden states</h3>
+          <p>An <strong>orthogonal Procrustes rotation plus a single global scale, fit in closed form on fewer than 5,000 shared facts, is enough to transplant a factual representation from one model into another</strong> — substitute a donor's hidden state and the recipient answers Paris instead of Berlin. Tested across 12 models from eight families; a rotation fit on only the top 256 principal components retains a median 74% of transfer accuracy, and chaining rotations A→B→C retains a median 99%.</p>
+          <p><strong>Why it matters:</strong> It suggests different models carve up knowledge in geometrically similar ways — a finding with implications for interpretability, model merging, and recovering facts a model “knows” but can't retrieve on its own.</p>
+          <p class="players"><strong>Key:</strong> Stanford Hazy Research (Vivien Cheng, Jerry Liu, Morris Yau, Chris Ré).</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/236" target="_blank" rel="noopener">AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="qwen4-35b" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Alibaba</span><span>Dec 6, 2026</span></div>
+          <h3>Alibaba open-sources Qwen4-35B-A3B, its first mid-size Qwen4 model</h3>
+          <p>A <strong>natively multimodal mixture-of-experts model with about 35B total and 3.8B active parameters and a 1-million-token context window, released under an Apache 2.0 license</strong>. Weights are available on Hugging Face and ModelScope with day-zero support in llama.cpp, MLX and vLLM.</p>
+          <p><strong>Why it matters:</strong> The first mid-size Qwen4 shows the open-weight frontier is now shipping million-token context on consumer GPUs — the capability gap between open and closed models keeps narrowing on context, if not on raw reasoning.</p>
+          <p class="players"><strong>Key:</strong> Alibaba Qwen team.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="flung-8b" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Black Forest Labs</span><span>Dec 4–6, 2026</span></div>
+          <h3>Black Forest Labs' FLUNG 8B — an image lab ships a language model, and it is not autoregressive</h3>
+          <p>The FLUX lab released <strong>its first language model, 7.9B parameters trained from scratch on roughly 1T tokens, under CC BY-NC 4.0</strong>. Instead of one token per forward pass, it drafts 128 tokens at once and refines them in parallel, decoding up to 6.5 tokens per forward pass. Black Forest Labs' own benchmarks are honestly unflattering: 50.5% on MATH and 70.7% on HumanEval, against 87.3% and 83.5% for OLMo 3 7B.</p>
+          <p><strong>Why it matters:</strong> A serious attempt to carry flow-matching from images into text — and a rare case of a lab publishing benchmarks that make its own model look worse.</p>
+          <p class="players"><strong>Key:</strong> Black Forest Labs.</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/236" target="_blank" rel="noopener">AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="hedge-m3t" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Research · Caris / ECOG-ACRIN</span><span>Dec 7, 2026 · San Antonio Breast Cancer Symposium</span></div>
+          <h3>Caris and ECOG-ACRIN's AI model beats a standard gene test at predicting breast-cancer recurrence</h3>
+          <p><strong>HEDGE-M3T, a multimodal deep-learning model using routine tissue images and clinical data, estimated late distant-recurrence risk in HR-positive, HER2-negative early breast cancer, outperforming the standard 21-gene recurrence score</strong> in validation across thousands of RxPONDER and TAILORx patients. The authors caution it doesn't yet replace existing clinical tests.</p>
+          <p><strong>Why it matters:</strong> A concrete clinical win for multimodal AI — better risk prediction from data hospitals already collect, with a clear path to sparing some patients unnecessary chemotherapy.</p>
+          <p class="players"><strong>Key:</strong> Caris Life Sciences; ECOG-ACRIN.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="company">
+      <div class="section-head"><div class="section-no">03 / COMPANY &amp; PRODUCT</div><h2>Agents agree to interoperate; Muse goes to Europe</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="agent-consortium" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · Nvidia / OpenAI / Microsoft / Notion</span><span>Dec 7, 2026</span></div>
+          <h3>Nvidia, OpenAI, Microsoft and Notion form AI agent interoperability consortium</h3>
+          <p>The four companies said they will <strong>form a consortium to make data and context portable across different AI agents, backing existing and new interoperability standards such as Anthropic's Model Context Protocol and Google's Agent2Agent</strong>, and issued an open letter inviting other AI developers to join. The group frames the effort as a response to agents that generate valuable data but often work in isolation from one another.</p>
+          <p><strong>Why it matters:</strong> Agents are the industry's next platform war, and the four biggest players just agreed — at least on paper — not to fight it with walled gardens. Whether rivals like Anthropic and Google join will decide if this is a standard or a club.</p>
+          <p class="players"><strong>Key:</strong> Nvidia; OpenAI; Microsoft; Notion; Anthropic (MCP); Google (A2A).</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a><a href="https://cloudintelligence.com/daily-ai-cloud-intelligence-brief-2026-12-07" target="_blank" rel="noopener">Cloud Intelligence ↗</a></div>
+        </article>
+        <article class="story half" id="muse-eu" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · Meta</span><span>Dec 7, 2026</span></div>
+          <h3>Meta launches Muse in the EU</h3>
+          <p>Meta's personal AI agent Muse is <strong>now available to anyone aged 18 and over in the EU on iOS, Android, muse.ai and inside WhatsApp — free for most use, with paid plans for heavier usage — three months after the US launch</strong>. It runs on Muse Spark, Meta Superintelligence Labs' first model, and launches with local partners in each market (trivago, idealo, SIXT and GetYourGuide in Germany; Fnac, Accor and Carrefour in France). AI glasses support follows in the months ahead.</p>
+          <p><strong>Why it matters:</strong> Muse inside WhatsApp puts an agent that can shop, book and fill in forms in front of hundreds of millions of Europeans — the biggest distribution test yet for agentic AI, under the EU's rules.</p>
+          <p class="players"><strong>Key:</strong> Meta; Meta Superintelligence Labs.</p>
+          <div class="sources"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/" target="_blank" rel="noopener">PYMNTS ↗</a><a href="https://testedintelligence.com/meta-muse-ai-agent-eu-launch/" target="_blank" rel="noopener">Tested Intelligence ↗</a></div>
+        </article>
+        <article class="story half" id="brockman-number-two" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · OpenAI</span><span>Financial Times profile, Dec 7, 2026</span><span class="caveat">Disputed in part</span></div>
+          <h3>Greg Brockman becomes OpenAI's de facto number two ahead of IPO</h3>
+          <p>The Financial Times reports OpenAI president <strong>Greg Brockman has become Sam Altman's de facto number two and most plausible successor, overseeing more than half of the $852 billion company — compute infrastructure, engineering, product, design, revenue and marketing — as OpenAI shifts into “full management mode” ahead of a planned IPO</strong>. OpenAI disputes parts of the portrayal; the FT also reports OpenAI's quarterly operating loss runs 25 times Anthropic's and its latest funding round unravelled.</p>
+          <p><strong>Why it matters:</strong> Who runs OpenAI into its IPO decides how product, enterprise sales and compute spending are prioritised — and the profile lands a week after Anthropic's record IPO while OpenAI paused its own.</p>
+          <p class="players"><strong>Key:</strong> Greg Brockman; Sam Altman; OpenAI.</p>
+          <div class="sources"><a href="https://mlq.ai/news/greg-brockman-emerges-as-openais-de-facto-number-two-overseeing-more-than-half-the-company-ahead-of-ipo-ft-reports/" target="_blank" rel="noopener">MLQ.ai ↗</a><a href="https://dealroom.co/news/other-lh419u-greg-brockman-openais-leader-in-waiting/" target="_blank" rel="noopener">Dealroom ↗</a></div>
+        </article>
+        <article class="story half" id="gemini-neon-search" data-cat="company">
+          <div class="meta"><span class="tag">Company &amp; Product · Google</span><span>Dec 7, 2026</span><span class="caveat">Single-sourced</span></div>
+          <h3>Google's Gemini 4 Neon reaches Search's AI Mode for paid users</h3>
+          <p>Google has <strong>released Gemini 4 Neon — its deep-thinking model unveiled in November — to Google Search users in AI Mode, for AI Pro or Ultra subscribers</strong>.</p>
+          <p><strong>Caveat:</strong> single-sourced (Gadgets 360).</p>
+          <p><strong>Why it matters:</strong> Google's most capable reasoning model is now in front of Search's paying users — the quietest way to put a frontier model in front of hundreds of millions of people.</p>
+          <p class="players"><strong>Key:</strong> Google.</p>
+          <div class="sources"><a href="https://turbo.gadgets360.com/en/ai/meta-superintelligence-labs-announced-mark-zuckerberg-openai-google-deepmind-anthropic-8808905" target="_blank" rel="noopener">Gadgets 360 ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">04 / FUNDING &amp; BUSINESS</div><h2>Betting on the agent web layer</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="ora-raise" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Business · Ora</span><span>Dec 6, 2026</span></div>
+          <h3>Agent-infrastructure startup Ora raises $75M</h3>
+          <p>Ora, which works with Google, Anthropic and OpenAI on standards for how AI agents interact with websites, <strong>raised $75 million across a Sequoia/Index-led seed and a Bessemer-led Series A at a $435 million valuation</strong>. The company says agents using its purpose-built interfaces complete tasks 170% more often at 95% lower cost than scraping ordinary web pages.</p>
+          <p><strong>Why it matters:</strong> The agent economy needs a new web layer — purpose-built interfaces instead of scraping — and investors just priced that bet at nearly half a billion dollars.</p>
+          <p class="players"><strong>Key:</strong> Ora; Sequoia; Index Ventures; Bessemer.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">05 / POLICY &amp; SAFETY</div><h2>Access over law, a pause that won't happen, courts stir</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="uk-ai-law" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · UK Government / BBC</span><span>Dec 7, 2026</span></div>
+          <h3>UK rejects new AI law, citing risk to access to frontier models</h3>
+          <p>Business Secretary Jonathan Reynolds said on BBC's Sunday with Laura Kuenssberg that <strong>the UK government won't pursue a standalone AI law to restrain frontier development, arguing new legislation could cut Britain off from fast-moving foreign-built models</strong> and risk the US restricting the AI Security Institute's early access to unreleased systems. The comments came the same day MI6 chief Blaise Metreweli warned of AI's “potentially catastrophic” risks.</p>
+          <p><strong>Why it matters:</strong> The UK has effectively chosen access over legislation — betting that staying close to the frontier labs matters more than writing its own rules.</p>
+          <p class="players"><strong>Key:</strong> Jonathan Reynolds; UK AI Security Institute; Blaise Metreweli.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="amodei-pause" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Anthropic / X</span><span>Dec 7, 2026</span></div>
+          <h3>Anthropic's Amodei calls for a global, verifiable AI pause that includes China — and puts the odds near zero</h3>
+          <p>Dario Amodei said <strong>Anthropic and the US AI industry should not pause unilaterally, but would support a truly global, verifiable pause if China joined too — “I think the chances of that happening are very low.”</strong> His realistic alternative is a coordinated global slowdown built from strong regulation in democracies, chip export controls, anti-distillation measures and tighter lab security, which he thinks could buy one to two extra years for safety and alignment work.</p>
+          <p><strong>Why it matters:</strong> The cleanest statement yet of Anthropic's position — endorsing the destination while declining every unilateral step — and it lands five days after Bernie Sanders demanded exactly the unilateral pause Amodei is declining.</p>
+          <p class="players"><strong>Key:</strong> Dario Amodei; Anthropic.</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/236" target="_blank" rel="noopener">AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="altman-crypto" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · OpenAI / The a16z Show</span><span>Dec 6, 2026</span></div>
+          <h3>Sam Altman: government “should set the plan and the rules of engagement” on cryptography — and “we are on the eve of the singularity”</h3>
+          <p>On The a16z Show, Altman said <strong>the US government wants to oversee leading AI companies' cryptography work and that he thinks it is right: encryption is “a special case” because governments have large security stakes</strong>. He said he knows of no impending immediate crisis, expects models very good at math to “find serious flaws in current cryptographic systems,” and called for “common limits” on how fast and how far recursive self-improvement is allowed to go. Separately: “the SF crowd is right that we are on the eve of the singularity.”</p>
+          <p><strong>Why it matters:</strong> The CEO of the lab with the most to lose from research restrictions publicly conceded the government's claim to jurisdiction — on the same day Reuters reported his company had already stopped the work.</p>
+          <p class="players"><strong>Key:</strong> Sam Altman; OpenAI.</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/236" target="_blank" rel="noopener">AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="raw-story-dmca" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Second Circuit</span><span>Dec 7, 2026</span></div>
+          <h3>Second Circuit revives Raw Story and AlterNet's DMCA suit against OpenAI</h3>
+          <p>The Second Circuit Court of Appeals <strong>vacated dismissal of a copyright-management-information lawsuit against OpenAI brought by news outlets Raw Story and AlterNet, ruling 2-1 that OpenAI's alleged stripping of bylines and copyright notices during text extraction for ChatGPT training plausibly caused the concrete injury needed for standing</strong>. The ruling doesn't decide whether OpenAI violated the DMCA; it sends the case back to the district court for further proceedings.</p>
+          <p><strong>Why it matters:</strong> A second appellate door opens for publishers suing over training data — and the standing question, long the industry's best defense, is getting harder to win.</p>
+          <p class="players"><strong>Key:</strong> Raw Story; AlterNet; OpenAI; Second Circuit.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="ebay-ai-toys" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · eBay</span><span>Dec 6, 2026</span></div>
+          <h3>eBay bans sale of AI chatbot toys for children worldwide</h3>
+          <p>eBay <strong>updated its global product-safety policy to prohibit listings of toys marketed to children 16 and under that connect to a companion AI chatbot</strong>, after an NBC News investigation and independent testing found some products generating inappropriate or violent responses. The move follows Amazon's removal of similar AI toys from its US and Canadian stores earlier in the week amid pressure from over 150 child-advocacy groups.</p>
+          <p><strong>Why it matters:</strong> The AI-toy safety crackdown has now spread from Amazon to eBay — platforms are writing the rules for children's AI companions before regulators do.</p>
+          <p class="players"><strong>Key:</strong> eBay; Amazon; NBC News.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+        <article class="story half" id="meta-layoff-suit" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Meta</span><span>Dec 6, 2026</span></div>
+          <h3>26 current and former Meta employees sue over alleged AI-driven layoff selections</h3>
+          <p>Twenty-six current and former Meta employees sued the company, <strong>alleging it used a “constellation” of internal AI-assisted scoring systems — including performance ratings, AI-token-consumption metrics and an internal tool called Metamate — to select employees for its roughly 8,000-person May 2026 layoff</strong>, and that the inputs disproportionately penalized workers who had taken protected medical or family leave. Meta disputes the claims, saying workforce decisions are made by people, not AI.</p>
+          <p><strong>Why it matters:</strong> The first major lawsuit testing whether AI-assisted layoff selection can be discriminatory — and whether “the model chose” is a defense.</p>
+          <p class="players"><strong>Key:</strong> Meta.</p>
+          <div class="sources"><a href="https://www.code4u.app/digest" target="_blank" rel="noopener">Code4U AI Daily Digest ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Monday, December 7, 2026, plus significant late-breaking items from December 6–7, 2026. Items dated earlier are flagged with their dates.</li>
+          <li>Items based on a single source are flagged as such — check the caveats before citing them elsewhere.</li>
+          <li><strong>Invariant subspace counterexample (Models &amp; Research):</strong> the Anthropic/Claude result and OpenAI's Poincaré claim from last week are unverified preprints — no peer review yet.</li>
+          <li><strong>Tencent's HyMath (Models &amp; Research):</strong> headline number is contested — 52 problems solved by Hy4 alone, 65 combined with HyProver.</li>
+          <li><strong>Brockman profile (Company &amp; Product):</strong> rests largely on anonymous sources; OpenAI disputes parts of it.</li>
+          <li><strong>Gemini 4 Neon in Search (Company &amp; Product):</strong> single-sourced (Gadgets 360).</li>
+          <li>Stories are organized by category and ranked by significance, with source links on every item.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are unverified, single-sourced, or still unconfirmed — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Tuesday, December 8, 2026. Coverage: December 7, 2026, plus late-breaking December 6–7 items. Sources linked per story.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 8, 2026.<br>18 items across 5 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

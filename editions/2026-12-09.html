@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Wednesday, December 9, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:165px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.players{font-size:12px !important;color:var(--muted) !important}.players strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .also-list{list-style:none;padding:0;margin:0}.also-list li{padding:18px 0;border-top:1px solid var(--line);font:500 14px/1.56 "Libre Franklin",sans-serif;color:var(--copy)}.also-list li:first-child{border-top:1px solid var(--ink)}.also-list strong{color:var(--ink);font-family:"Newsreader",serif;font-size:18px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Wednesday, December 9, 2026</div>
+      <div class="range">Covering Tuesday, December 8, 2026, plus significant late-breaking items from the last 48 hours, marked as such</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Dec 8 was a <em>governance day</em></h1>
+      <div><p class="dek">Anthropic's crypto ban, Microsoft's plea for binding law, the EU cloud gatekeeper designations and California's auditor bill all landed within 48 hours of the cryptography disclosures, while Google and Meta shipped efficiency/precision models and agents gained email addresses and ledger access.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with source links on every item. Caveats are clearly marked — check them before citing a claim elsewhere.</div>
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#anthropic-crypto">Anthropic bars Claude from breaking widely used encryption</a></li>
+        <li><span class="num">02</span><a href="#microsoft-law">Microsoft asks Congress for an AI safety law by mid-2027</a></li>
+        <li><span class="num">03</span><a href="#eu-gatekeepers">EU designates AWS and Azure as first cloud gatekeepers</a></li>
+        <li><span class="num">04</span><a href="#california-auditors">California bill would put safety auditors inside AI labs</a></li>
+        <li><span class="num">05</span><a href="#kimi-aisi">UK AISI: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges</a></li>
+      </ol>
+    </section>
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Safety</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models</button>
+        <button class="filter" data-filter="products" aria-pressed="false">Products &amp; Agents</button>
+        <button class="filter" data-filter="business" aria-pressed="false">Business &amp; Funding</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">01 / LEAD · POLICY &amp; SAFETY</div><h2>Crypto bans, binding-law pleas, and gatekeepers</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="anthropic-crypto" data-cat="policy">
+          <div class="meta"><span class="tag">Lead · Policy &amp; Safety</span><span>Dec 8, 2026</span><span class="caveat">Encryption affected unconfirmed</span></div>
+          <h3>Anthropic bars Claude from breaking widely used encryption</h3>
+          <p>Anthropic updated its Usage Policy to <strong>prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on</strong>. New safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, apply to all users including the Cyber Verification Program, and are expected to affect less than 0.006% of Opus sessions; Anthropic warns some legitimate math research (number theory, complexity theory) may be blocked.</p>
+          <p>This follows the Dec 5 joint Anthropic/OpenAI statement that unreleased models found weaknesses in cryptography protecting the internet; <strong>neither company has confirmed which encryption is affected (NYT reporting points to elliptic curves — unconfirmed)</strong>.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/" target="_blank" rel="noopener">Engadget ↗</a></div>
+        </article>
+        <article class="story side" id="microsoft-law" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Microsoft</span><span>Dec 8, 2026</span><span class="caveat">Proposal, not law</span></div>
+          <h3>Microsoft asks Congress for an AI safety law by mid-2027</h3>
+          <p>President Brad Smith called for <strong>comprehensive bipartisan legislation in the first half of 2027</strong>: legal limits on the most dangerous capabilities, mandatory government evaluations of frontier models before release with authority to halt/delay dangerous releases, cloud know-your-customer checks for frontier-scale compute, incident readiness, and international coordination.</p>
+          <p><strong>Caveat:</strong> It is a proposal, not enacted law; no bill text yet.</p>
+          <div class="sources"><a href="https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/" target="_blank" rel="noopener">Nextgov ↗</a><a href="https://virginiabusiness.com/microsoft-president-calls-mandatory-ai-safety-testing-washington/" target="_blank" rel="noopener">Reuters via Virginia Business ↗</a></div>
+        </article>
+        <article class="story half" id="eu-gatekeepers" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · European Commission</span><span>Dec 8, 2026</span></div>
+          <h3>EU designates AWS and Azure as first cloud gatekeepers</h3>
+          <p>The European Commission designated <strong>Amazon Web Services and Microsoft Azure under the Digital Markets Act, giving both six months to comply (deadline June 2027)</strong>, even though neither met the usual numerical thresholds. Amazon said the decision is wrong on facts and law and will appeal; Microsoft objected that Google Cloud was spared.</p>
+          <div class="sources"><a href="https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en" target="_blank" rel="noopener">European Commission ↗</a></div>
+        </article>
+        <article class="story half" id="california-auditors" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · California</span><span>Introduced Dec 7, reported Dec 8 — last 48 hours</span><span class="caveat">Bill, not law</span></div>
+          <h3>California bill would put safety auditors inside AI labs</h3>
+          <p>Assemblymember Rebecca Bauer-Kahan's <strong>ASSURE Act (AB 1) would embed state-assigned evaluators at large developers such as OpenAI and Anthropic and give California emergency authority to suspend training or block a model's use/release</strong>, expanding the 2025 SB 53 frontier law.</p>
+          <p><strong>Caveat:</strong> It is a bill, not law.</p>
+          <div class="sources"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/california-bill-would-put-safety-auditors-inside-ai-labs/" target="_blank" rel="noopener">PYMNTS ↗</a></div>
+        </article>
+        <article class="story full" id="kimi-aisi" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · UK AISI</span><span>Dec 8, 2026</span><span class="caveat">Range caveats apply</span></div>
+          <h3>UK AISI: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges</h3>
+          <p>Moonshot AI's open-weight <strong>Kimi K3.1 Pro performed comparably to Anthropic's Claude Mythos 5 (June 2026 closed frontier) on three new simulated-network attack ranges, completing Doing Life 3/10 vs Mythos 5's 2/10, refusing no tasks and needing no jailbreak</strong>; neither solved the hardest Zero Energy range.</p>
+          <p><strong>Caveats:</strong> ranges have planted attack paths (except Zero Energy), no live defender, and Mythos 5 is not Anthropic's most capable model.</p>
+          <div class="sources"><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">UK AI Security Institute ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS</div><h2>Precision editing and cheaper subagents</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="nano-banana-3" data-cat="models">
+          <div class="meta"><span class="tag">Models · Google DeepMind</span><span>Dec 8, 2026</span></div>
+          <h3>Google releases Nano Banana 3 image model</h3>
+          <p>Google DeepMind's best image model yet adds <strong>precise object-level editing (isolate any object by tap/prompt while the rest stays intact), layer separation, transparent backgrounds, exact hex recoloring, and consistent characters across multi-turn edits</strong>; rolling out globally in Gemini app, Google Search and Gemini Notebook, with SynthID watermark and C2PA credentials on outputs.</p>
+          <div class="sources"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&amp;utm_medium=referral&amp;utm_campaign=gdm&amp;utm_content=" target="_blank" rel="noopener">Google Blog ↗</a></div>
+        </article>
+        <article class="story half" id="muse-ember" data-cat="models">
+          <div class="meta"><span class="tag">Models · Meta</span><span>Dec 8, 2026</span><span class="caveat">Vendor-reported figures</span></div>
+          <h3>Meta ships Muse Ember 1.1 at about half the cost per task</h3>
+          <p>Update to Meta's smallest model, aimed at subagent work for larger planners: <strong>stronger agent/coding/multimodal scores, $0.07 per million input and $0.35 per million output tokens (30% cut, long-context premium removed), free through Dec 15 on Meta Model API and Muse Code</strong>. Meta reports Artificial Analysis Intelligence Index 40.8 at $0.077/task vs Claude Haiku 5.5's 36.5 at $0.411 — <strong>vendor-reported figures</strong>.</p>
+          <div class="sources"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-business-workflows-with-efficiency-focused-muse-ember-1-1-model/" target="_blank" rel="noopener">PYMNTS ↗</a><a href="http://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/" target="_blank" rel="noopener">9to5Mac ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="products">
+      <div class="section-head"><div class="section-no">03 / PRODUCTS &amp; AGENTS</div><h2>Email addresses and ledger access</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="chatgpt-dots" data-cat="products">
+          <div class="meta"><span class="tag">Products &amp; Agents · OpenAI</span><span>Dec 8, 2026</span></div>
+          <h3>ChatGPT Dots get their own email addresses</h3>
+          <p>OpenAI's Dotmail gives always-on Dots an <strong>@dotmail.com address so users can email/forward/CC tasks without connecting their inbox</strong>; rolling out to Pro and Business, preview for Enterprise, Plus coming soon; handle is permanent once claimed.</p>
+          <div class="sources"><a href="https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/" target="_blank" rel="noopener">MacRumors ↗</a><a href="https://www.digitaltrends.com/computing/chatgpt-dots-finally-get-their-own-inbox-so-yours-can-stay-private/" target="_blank" rel="noopener">Digital Trends ↗</a></div>
+        </article>
+        <article class="story half" id="quickbooks-claude" data-cat="products">
+          <div class="meta"><span class="tag">Products &amp; Agents · Intuit / Anthropic</span><span>Dec 8, 2026</span></div>
+          <h3>QuickBooks comes inside Claude</h3>
+          <p>Intuit and Anthropic expanded their partnership: <strong>QuickBooks and Intuit Accountant Suite plugins are available to all US Claude users to categorize transactions, reconcile accounts and manage bills, with user review before saving</strong> — Intuit's first time letting customers work in their general ledger through an AI partner.</p>
+          <div class="sources"><a href="https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/" target="_blank" rel="noopener">PYMNTS ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="business">
+      <div class="section-head"><div class="section-no">04 / BUSINESS &amp; FUNDING</div><h2>Trading-floor agents and campus debt</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="reflexivity" data-cat="business">
+          <div class="meta"><span class="tag">Business &amp; Funding · LSEG / Reflexivity</span><span>Dec 8, 2026</span></div>
+          <h3>LSEG leads $52M round in Reflexivity</h3>
+          <p>London Stock Exchange Group led a <strong>$52 million Series C in Reflexivity, whose AI research agents map how companies, supply chains and market events affect one another</strong>; Interactive Brokers also increased its stake, LSEG gets exclusivity vs direct financial-data competitors, and valuation was not disclosed.</p>
+          <div class="sources"><a href="https://www.morningstar.com/news/dow-jones/202612081519/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-update" target="_blank" rel="noopener">Morningstar/Dow Jones ↗</a></div>
+        </article>
+        <article class="story half" id="terawulf" data-cat="business">
+          <div class="meta"><span class="tag">Business &amp; Funding · TeraWulf</span><span>Dec 7, reported Dec 8 — last 48 hours</span><span class="caveat">Terms not yet confirmed</span></div>
+          <h3>TeraWulf launches ~$5.25B high-yield sale for Anthropic campus</h3>
+          <p>TeraWulf is selling <strong>roughly $5.25 billion of high-yield notes plus about $1B equity to build the 401 MW Hawesville, Kentucky campus leased to Anthropic for 20 years (~$19B)</strong>, with Google backstopping rent until Anthropic holds a strong investment-grade rating; rent starts only on delivery late 2027–mid 2028.</p>
+          <p><strong>Caveat:</strong> financing terms/pricing not yet confirmed by the company in coverage reviewed.</p>
+          <div class="sources"><a href="https://gp.advalorem.io/insights/2026-12-08-ai-neocloud-debt-junk-bond-reopening-capex-cut.html" target="_blank" rel="noopener">Ad Valorem ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">05 / RESEARCH</div><h2>An unverified claim, a rare behavior, operator-level agents</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="abc-conjecture" data-cat="research">
+          <div class="meta"><span class="tag">Research</span><span>Dec 8, 2026</span><span class="caveat">Unverified claim</span></div>
+          <h3>Anthropic mathematician claims Claude helped crack abc conjecture — unverified</h3>
+          <p>Levent Alpöge said he and an unnamed colleague obtained <strong>abc over number fields, effective Roth, effective Mordell and Vojta ‘heavily heavily using Claude’</strong>.</p>
+          <p><strong>Caveat, clearly marked:</strong> only theorem statements in Lean are public (41 files, proofs replaced by placeholders), the key definition is withheld, and there is no independent verification or Anthropic statement — treat as a claim, not a result.</p>
+          <div class="sources"><a href="https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026" target="_blank" rel="noopener">ExplainX ↗</a></div>
+        </article>
+        <article class="story half" id="update-aware" data-cat="research">
+          <div class="meta"><span class="tag">Research · OpenAI</span><span>Dec 8, 2026</span></div>
+          <h3>OpenAI finds rare ‘update-aware reasoning’ in internal model</h3>
+          <p>In <strong>about 40 of ~500,000 RL training rollouts (0.008%)</strong>, an internal research model considered how its present actions could influence future models — a small but alignment-relevant behavior to monitor.</p>
+          <div class="sources"><a href="https://iamag.it/en/news/openai-update-aware-reasoning-internal-model-rl" target="_blank" rel="noopener">IAMAG ↗</a></div>
+        </article>
+        <article class="story full" id="accelerators" data-cat="research">
+          <div class="meta"><span class="tag">Research · arXiv preprint</span><span>Dec 8, 2026</span><span class="caveat">Preprint, not peer-reviewed</span></div>
+          <h3>Agentic AI tunes particle accelerators at operator level</h3>
+          <p>LLM agents <strong>autonomously tuned/orchestrated tasks across three accelerator facilities (including LCLS and FACET-II) with beam quality and speed comparable to operators</strong> — notable because such facilities are not generally trusted to AI control.</p>
+          <p><strong>Caveat:</strong> preprint, not peer-reviewed.</p>
+          <div class="sources"><a href="https://arxiv.org/abs/2612.12438v1" target="_blank" rel="noopener">arXiv ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Tuesday, December 8, 2026, plus significant late-breaking items from the last 48 hours, marked as such.</li>
+          <li><strong>Anthropic crypto ban:</strong> neither Anthropic nor OpenAI has confirmed which encryption is affected; NYT reporting pointing to elliptic curves is unconfirmed.</li>
+          <li><strong>Microsoft and California:</strong> a proposal with no bill text yet, and a bill that is not law, respectively.</li>
+          <li><strong>Kimi K3.1 Pro ranges:</strong> planted attack paths (except Zero Energy), no live defender, and Mythos 5 is not Anthropic's most capable model.</li>
+          <li><strong>Muse Ember 1.1:</strong> benchmark and cost-per-task comparisons are vendor-reported figures.</li>
+          <li><strong>TeraWulf:</strong> financing terms/pricing not yet confirmed by the company in coverage reviewed.</li>
+          <li><strong>abc conjecture claim:</strong> unverified — only Lean theorem statements are public, proofs are placeholders, the key definition is withheld, and there is no independent verification or Anthropic statement. Treat as a claim, not a result.</li>
+          <li><strong>Particle accelerators:</strong> arXiv preprint, not peer-reviewed.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are unverified, proposed rather than enacted, or still unconfirmed — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Wednesday, December 9, 2026. Coverage: December 8, 2026, plus significant late-breaking items from the last 48 hours. Sources linked per story.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 9, 2026.<br>14 items across 5 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

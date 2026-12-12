@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Saturday, December 12, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story code{font:500 13px/1.4 "DM Mono",monospace}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Saturday, December 12, 2026</div>
+      <div class="range">Covering Friday, December 11, 2026, plus significant late-breaking items from the last 48 hours</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>GPT-6.3 Astra ships at <em>a tenth of Fable's task cost</em> as California prepares AI shutdown rules</h1>
+      <div><p class="dek">OpenAI's new flagship competes on cost-per-task rather than raw score, Meta's own long-horizon benchmark shows how far personal agents are from reliable, and California and Congress both moved on emergency-stop authority for frontier AI in the same week.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Caveats are clearly marked — check them before citing a claim elsewhere.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#gpt-63-astra">OpenAI ships GPT-6.3 Astra</a></li>
+        <li><span class="num">02</span><a href="#psival">Meta's PSIVal: best agent passes 27.6%</a></li>
+        <li><span class="num">03</span><a href="#california-order">California prepares AI shutdown rules</a></li>
+        <li><span class="num">04</span><a href="#safe-ai-act">33 groups back the SAFE AI Act</a></li>
+        <li><span class="num">05</span><a href="#deepseek-ipo">DeepSeek reportedly targets ~$250B IPO</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="top" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="companies" aria-pressed="false">Companies &amp; Products</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Infrastructure</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="top">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>Cheaper tasks, unreliable agents, new stop rules</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="gpt-63-astra" data-cat="top">
+          <div class="meta"><span class="tag">Top Story · OpenAI</span><span>Dec 11, 2026</span><span class="caveat">Vendor-reported benchmarks</span></div>
+          <h3>OpenAI ships GPT-6.3 Astra, 24 days after GPT-6.2</h3>
+          <p>The new flagship is rolling out in <strong>ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise</strong>, and in the API as <code>gpt-6.3-astra</code>. API pricing is unchanged at <strong>$8 input / $0.40 cached input / $40 output per million tokens</strong>, while Plus, Pro and Business usage allowances have <strong>tripled</strong>. Astra adds <strong>native audio and video understanding</strong> and a persistent mode that can work on one problem for hours — reportedly more than a day.</p>
+          <p>OpenAI reports <strong>67.3% on Terminal-Bench 4.1 at $4.40/task</strong>, against Claude Fable 5.2's 65.8% at $49.98 and Gemini 4 Neon's 61.2% at $5.82. Independent boards differ: <strong>Vals puts Astra #1 overall</strong>, while <strong>Artificial Analysis puts it #2</strong> behind Fable 5.2 on its composite index.</p>
+          <p><strong>Caveat:</strong> benchmark figures are largely OpenAI-reported; treat exact cost ratios as harness-dependent.</p>
+          <div class="sources"><a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/" target="_blank" rel="noopener">9to5Mac ↗</a><a href="https://latent.tokyo/en/articles/2026-12-12-gpt-6-3-astra-cost-cyber-persistence" target="_blank" rel="noopener">LATENT ↗</a></div>
+        </article>
+
+        <article class="story side" id="psival" data-cat="top">
+          <div class="meta"><span class="tag">Top Story · Meta</span><span>Dec 11, 2026</span><span class="caveat">Private benchmark · Vendor-reported</span></div>
+          <h3>Meta's PSIVal: best personal agent passes only 27.6% of months-long tasks</h3>
+          <p>Meta Superintelligence Labs introduced <strong>PSIVal</strong>, 37 simulated scenarios unfolding over weeks and months — buying a home, caring for a parent, switching careers — grading memory, adaptivity, discretion, privacy, budgets and not wasting user attention. The strongest model, <strong>Muse Wonder Full, passed 27.6% of rollouts</strong>: at least one of five attempts on 51.4% of scenarios, all five on just 5.4%, at ~$23 per rollout. Muse Ember 1.1 managed 10.9% at ~$0.25.</p>
+          <p><strong>Caveat:</strong> private benchmark, Meta models only, vendor-reported, no public leaderboard — the shape of the result matters more than the ranking.</p>
+          <div class="sources"><a href="https://alphasignal.ai/news/meta-s-psival-catches-top-ai-agents-failing-72-of-real-life-tasks" target="_blank" rel="noopener">AlphaSignal ↗</a><a href="https://cryptobriefing.com/meta-superintelligence-labs-psival-benchmark/" target="_blank" rel="noopener">Crypto Briefing ↗</a></div>
+        </article>
+
+        <article class="story half" id="california-order" data-cat="top">
+          <div class="meta"><span class="tag">Top Story · California</span><span>Dec 11, 2026</span><span class="caveat">Creates no new legal duties</span></div>
+          <h3>California orders agencies to prepare AI shutdown and self-improvement rules</h3>
+          <p>Gov. <strong>Gavin Newsom</strong> signed <strong>Executive Order N-16-26</strong> directing agencies to draft metrics on automated AI R&amp;D to inform deliberations on capping recursive self-improvement, prepare risk-containment guidance for <strong>orderly emergency shutdowns of large frontier developers</strong>, and — within 72 hours — direct state entities to retire weak encryption for AI/quantum-robust methods.</p>
+          <p><strong>Caveat:</strong> the order creates no new legal duties or shutdown authority — that requires legislation; Newsom leaves office in January.</p>
+          <div class="sources"><a href="https://sigmalawgroup.com/blog/2026-12-12-california-ai-executive-order-n-16-26/" target="_blank" rel="noopener">Sigma Law Group ↗</a><a href="https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/" target="_blank" rel="noopener">IVN ↗</a></div>
+        </article>
+
+        <article class="story half" id="safe-ai-act" data-cat="top">
+          <div class="meta"><span class="tag">Top Story · US Congress</span><span>Dec 11, 2026</span><span class="caveat">Discussion draft — no bill number</span></div>
+          <h3>33 groups back the SAFE AI Act</h3>
+          <p>A coalition spanning AI safety, child protection, consumer advocacy and tech accountability — including <strong>Americans for Responsible Innovation, Encode, Common Sense Media and Public Citizen</strong> — urged incoming congressional leaders to pass the bipartisan Jacobs/Maloy/Beyer draft: <strong>mandatory federal safety standards and independent evaluations</strong> for frontier developers (≥10<sup>26</sup> operations threshold), <strong>emergency authority to limit or halt automated AI R&amp;D</strong> with judicial review, penalties up to <strong>$10M/day</strong>, and a federal floor that does not preempt stronger state laws.</p>
+          <p><strong>Caveat:</strong> still a discussion draft with no bill number; House Energy and Commerce may take up AI policy in late Jan/early Feb 2027; signer count reported as 33 (Axios) vs 34 (coalition letter).</p>
+          <div class="sources"><a href="https://chipdispatch.com/articles/33-groups-push-congress-to-pass-safe-ai-act-limits-on-self-improving-ai" target="_blank" rel="noopener">Chip Dispatch ↗</a><a href="https://cryptobriefing.com/advocacy-groups-back-safe-ai-act/" target="_blank" rel="noopener">Crypto Briefing ↗</a></div>
+        </article>
+
+        <article class="story full" id="deepseek-ipo" data-cat="top">
+          <div class="meta"><span class="tag">Top Story · DeepSeek</span><span>Reported Dec 10 · Developing Dec 11, 2026</span><span class="caveat">Unconfirmed report</span></div>
+          <h3>DeepSeek reportedly targets ~$250B Shanghai IPO valuation</h3>
+          <p>Reuters, citing two people familiar, says DeepSeek aims to file for a <strong>STAR Market listing by Feb 6, 2027</strong>, with trading around mid-2027, at roughly <strong>triple its reported October valuation</strong>.</p>
+          <p><strong>Caveat:</strong> unconfirmed — DeepSeek has not commented, no prospectus has been filed, and the valuation and timetable are not final; on a reported ~$1B revenue run rate, ~$250B is roughly 250x sales.</p>
+          <div class="sources"><a href="https://www.breakingviews.com/ddb76cfb4026/columns/breaking-view/chinas-vc-push-ups-stakes-deepseek-ipo-2026-12-11/" target="_blank" rel="noopener">Reuters Breakingviews ↗</a><a href="https://cdsnews.com/article/deepseek-reportedly-targets-250-billion-valuation-for-shanghai-ipo-563846/" target="_blank" rel="noopener">CDS News ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="companies">
+      <div class="section-head"><div class="section-no">02 / COMPANIES &amp; PRODUCTS</div><h2>A delayed gadget, a robotics deal, new cache pricing</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="openai-gadget" data-cat="companies">
+          <div class="meta"><span class="tag">Companies &amp; Products · OpenAI</span><span>Dec 11, 2026</span><span class="caveat">Form factor unconfirmed</span></div>
+          <h3>OpenAI's first gadget will not be shown until 2027</h3>
+          <p>OpenAI confirmed to Fortune it will <strong>not give a first look at its Jony Ive consumer hardware device in 2026</strong> as planned; the reveal slips to 2027, the year sales were already expected. No reason was given.</p>
+          <p><strong>Unconfirmed:</strong> the reported form factor is a portable, screen-free smart speaker built around the Dots assistant.</p>
+          <div class="sources"><a href="https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/" target="_blank" rel="noopener">Reuters ↗</a><a href="https://thethreshold.media/blog/openai-device-reveal-delayed-2027-what-we-know" target="_blank" rel="noopener">The Threshold ↗</a></div>
+        </article>
+
+        <article class="story half" id="bfl-mimic" data-cat="companies">
+          <div class="meta"><span class="tag">Companies &amp; Products · Black Forest Labs</span><span>Dec 10, 2026</span><span class="caveat">Company claim unverified</span></div>
+          <h3>Black Forest Labs acquires mimic robotics in nine-figure deal</h3>
+          <p>The FLUX image/video lab bought Zurich-based <strong>mimic robotics</strong>; its 60+ employees form <strong>Black Forest Labs Robotics</strong>, taking headcount past 175 and aiming FLUX models at factory robot arms. The exact price is undisclosed.</p>
+          <p><strong>Caveat:</strong> BFL calls it Europe's largest robotics-startup acquisition — a company claim, unverified.</p>
+          <div class="sources"><a href="https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html" target="_blank" rel="noopener">GlobeNewswire ↗</a><a href="https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics" target="_blank" rel="noopener">WIRED ↗</a></div>
+        </article>
+
+        <article class="story full" id="gemini-cache" data-cat="companies">
+          <div class="meta"><span class="tag">Companies &amp; Products · Google</span><span>Announced Dec 11, 2026 · Effective Jan 12, 2027</span></div>
+          <h3>Google sets Gemini 4 cache-write pricing</h3>
+          <p>From <strong>January 12, 2027</strong>, writing a prompt to the Gemini API cache on Gemini 4 models will cost <strong>1.25x the input rate ($3.75/M on Neon)</strong>, in exchange for a guaranteed 5-minute read window at <strong>95% off</strong>.</p>
+          <div class="sources"><a href="https://ai.vi.ki/releases" target="_blank" rel="noopener">AI Releases Tracker ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">03 / RESEARCH</div><h2>Reading brains, automating research</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="brain-decoder" data-cat="research">
+          <div class="meta"><span class="tag">Research · Meta FAIR</span><span>Dec 10, 2026</span><span class="caveat">Unreviewed manuscript</span></div>
+          <h3>Meta Brain Perception Decoder reconstructs video, sound and language from fMRI</h3>
+          <p>FAIR's Brain &amp; AI team released a generative model reconstructing <strong>continuous video, audio and language from up to 30 seconds of fMRI</strong>, recorded while four volunteers watched 60 hours of films. The authors say it recovers the gist, not pixel-faithful scenes.</p>
+          <p><strong>Caveat:</strong> unreviewed manuscript, four participants, scanner-bound — not everyday mind-reading.</p>
+          <div class="sources"><a href="https://postcutoff.com/e/2026-12-10-meta-brain-perception-decoder-fmri-video-sound-language/" target="_blank" rel="noopener">Post-Cutoff ↗</a></div>
+        </article>
+
+        <article class="story half" id="mini-frontier-lab" data-cat="research">
+          <div class="meta"><span class="tag">Research · arXiv</span><span>Dec 10, 2026</span><span class="caveat">Preprint — no independent replication</span></div>
+          <h3>Mini-Frontier-Lab benchmarks agents automating AI research</h3>
+          <p>A new benchmark emulating the <strong>frontier-model development loop</strong>, built to test whether agents can train language models from scratch.</p>
+          <p><strong>Caveat:</strong> preprint, with no independent replication yet.</p>
+          <div class="sources"><a href="https://thesingularityreport.com/compute/2026/12/12/mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from-scratch" target="_blank" rel="noopener">The Singularity Report ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">04 / FUNDING &amp; INFRASTRUCTURE</div><h2>Cooling, sensing, and training data</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="karman" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Infrastructure · Karman Industries</span><span>Dec 11, 2026</span><span class="caveat">Company claims · Pre-commercial</span></div>
+          <h3>Karman Industries raises $320M at $1.6B to cool AI data centers</h3>
+          <p>The Series B was co-led by <strong>Interlagos and Riot Ventures</strong>, with Google, Microsoft, Jane Street and Vertiv participating. Its 10MW supercritical-CO<sub>2</sub> Heat Processing Unit claims to <strong>replace five chillers with zero water use and &gt;10% less power</strong>; the Torrance Gigawerx-1 factory targets 2GW/year, first units in summer 2027, with claimed demand above 3GW.</p>
+          <p><strong>Caveat:</strong> performance figures are company claims, pre-commercial.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html" target="_blank" rel="noopener">GlobeNewswire ↗</a></div>
+        </article>
+
+        <article class="story half" id="zainar" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Infrastructure · ZaiNar</span><span>Announced Dec 10, 2026</span><span class="caveat">Single-sourced</span></div>
+          <h3>ZaiNar raises $190M at $3.5B for spatial sensing over existing networks</h3>
+          <p>The Series A2 was co-led by <strong>Steve Jurvetson and IfMagic Ventures</strong>. ZaiNar's software turns existing <strong>5G and Wi-Fi into 3D spatial sensors</strong> for robots and workers, with no new hardware.</p>
+          <p><strong>Caveat:</strong> covered here from a single roundup source.</p>
+          <div class="sources"><a href="http://globlematch.ai/blog/robotics-funding-daily-december-11-2026" target="_blank" rel="noopener">GlobleMatch ↗</a></div>
+        </article>
+
+        <article class="story full" id="delightful" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Infrastructure · Delightful AI</span><span>Dec 11, 2026</span><span class="caveat">No benchmarks or named customers yet</span></div>
+          <h3>Delightful AI exits stealth with $12.5M seed</h3>
+          <p><strong>Nava Ventures</strong> led the round, with a16z speedrun, Monta Vista, Juniper and Innospark participating. The startup turns <strong>unpublished scientific and clinical records — including failed experiments</strong> — into graded RL training environments, and has opened a paid expert network.</p>
+          <p><strong>Caveat:</strong> no published benchmarks or named customers yet.</p>
+          <div class="sources"><a href="https://bigtechandai.com/news/delightful-ai-raises-12-5m-seed/" target="_blank" rel="noopener">Big Tech and AI ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Friday, December 11, 2026, plus significant late-breaking items from the last 48 hours.</li>
+          <li>Astra's benchmark figures are largely vendor-reported, and cost-per-task ratios vary by harness.</li>
+          <li>PSIVal is a private benchmark covering Meta models only — read the shape of the result, not the ranking.</li>
+          <li>California's executive order and the SAFE AI Act create no immediate legal duties; both need legislation to bite.</li>
+          <li>DeepSeek's IPO valuation and timetable are unconfirmed; the company has not commented.</li>
+          <li>Funding-round performance claims (Karman, ZaiNar, Delightful AI) are pre-commercial company claims.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are vendor-reported, unconfirmed, single-sourced, or from preprints — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Saturday, December 12, 2026. Coverage window Friday, December 11, 2026, plus significant late-breaking items from the last 48 hours. Items flagged as vendor-reported, unconfirmed or single-sourced should be read with that caveat.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 12, 2026.<br>13 items across 4 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

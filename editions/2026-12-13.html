@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Sunday, December 13, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story code{font:500 13px/1.4 "DM Mono",monospace}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Sunday, December 13, 2026</div>
+      <div class="range">Covering Saturday, December 12, 2026, plus significant late-breaking items from the last 48 hours</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>OpenAI claims a proof of the extended Riemann hypothesis — <em>and the Lean checks pass</em></h1>
+      <div><p class="dek">Twelve manuscripts from an unreleased internal model landed Saturday, with independent formal checks passing within hours — but human review is still pending. The same 48 hours brought a state AI-cyber emergency, shutdown prep in California, and Anthropic delaying its next training run.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Caveats are clearly marked — several of today's biggest items are single-sourced, reported, or unreviewed, so check them before citing a claim elsewhere.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#riemann-proof">OpenAI claims extended Riemann proof</a></li>
+        <li><span class="num">02</span><a href="#emergency-powers">Maryland emergency, CA shutdown prep, NSPM-19</a></li>
+        <li><span class="num">03</span><a href="#openai-ipo">OpenAI reportedly targets H1 2027 IPO</a></li>
+        <li><span class="num">04</span><a href="#anthropic-model-7">Anthropic Model 7 crosses R&amp;D threshold</a></li>
+        <li><span class="num">05</span><a href="#google-mercor">Google reportedly pauses Mercor work</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="top" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Safety</button>
+        <button class="filter" data-filter="companies" aria-pressed="false">Companies &amp; Products</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Infrastructure</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="top">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>A claimed proof, emergency powers, a delayed training run</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="riemann-proof" data-cat="top research">
+          <div class="meta"><span class="tag">Top Story · OpenAI</span><span>Dec 12, 2026</span><span class="caveat">Claim unreviewed — human review pending</span></div>
+          <h3>OpenAI posts claimed proof of extended Riemann hypothesis; independent Lean checks pass</h3>
+          <p>OpenAI added <strong>12 manuscripts from an unnamed, unreleased internal model</strong> to its openai/math repository — manuscripts dated Dec 11, added Dec 12 — headlined by a <strong>~145-page claimed proof of the extended Riemann hypothesis for Dedekind zeta functions</strong> (the classical Riemann hypothesis is the rational-number case), plus claims on the <strong>abc conjecture and Schanuel's conjecture</strong>. Dan Roberts announced the release; Sam Altman reposted it.</p>
+          <p>Within hours, <strong>MIT's Andrew Sutherland and Waterloo's Michael Rubinstein independently rebuilt the Lean formalization</strong> — roughly <strong>1,081 modules and 199,784 lines</strong> — and reported that all kernel and checker replays pass, depending only on Lean's three standard axioms.</p>
+          <p><strong>Caveat:</strong> machine checks validate the formal statements as encoded — not yet that the definitions faithfully match the claimed theorems or that the human-readable argument is correct. Human mathematical review is still pending, and OpenAI itself calls the manuscripts raw research data.</p>
+          <div class="sources"><a href="https://freshsynapse.com/articles/openai-extended-riemann-hypothesis-lean-proof-2026-12-13/" target="_blank" rel="noopener">Fresh Synapse ↗</a><a href="https://agentscamp.com/news/2026-12-13-openai-extended-riemann-hypothesis-lean-verification" target="_blank" rel="noopener">AgentsCamp ↗</a><a href="https://neuralbrew.ai/en/articles/2026/12/openai-extended-riemann-hypothesis-lean-proof-independent-checks/" target="_blank" rel="noopener">Neural Brew ↗</a></div>
+        </article>
+
+        <article class="story side" id="emergency-powers" data-cat="top policy">
+          <div class="meta"><span class="tag">Top Story · Policy</span><span>Dec 11, 2026</span><span class="caveat">AI attribution asserted, not evidenced</span></div>
+          <h3>Maryland declares AI-cyber emergency; California preps shutdowns; White House issues NSPM-19</h3>
+          <p>Gov. <strong>Wes Moore</strong> signed <strong>Executive Order 01.01.2026.23</strong> declaring a state of emergency over a wave of AI-driven cybersecurity incidents — including the <strong>BEACON unemployment-insurance system taken offline</strong> — and deployed National Guard cyber specialists. Per AP reporting cited in coverage, Maryland is the <strong>first U.S. state to declare an emergency on this basis</strong>. The same day, California's Gov. Newsom signed <strong>Executive Order N-16-26</strong> (shutdown and containment prep — see Policy section) and the White House published <strong>NSPM-19</strong>, ordering federal civilian agencies to use AI to inventory, assess and fix exposed systems on <strong>30/60/90-day deadlines</strong>.</p>
+          <p><strong>Caveat:</strong> the declaration and the BEACON disruption are confirmed, but Maryland offered no public technical evidence for the AI attribution and no federal agency had confirmed it — read the attribution as officially asserted, not evidenced.</p>
+          <div class="sources"><a href="https://onthewire.ai/article/daily-update-12-december-2026-openai-releases-gpt-6-3-astra-and-says-it-meets-th" target="_blank" rel="noopener">On The Wire ↗</a><a href="https://www.ogunsecurity.com/post/us-state-cyber-emergency-maryland-fact-check" target="_blank" rel="noopener">Ogun Security ↗</a><a href="https://morningtokens.com/issues/2026-12-12/" target="_blank" rel="noopener">Morning Tokens ↗</a></div>
+        </article>
+
+        <article class="story half" id="openai-ipo" data-cat="top companies">
+          <div class="meta"><span class="tag">Top Story · OpenAI</span><span>Reported Dec 11–12, 2026</span><span class="caveat">Single-sourced — reported, not announced</span></div>
+          <h3>OpenAI reportedly targets H1 2027 IPO above $1.25T private valuation</h3>
+          <p>Business Insider reports OpenAI has privately told IPO-industry contacts it is <strong>optimistic about listing in the first half of 2027</strong>, aiming to be ready early in the year and using <strong>Anthropic's market cap as its valuation comparable</strong>. CFO <strong>Sarah Friar</strong> and President <strong>Greg Brockman</strong> have publicly said only "sometime in 2027," and pricing would need to exceed the recent <strong>$1.25 trillion private round</strong>.</p>
+          <p><strong>Caveat:</strong> single original report (Business Insider, people familiar), widely relayed. No date, size or valuation is set, and OpenAI declined comment.</p>
+          <div class="sources"><a href="https://www.siliconreport.com/openai-aims-for-first-half-2027-ipo-business-insider-reports" target="_blank" rel="noopener">Silicon Report ↗</a><a href="https://www.tradingview.com/news/stocktwits:2bd64247a094b:0-openai-reportedly-eyes-ipo-in-first-half-of-2027/" target="_blank" rel="noopener">TradingView / Stocktwits ↗</a></div>
+        </article>
+
+        <article class="story half" id="anthropic-model-7" data-cat="top policy">
+          <div class="meta"><span class="tag">Top Story · Anthropic</span><span>Dec 10 update · Reported Dec 11–12, 2026</span></div>
+          <h3>Anthropic Model 7 crosses automated R&amp;D threshold; pretraining delayed to Jan 2027</h3>
+          <p>Anthropic said its internal, unreleased <strong>Model 7</strong> — its current best — crosses its Responsible Scaling Policy <strong>"Automated R&amp;D in key domains" threshold</strong> via dramatic acceleration (AECI slope central estimate <strong>2.17x</strong>, 95% CI 1.74–2.67x), not full substitution for researchers. Catastrophic risk from automated AI R&amp;D moved from <strong>low to uncertain</strong>, the next frontier pretraining run was pushed from Nov 2026 to <strong>at least January 2027</strong> for weight security and alignment, and a trial <strong>14-day wait</strong> will apply before new frontier models aid capability research. Smaller research and post-training continue — a pacing move, not a halt.</p>
+          <div class="sources"><a href="https://capitalandcompute.net/blog/anthropic-model-7-automated-ai-research/" target="_blank" rel="noopener">Capital and Compute ↗</a><a href="https://www.tao.media/anthropic-says-model-7-crosses-ai-rd-threshold-delays-next-frontier-training-run/" target="_blank" rel="noopener">TAO Media ↗</a><a href="https://appdevelopermagazine.com/anthropic-risk-report-delays-frontier-training/" target="_blank" rel="noopener">App Developer Magazine ↗</a></div>
+        </article>
+
+        <article class="story full" id="google-mercor" data-cat="top companies">
+          <div class="meta"><span class="tag">Top Story · Google / Mercor</span><span>Forbes Dec 11 · TechCrunch Dec 12, 2026</span><span class="caveat">Unconfirmed by either company</span></div>
+          <h3>Google reportedly pauses work with Mercor amid distillation dispute</h3>
+          <p>Google, one of Mercor's largest customers, has <strong>reportedly suspended work</strong> with the <strong>$20B-valued</strong> expert-data startup. Neither company has confirmed the scope, reason or duration, and a Forbes source said the pause was <strong>unrelated to Mercor's China business</strong>. The context is contested: rival Micro1 alleged Chinese labs gain via distillation plus U.S. expert data, and an anonymous claimed employee accused Mercor — claims CEO <strong>Brendan Foody denied</strong>, citing a strict policy, China at under 1% of revenue, and China work being wound down.</p>
+          <p><strong>Caveat:</strong> single original source (Forbes, two people familiar). Treat the pause as reported and unconfirmed, and the distillation allegation as denied and unverified.</p>
+          <div class="sources"><a href="https://breakline.news/story/google-pauses-mercor-work-forbes-reports" target="_blank" rel="noopener">Breakline ↗</a><a href="https://www.zeniteq.com/news/google-reportedly-pauses-mercor-work-amid-china-dispute-z0afb4" target="_blank" rel="noopener">Zeniteq ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">02 / RESEARCH</div><h2>Self-improvement scenarios, grid relief in milliseconds</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="rsi-paper" data-cat="research">
+          <div class="meta"><span class="tag">Research · Anthropic Institute</span><span>Dec 10 paper · Reported Dec 11–12, 2026</span><span class="caveat">Model extrapolation — not a forecast</span></div>
+          <h3>219 scenarios: most reach superhuman-level index by late 2028 / early 2029</h3>
+          <p>Six authors — five from the Anthropic Institute, one from Stanford GSB — model recursive self-improvement in <strong>Working Paper 2026-04</strong>. In <strong>69% of 216 main-grid cases</strong> the Anthropic Epoch Capabilities Index passes 300 by end-2028 absent pacing — <strong>94%</strong> if compute grows more important, <strong>44%</strong> if compute's share stays constant. It matters because it quantifies, with heavy caveats, why Anthropic simultaneously raised risk ratings and delayed pretraining.</p>
+          <p><strong>Caveat:</strong> the authors stress the percentages are a parameter grid, not probabilities, and the views are theirs, not necessarily Anthropic's.</p>
+          <div class="sources"><a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener">The Decoder ↗</a><a href="https://aifrontierpost.com/articles/anthropic-economists-ai-outpace-humans-2028/" target="_blank" rel="noopener">AI Frontier Post ↗</a></div>
+        </article>
+
+        <article class="story half" id="canos" data-cat="research">
+          <div class="meta"><span class="tag">Research · Google DeepMind</span><span>Reported Dec 11–12, 2026</span><span class="caveat">Single-sourced here — not yet deployed</span></div>
+          <h3>DeepMind's CANOS models relieve grid congestion in milliseconds</h3>
+          <p><strong>CANOS-PST</strong> (phase-shifting transformers) and <strong>CANOS-Switch</strong> (topology switching) pair graph neural networks with a differentiable power-flow solver. On synthetic networks, CANOS-PST cut line overloads <strong>31%</strong>, matching a traditional optimizer <strong>2–3 orders of magnitude faster</strong>; CANOS-Switch cut overloads <strong>21%</strong>. DeepMind says expert evaluation and offline testing against live operations are required before any control-room use.</p>
+          <p><strong>Caveat:</strong> single digest source in this research pass — verify against DeepMind's primary post. Promising applied ML, not yet deployed.</p>
+          <div class="sources"><a href="https://news.poweryourprocess.ai/digest/2026-12-12" target="_blank" rel="noopener">AI News Tracker ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">03 / POLICY &amp; SAFETY</div><h2>Shutdown prep, open letters, new agendas</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="california-nspm" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · California / White House</span><span>Dec 11, 2026</span></div>
+          <h3>California orders AI shutdown prep; White House issues NSPM-19</h3>
+          <p>Gov. <strong>Gavin Newsom's Executive Order N-16-26</strong> directs California agencies to draft <strong>automated-AI-research disclosure metrics</strong>, containment and <strong>orderly-shutdown guidance</strong>, and to retire weak encryption — preparation for pending bills (<strong>SB 27 Keeping Human Control, AB 1 ASSURE</strong>) rather than direct regulation of companies. The same day, the White House's <strong>NSPM-19</strong> ordered federal civilian agencies to use AI to inventory, assess and fix exposed systems on 30/60/90-day deadlines. Together with Maryland, Dec 11 marks an executive-branch escalation from voluntary frameworks toward emergency powers.</p>
+          <div class="sources"><a href="https://onthewire.ai/article/daily-update-12-december-2026-openai-releases-gpt-6-3-astra-and-says-it-meets-th" target="_blank" rel="noopener">On The Wire ↗</a><a href="https://www.linkedin.com/pulse/ai-governance-week-brakes-being-drafted-ratish-kumar-fb19f" target="_blank" rel="noopener">Global AI Governance Weekly ↗</a></div>
+        </article>
+
+        <article class="story half" id="cryptographers-letter" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · Open letter</span><span>Dec 11 letter · Signatories grew through Dec 13, 2026</span></div>
+          <h3>200+ cryptographers demand labs restore frontier access for defensive research</h3>
+          <p>After the labs' Dec 5 disclosure that unreleased models found weaknesses in widely used cryptography — and Anthropic's Dec 8 usage-policy ban on developing novel cryptanalytic attacks, even for Cyber Verification Program members — <strong>213–227 researchers</strong> (counts vary by snapshot date), including <strong>Martin Hellman, Cynthia Dwork, Dan Boneh, Bruce Schneier</strong> and AES designers <strong>Joan Daemen and Vincent Rijmen</strong>, asked for access under narrow safeguards. Their argument: restricting defenders does not stop attackers. Neither lab had publicly responded in Dec 11–12 reporting.</p>
+          <div class="sources"><a href="https://news.sulat.com/2026/12/13/cryptographers-open-letter/" target="_blank" rel="noopener">Sulat News ↗</a><a href="https://chipdispatch.com/articles/140-cryptographers-demand-anthropic-and-openai-reopen-ai-models" target="_blank" rel="noopener">Chip Dispatch ↗</a></div>
+        </article>
+
+        <article class="story half" id="warren-agenda" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · US Senate</span><span>Dec 9 speech · Reported Dec 11, 2026</span><span class="caveat">Agenda only — no bill text yet</span></div>
+          <h3>Warren lays out AI agenda: new regulator, ban on self-improving models</h3>
+          <p>Sen. <strong>Elizabeth Warren</strong>, incoming Senate Banking Committee chair (Democrats take the majority Jan 3), proposed a <strong>new federal AI agency</strong>, government inspectors inside labs, <strong>banning self-improving models</strong>, blocking releases that fail government safety standards, tighter chip-export rules, and civil and criminal liability — <strong>including jail if someone is hurt</strong>. The speech landed amid the Nvidia chip-export investigation (a Lutnick hearing, with Nvidia board testimony planned).</p>
+          <p><strong>Caveat:</strong> no bill text yet — the significance is agenda-setting by an incoming gavel-holder, not enacted law.</p>
+          <div class="sources"><a href="https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f" target="_blank" rel="noopener">Wall Street Journal ↗</a><a href="https://readtokentimes.com/en/story/warren-ai-agenda-jail-self-improving-ban/" target="_blank" rel="noopener">Token Times ↗</a></div>
+        </article>
+
+        <article class="story half" id="trace-act" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · US House</span><span>Introduced Dec 9 · Analysis Dec 11–12, 2026</span><span class="caveat">In committee — not law</span></div>
+          <h3>TRACE Act would require ID checks for foreign open-weight model downloads</h3>
+          <p>Reps. <strong>Josh Gottheimer and John Moolenaar's</strong> bipartisan <strong>TRACE Act (H.R. 11301)</strong> would require platforms like Hugging Face and GitHub to register uploaders (government ID) and downloaders (name, country, affiliation, verified email/phone) of covered models, agents and tools from foreign entities of concern — including <strong>fine-tuned, distilled and quantized derivatives</strong> — with Commerce setting a parameter threshold. If enacted, it would matter for every developer pulling Qwen/DeepSeek-class weights. (The separate SAFE AI discussion draft of Dec 2 targets frontier developers.)</p>
+          <div class="sources"><a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools" target="_blank" rel="noopener">Gottheimer House release ↗</a><a href="https://www.neonrev.com/news/trace-act-safe-ai-act-open-weight-models" target="_blank" rel="noopener">NeonRev ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="companies">
+      <div class="section-head"><div class="section-no">04 / COMPANIES &amp; PRODUCTS</div><h2>Astra's follow-on, decision models, media as code</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="astra-copilot" data-cat="companies">
+          <div class="meta"><span class="tag">Companies &amp; Products · OpenAI / GitHub</span><span>Dec 11–12, 2026</span></div>
+          <h3>GPT-6.3 Astra reaches Copilot GA; Arena ranks it #2 at far lower cost</h3>
+          <p>Follow-on to the Dec 11 launch covered in yesterday's edition: <strong>GPT-6.3 Astra is now generally available in GitHub Copilot</strong> for Pro+/Max/Business/Enterprise at <strong>$8/$40 per 1M tokens</strong>, with GitHub claiming terminal parity-or-better versus 6.2 on fewer tokens and nearly <strong>2x the real code-review issues of GPT-6.1 Sol</strong>. Independent Arena / Artificial Analysis figures reported Dec 12 put <strong>Astra Max second</strong> (Intelligence Index <strong>64</strong> vs Claude Fable 5.2 at 65; Agent Arena 1385) at roughly <strong>a quarter to a third of Fable's cost per task</strong> — alongside a higher <strong>64% hallucination rate</strong> on AA-Omniscience. OpenAI's Tibo also said Dec 12 that Astra was running slower than usual while compute was shifted to fix it.</p>
+          <div class="sources"><a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener">GitHub Changelog ↗</a><a href="https://www.eyssen.ai/blog/latest-ai-news-35/latest-ai-news-december-12-2026-649" target="_blank" rel="noopener">eYssen ↗</a><a href="https://techxplore.com/news/2026-12-openai-ai.html" target="_blank" rel="noopener">TechXplore / AFP ↗</a></div>
+        </article>
+
+        <article class="story half" id="decision-models" data-cat="companies">
+          <div class="meta"><span class="tag">Companies &amp; Products · GitHub / Cloudflare</span><span>Dec 12, 2026 · Dec 11, 2026</span></div>
+          <h3>Copilot decision models enter preview; Cloudflare ships Clef 2 and open-sources Infire</h3>
+          <p>GitHub's <strong>decision models</strong> — structured yes/no, multiple-choice and scoring with probabilities in one pass — are now programmatically available across the Copilot SDK and clients on all plans (<strong>up to 32 questions per request</strong>; gpt-6-luna-decisions, microsoft-decision-1-1), aimed at agent routing and classification without a full chat turn; pricing is unpublished. Cloudflare followed the same pattern: <strong>Clef 2</strong>, an open-weight (Apache 2.0) decision model on Workers AI at <strong>$0.24/M input tokens</strong>, plus open-sourcing its Rust <strong>Infire</strong> inference engine as a reference implementation it no longer plans to deploy itself, pivoting to vLLM/SGLang.</p>
+          <div class="sources"><a href="https://maccus.fr/en/github-copilot-decision-models/" target="_blank" rel="noopener">Maccus ↗</a><a href="https://blog.cloudflare.com/open-sourcing-infire/" target="_blank" rel="noopener">Cloudflare Blog ↗</a></div>
+        </article>
+
+        <article class="story half" id="media-updates" data-cat="companies">
+          <div class="meta"><span class="tag">Companies &amp; Products · Midjourney / Alibaba / Google</span><span>Dec 9–11 · Reported Dec 11–12, 2026</span></div>
+          <h3>Midjourney V9 goes default; Qwen-SVG generates media as code; SynthID adds C2PA</h3>
+          <p><strong>Midjourney</strong> moved all users to <strong>V9</strong> (longer prompts, typography and paragraph text, diagrams, Thinking mode, 4K upscaler, redesigned site; V8.2 rollback available). Alibaba's <strong>Qwen-SVG</strong> represents image, animation, subtitles and sound entirely as editable SVG/CodeAudio in one browser-playable file — a striking paradigm demo, but with <strong>no benchmarks, size, training data or weights released</strong>. Google's <strong>SynthID Detector</strong> now reads <strong>C2PA Content Credentials</strong> alongside watermarks (partners include OpenAI, NVIDIA, Apple and new partner HeyGen), and the Verify AI API is GA for images — allowlist-only, no published price; a low score or missing manifest does not prove human origin.</p>
+          <div class="sources"><a href="https://www.my2cents.ai/news/2026-12-12/" target="_blank" rel="noopener">My2Cents ↗</a><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener">Google Blog ↗</a><a href="https://news.poweryourprocess.ai/digest/2026-12-12" target="_blank" rel="noopener">AI News Tracker ↗</a></div>
+        </article>
+
+        <article class="story half" id="bienenelfe" data-cat="companies">
+          <div class="meta"><span class="tag">Companies &amp; Products · Aleph Alpha</span><span>Dec 12, 2026 digest</span><span class="caveat">Single-sourced in this pass</span></div>
+          <h3>Aleph Alpha releases Bienenelfe-Mini open-weight English–German MoE</h3>
+          <p>Aleph Alpha released <strong>Bienenelfe-Mini</strong>, an <strong>11.9B-total / 0.65B-active MoE</strong> English–German model under <strong>Apache 2.0</strong> that runs on a single GPU, used to test ideas before larger models. A small-model, open-weight item included for completeness; limited independent coverage was found.</p>
+          <div class="sources"><a href="https://www.eyssen.ai/blog/latest-ai-news-35/latest-ai-news-december-12-2026-649" target="_blank" rel="noopener">eYssen AI ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">05 / FUNDING &amp; INFRASTRUCTURE</div><h2>Capital rotates to the thermal bottleneck</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="karman" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Infrastructure · Karman Industries</span><span>Dec 11, 2026</span><span class="caveat">Performance figures are company claims</span></div>
+          <h3>Karman Industries raises $320M at $1.6B to cool AI data centers without water</h3>
+          <p>The <strong>$320M Series B</strong> was co-led by <strong>Interlagos and Riot Ventures</strong>, with Google, Microsoft, Jane Street and Vertiv participating, at a <strong>$1.6B post-money valuation</strong>. Karman unveiled its <strong>Gigawerx-1 factory in Torrance</strong>, designed for <strong>2GW/year</strong> of Heat Processing Units. Its 10MW supercritical-CO<sub>2</sub> HPU claims to <strong>replace five chillers, use zero water and cut electricity use by more than 10%</strong>, with claimed customer demand above 3GW. The signal: capital rotating from chips and models to the power and thermal bottleneck.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html" target="_blank" rel="noopener">GlobeNewswire ↗</a></div>
+        </article>
+
+        <article class="story half" id="funding-context" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Infrastructure · Tracker context</span><span>Dec 12, 2026 snapshot</span><span class="caveat">Older rounds resurfacing — context only</span></div>
+          <h3>Trackers log ~40 rounds / ~$4.4B — but the largest lines are older news</h3>
+          <p>Cutoff Report logged <strong>40 rounds totaling ~$4.4B disclosed on Dec 12</strong> — but the biggest lines are older announcements resurfacing in weekend tallies: <strong>Sierra's $1.75B</strong> (announced Nov 23) and <strong>Rogo $400M, Conduct $100M and Runlayer $90M</strong> (all Dec 10). They should not be read as Dec 12 news; the genuinely in-window large round verified in this edition is Karman's (Dec 11).</p>
+          <div class="sources"><a href="https://cutoffreport.com/posts/ai-startup-funding-roundup-2026-12-12" target="_blank" rel="noopener">Cutoff Report ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Saturday, December 12, 2026, plus significant late-breaking items from the last 48 hours. Several items originate Dec 9–10 (Anthropic Model 7 and the 219-scenario paper, Warren's speech, the TRACE Act, Midjourney V9, Qwen-SVG, SynthID) and are included as Dec 11–12 reporting and fallout.</li>
+          <li>The extended Riemann hypothesis claim is unreviewed: Lean checks validate the formal statements as encoded, not yet that the definitions match the theorems or the written argument is correct. Human review is pending.</li>
+          <li>Maryland's AI attribution for the cyber incidents is officially asserted, with no public technical evidence and no federal confirmation so far.</li>
+          <li>OpenAI's H1 2027 IPO timing is single-sourced (Business Insider via relays) — reported, not announced; OpenAI declined comment.</li>
+          <li>Google's reported pause with Mercor is unconfirmed by either company (single original source, Forbes); the distillation allegation against Mercor is denied and unverified.</li>
+          <li>The 219-scenario paper's percentages are a parameter grid, not probabilities or a forecast; CANOS and Bienenelfe-Mini are single-sourced in this pass; Karman's performance figures are pre-commercial company claims.</li>
+          <li>Weekend funding trackers recycle Nov 23–Dec 10 rounds (Sierra, Rogo, Conduct, Runlayer); only Karman is verified in-window at scale.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are vendor-reported, unconfirmed, single-sourced, or from preprints — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Sunday, December 13, 2026. Coverage window Saturday, December 12, 2026, plus significant late-breaking items from the last 48 hours. Items flagged as reported, unconfirmed or single-sourced should be read with that caveat.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 13, 2026.<br>17 items across 5 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

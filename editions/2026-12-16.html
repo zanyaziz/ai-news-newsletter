@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Wednesday, December 16, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story code{font:500 13px/1.4 "DM Mono",monospace}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line)}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item{border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Wednesday, December 16, 2026</div>
+      <div class="range">Covering Tuesday, December 15, 2026, plus significant late-breaking items from December 14</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Nvidia halts China shipments as labs expose a recruitment scheme and pitch <em>new oversight</em></h1>
+      <div><p class="dek">Nvidia suspended export-compliant chips to China, Anthropic, OpenAI and Meta jointly exposed a Russian AI-assisted recruitment operation, and both OpenAI and Anthropic pressed Washington for new forms of frontier-model oversight — on a day that also brought Apple Intelligence to China and $400M for AI safety testers.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Caveats are clearly marked — several of today's items rest on anonymous sourcing, vendor-reported figures, or single-outlet reporting, so check them before citing a claim elsewhere.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#nvidia-china">Nvidia halts China shipments</a></li>
+        <li><span class="num">02</span><a href="#skala-recruitment">Labs expose Russian recruitment scheme</a></li>
+        <li><span class="num">03</span><a href="#federal-agency">OpenAI pitches a federal AI agency</a></li>
+        <li><span class="num">04</span><a href="#google-lyria-decision">Google ships Lyria 4, Gemini Decision 2</a></li>
+        <li><span class="num">05</span><a href="#apple-china">Apple Intelligence launches in China</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="top" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Products</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research &amp; Safety</button>
+        <button class="filter" data-filter="business" aria-pressed="false">Companies &amp; Infrastructure</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Regulation</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="top">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>China pullback, a cross-platform exposure, and competing oversight pitches</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="nvidia-china" data-cat="top">
+          <div class="meta"><span class="tag">Top Story · Nvidia / China</span><span>Dec 15, 2026</span><span class="caveat">Anonymous sources</span></div>
+          <h3>Nvidia halts China shipments of export-compliant AI chips</h3>
+          <p>Reuters, citing <strong>two anonymous people familiar</strong>, reported Nvidia told Chinese customers it is <strong>suspending shipments of four AI chips permitted under US export controls</strong> — <strong>L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D</strong> — and <strong>cancelled planned December small-scale RTX Pro 5500 shipments</strong>.</p>
+          <p><strong>Why it matters:</strong> a reversal of Nvidia's China strategy amid bipartisan US scrutiny. ByteDance, Alibaba and Tencent had reportedly ordered <strong>over 3 million RTX Pro 5500 cards worth over $35 billion</strong>, and <strong>China / Hong Kong revenue was $11.05 billion in the quarter ended Oct 25, 2026</strong>.</p>
+          <p><strong>Caveat:</strong> sources are anonymous; reason and duration were not stated.</p>
+          <div class="sources"><a href="https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece" target="_blank" rel="noopener">The Hindu BusinessLine (Reuters) ↗</a></div>
+        </article>
+
+        <article class="story side" id="skala-recruitment" data-cat="top">
+          <div class="meta"><span class="tag">Top Story · Anthropic / OpenAI / Meta</span><span>Dec 15, 2026</span></div>
+          <h3>Anthropic, OpenAI and Meta jointly expose Russian AI-assisted recruitment scheme</h3>
+          <p>The three companies said Moscow-based <strong>Skala Technologies</strong> misused their AI models / platforms to <strong>lure men from Africa, Asia and South America into fighting for Russia in Ukraine</strong> with promises of bonuses and noncombat roles, targeting <strong>up to 20 countries</strong>.</p>
+          <p>Anthropic said <strong>at least 190 people entered the pipeline in September 2026, 61 were processed for visas, at least 15 arrived in Russia, and one completed enlistment</strong>; OpenAI called it the <strong>most technically complex cross-platform deceptive operation it has seen</strong>. Skala said it operates within Russian law.</p>
+          <div class="sources"><a href="https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/" target="_blank" rel="noopener">Reuters ↗</a></div>
+        </article>
+
+        <article class="story full" id="federal-agency" data-cat="top policy">
+          <div class="meta"><span class="tag">Top Story · OpenAI / Anthropic</span><span>Dec 15, 2026</span><span class="caveat">Company proposal — not legislation</span></div>
+          <h3>OpenAI pitches a federal AI agency; Anthropic urges embedded evaluators</h3>
+          <p><strong>Sam Altman and Greg Brockman</strong> met Congress and Trump administration officials proposing a <strong>federal agency for the most powerful AI systems</strong> that could <strong>set capability limits, require safety checkpoints, inspect development, and halt developers that miss standards</strong>, paired with an <strong>international body</strong>.</p>
+          <p>The same day Anthropic published <strong>seven principles</strong> for laws requiring <strong>independent verification organizations embedded inside frontier labs</strong>, urging action in <strong>2027</strong>.</p>
+          <p><strong>Caveat:</strong> this is a company proposal, not legislation; no bill, sponsor, agency home, or funding model was announced.</p>
+          <div class="sources"><a href="https://policyquant.com/news/openai-altman-brockman-pitch-congress-new-federal-ai-agency-2026/" target="_blank" rel="noopener">PolicyQuant summarizing AP ↗</a><a href="https://postcutoff.com/e/2026-12-15-openai-federal-ai-agency-anthropic-embedded-evaluators/" target="_blank" rel="noopener">Post-Cutoff ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; PRODUCTS</div><h2>Music and decision models, Apple in China, and an open coding agent</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="google-lyria-decision" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Google / Nvidia</span><span>Dec 15, 2026</span><span class="caveat">Vendor-reported figures</span></div>
+          <h3>Google ships Lyria 4 and Gemini Decision 2; Nvidia answers with open Nemotron 3.5 Decision</h3>
+          <p><strong>Lyria 4</strong> (GA, <strong>$0.10/request</strong>) plans a timestamped song outline, builds around a user's recording, and edits single sections / stems for <strong>48kHz tracks up to five minutes</strong>, rolling out in <strong>Flow Music, Gemini API, AI Studio and the Gemini app</strong> for eligible Ultra subscribers.</p>
+          <p><strong>Gemini Decision 2</strong> returns <strong>calibrated probabilities for yes/no, choice and rubric questions</strong> over text / image / audio / video / PDF instead of generating text, at <strong>$0.10 per million input tokens with output free</strong>. Nvidia's open-weight <strong>8B Nemotron 3.5 Decision</strong> targets agent routing / tool selection at <strong>roughly 18ms per decision</strong>.</p>
+          <p><strong>Caveat:</strong> benchmark and latency figures are vendor-reported.</p>
+          <div class="sources"><a href="https://www.atlasnote.ai/en/brief/2026-12-16-daily" target="_blank" rel="noopener">Atlasnote ↗</a><a href="https://beevr.ai/blog/ai-model-releases-december-2026" target="_blank" rel="noopener">BeevR ↗</a></div>
+        </article>
+
+        <article class="story half" id="apple-china" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Apple / Alibaba</span><span>Dec 14–15, 2026</span></div>
+          <h3>Apple Intelligence finally launches in China, powered in part by Alibaba's Qwen</h3>
+          <p><strong>iOS / iPadOS / macOS 27.3</strong> bring Apple Intelligence to <strong>mainland China for the first time</strong>, with <strong>Qwen integrated into Siri, Writing Tools and Visual Intelligence</strong> behind a sign-in; <strong>Siri AI is not included</strong>.</p>
+          <p><strong>Why it matters:</strong> it ends a wait of more than two years and gives Alibaba distribution inside Apple's core surfaces.</p>
+          <div class="sources"><a href="https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/" target="_blank" rel="noopener">MacRumors ↗</a></div>
+        </article>
+
+        <article class="story half" id="sakana-code" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Sakana AI</span><span>Dec 15, 2026</span><span class="caveat">Company benchmarks — experimental</span></div>
+          <h3>Sakana AI open-sources Sakana Code and launches Fugu Max v2</h3>
+          <p>Sakana released its internal coding agent's <strong>core engine and CLI under Apache 2.0</strong> (macOS app; macOS / Linux CLI), with <strong>Fugu Max v2</strong>, an orchestration model routing subtasks across models, as default at <strong>$1.00 / $4.50 per million input / output tokens</strong>.</p>
+          <p><strong>Caveat:</strong> all benchmark claims are Sakana's own and not independently verified; the core / CLI are labeled experimental.</p>
+          <div class="sources"><a href="https://sakana.ai/sakana-code-release/" target="_blank" rel="noopener">Sakana AI ↗</a></div>
+        </article>
+
+        <article class="story half" id="pixverse-claude-voice" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Briefs</span><span>Dec 15, 2026</span></div>
+          <h3>PixVerse V7 and Claude Code voice (briefs)</h3>
+          <p>PixVerse launched <strong>V7</strong>, a flagship video model making <strong>up to 60 seconds of continuous video with native audio at up to 2K</strong>, reported <strong>#1 text-to-video on Artificial Analysis</strong>. Anthropic added <strong>voice conversations to Claude Code in beta</strong> for Pro, Max, Ultra and Team users.</p>
+          <div class="sources"><a href="https://www.startrise.io/models/" target="_blank" rel="noopener">Startrise ↗</a><a href="https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-12-16" target="_blank" rel="noopener">AI Frontier ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">03 / RESEARCH &amp; SAFETY</div><h2>Agent teams at scale and a cyber model that adapts live</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="anthropic-agents-scale" data-cat="research">
+          <div class="meta"><span class="tag">Research &amp; Safety · Anthropic</span><span>Dec 15, 2026</span><span class="caveat">Company figures — not independently reviewed</span></div>
+          <h3>Anthropic says 43,000 agents ran at once inside the company</h3>
+          <p>The Anthropic Institute reported <strong>about 43,000 concurrent agents</strong> on its most-used internal platform in <strong>October 2026</strong> versus <strong>about 5,300 employees</strong>, with <strong>72% of agents working in teams of 10 or more</strong> (up from 1% in March).</p>
+          <p><strong>Why it matters:</strong> a rare quantified look at agent-team scaling inside a frontier lab.</p>
+          <p><strong>Caveat:</strong> all figures are Anthropic's own, not independently reviewed, and volume overstates productivity.</p>
+          <div class="sources"><a href="https://www.thehindubusinessline.com/info-tech/anthropic-says-ai-agents-now-outnumber-employees-by-81/article71821258.ece" target="_blank" rel="noopener">The Hindu BusinessLine ↗</a></div>
+        </article>
+
+        <article class="story half" id="gpt6-cyber" data-cat="research">
+          <div class="meta"><span class="tag">Research &amp; Safety · OpenAI</span><span>Dec 15, 2026</span><span class="caveat">Company-reported — test conditions</span></div>
+          <h3>OpenAI's GPT-6 Cyber reliably exploited an NGINX flaw in tests</h3>
+          <p>OpenAI described <strong>'dynamic weird machine programming'</strong> in which GPT-6 Cyber <strong>inspected live heap memory and adapted its payload</strong>, achieving <strong>code execution in every trial</strong> against a vulnerable NGINX HTTP/2 build where a hardcoded exploit failed every time.</p>
+          <p><strong>Caveat:</strong> company-reported research under test conditions.</p>
+          <div class="sources"><a href="https://www.theinfomachine.fyi/daily/2026-12-16" target="_blank" rel="noopener">The Information Machine ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="business">
+      <div class="section-head"><div class="section-no">04 / COMPANIES, DEALS &amp; INFRASTRUCTURE</div><h2>A Sydney lease, a CPU mega-deal, and a licensing pact</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="anthropic-sydney" data-cat="business">
+          <div class="meta"><span class="tag">Companies · Anthropic / Macquarie</span><span>Dec 15, 2026</span></div>
+          <h3>Anthropic signs 15-year Sydney data-centre lease worth over US$1.9 billion</h3>
+          <p>Anthropic will be <strong>sole tenant</strong> of Macquarie Technology Group's <strong>55MW IC3 SuperWest facility in Sydney</strong>, in a deal worth <strong>more than A$3 billion</strong>, with <strong>phases billing from June 2027 through June 2028</strong>.</p>
+          <div class="sources"><a href="https://wtbx.com/2026/12/14/australias-macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/" target="_blank" rel="noopener">Reuters via WTBX ↗</a></div>
+        </article>
+
+        <article class="story half" id="cloudflare-deal-2" data-cat="business">
+          <div class="meta"><span class="tag">Companies · Cloudflare</span><span>Announced Dec 14, 2026</span><span class="caveat">Customer unnamed — company guidance</span></div>
+          <h3>Cloudflare lands $8.6+ billion AI compute deal</h3>
+          <p>A <strong>seven-year agreement</strong> with an unnamed leading US AI company: <strong>$7.9 billion for CPU compute infrastructure</strong> plus <strong>over $750 million in cloud services</strong>, with <strong>about $2.3 billion in incremental capex</strong> and capacity ramping through 2027.</p>
+          <p><strong>Caveat:</strong> customer unnamed; figures are company guidance.</p>
+          <div class="sources"><a href="https://cloudflare.net/news/news-details/2026/Cloudflare-Announces-8-6-Billion-Agreement-with-Leading-AI-Company/default.aspx" target="_blank" rel="noopener">Cloudflare ↗</a></div>
+        </article>
+
+        <article class="story full" id="nyt-google" data-cat="business">
+          <div class="meta"><span class="tag">Companies · New York Times / Google</span><span>Dec 15, 2026</span></div>
+          <h3>New York Times signs expanded AI licensing deal with Google</h3>
+          <p>The <strong>multiyear agreement</strong> lets Google use Times content in its AI products; per TheWrap it includes <strong>real-time summaries, short excerpts, and training on text-based content</strong>. <strong>Financial terms were not disclosed</strong>, and the Times continues suing other AI companies.</p>
+          <div class="sources"><a href="https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/" target="_blank" rel="noopener">Reuters ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">05 / FUNDING</div><h2>Safety testing and multi-agent coordination draw big rounds</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="goodfire-irregular" data-cat="funding">
+          <div class="meta"><span class="tag">Funding · Goodfire / Irregular</span><span>Dec 15, 2026</span></div>
+          <h3>AI safety testers Goodfire and Irregular each raise $200 million</h3>
+          <p>Interpretability startup <strong>Goodfire raised a $200M Series C led by NEA at a reported $2.1B valuation</strong>; frontier security lab <strong>Irregular raised a $200M Series B led by Greenoaks at a $1.5B valuation</strong>.</p>
+          <p><strong>Why it matters:</strong> outside auditing / testing of frontier models is becoming a large business as labs and regulators demand it.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.wcia.com/business/press-releases/accesswire/1552597/irregular-raises-200m-more-than-tripling-its-valuation-to-1-5b-as-frontier-ai-security-enters-a-new-era/" target="_blank" rel="noopener">ACCESS Newswire via WCIA ↗</a></div>
+        </article>
+
+        <article class="story half" id="all-purpose" data-cat="funding">
+          <div class="meta"><span class="tag">Funding · All Purpose</span><span>Dec 15, 2026</span></div>
+          <h3>All Purpose debuts with $180 million to coordinate multi-agent teams</h3>
+          <p>The <strong>NEA-led early-stage round</strong> (with Menlo, First Round, Sequoia and others) funds an <strong>adaptive configuration layer selecting models, tools, memory and human oversight</strong> for enterprise / government workflows; <strong>WSJ sources put valuation at $1 billion</strong>, which the company did not disclose.</p>
+          <div class="sources"><a href="https://decodenewsai.pages.dev/en/posts/2026-12-15-all-purpose-debuts-180-million-coordinate-multi-a217bd.html" target="_blank" rel="noopener">Decode News AI ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">06 / POLICY &amp; REGULATION</div><h2>A House passage, a UK order, and an unconfirmed attack report</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="create-ai-act" data-cat="policy">
+          <div class="meta"><span class="tag">Policy · US House</span><span>Dec 15, 2026</span></div>
+          <h3>CREATE AI Act passes the US House</h3>
+          <p><strong>H.R. 2385</strong> would establish the <strong>National AI Research Resource under the National Science Foundation</strong> to expand access to AI research tools.</p>
+          <div class="sources"><a href="https://vectorwire.ai/policy" target="_blank" rel="noopener">VectorWire policy tracker ↗</a></div>
+        </article>
+
+        <article class="story half" id="uk-meta-whatsapp" data-cat="policy">
+          <div class="meta"><span class="tag">Policy · UK CMA / Meta</span><span>Dec 14, 2026</span></div>
+          <h3>UK orders Meta to keep rival AI agents on WhatsApp</h3>
+          <p>The <strong>Competition and Markets Authority</strong> imposed an <strong>interim order</strong> requiring Meta to <strong>allow rival AI agents on WhatsApp on prior terms</strong> during its investigation.</p>
+          <div class="sources"><a href="https://logicoflogic.com/news/2026-12-15" target="_blank" rel="noopener">Logic of Logic — Dec 15 ↗</a></div>
+        </article>
+
+        <article class="story full" id="mercor-attack" data-cat="policy">
+          <div class="meta"><span class="tag">Policy · Mercor</span><span>Reported Dec 15, 2026</span><span class="caveat">Unconfirmed — single-outlet via secondary summary</span></div>
+          <h3>Reported Mercor cyberattack may have affected OpenAI and Google</h3>
+          <p>Forbes, citing <strong>five sources</strong>, reported AI data startup <strong>Mercor was hit by a major cyberattack in late November</strong> with days of disruption.</p>
+          <p><strong>Caveat:</strong> single-outlet reporting via secondary summary; treat as unconfirmed.</p>
+          <div class="sources"><a href="https://logicoflogic.com/news/2026-12-15" target="_blank" rel="noopener">Logic of Logic ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">2027</span><p>Anthropic urges action in 2027 on laws for embedded independent evaluators in frontier labs.</p></div>
+        <div class="watch-item"><span class="date">Jun 2027 – Jun 2028</span><p>Anthropic's Sydney IC3 SuperWest phases begin billing.</p></div>
+        <div class="watch-item"><span class="date">Through 2027</span><p>Cloudflare's $8.6B+ deal capacity ramps through 2027.</p></div>
+        <div class="watch-item"><span class="date">Rolling out</span><p>Lyria 4 in Flow Music, Gemini API, AI Studio and the Gemini app for eligible Ultra subscribers.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Tuesday, December 15, 2026, plus significant late-breaking items from December 14. Dates are shown on every item.</li>
+          <li>Nvidia's China halt rests on two anonymous Reuters sources; reason and duration were not stated. The federal-agency pitch is a company proposal, not legislation — no bill, sponsor, agency home, or funding model was announced.</li>
+          <li>Vendor-reported figures include Lyria 4 / Gemini Decision 2 / Nemotron latency and benchmarks, Sakana's benchmarks (also labeled experimental), Anthropic's 43,000-agent figures, and OpenAI's GPT-6 Cyber test results.</li>
+          <li>Cloudflare's customer is unnamed and its figures are company guidance. The Mercor attack report is single-outlet Forbes reporting via a secondary summary — treat as unconfirmed.</li>
+          <li>All Purpose's $1 billion valuation comes from WSJ sources; the company did not disclose it. The New York Times–Google deal's financial terms were not disclosed.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are anonymous-sourced, company-reported, unaudited, single-sourced, or proposals — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Wednesday, December 16, 2026. Coverage window Tuesday, December 15, 2026, plus significant late-breaking items from December 14. Items flagged as reported, unconfirmed or single-sourced should be read with that caveat.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 16, 2026.<br>17 items across 6 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

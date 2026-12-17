@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Thursday, December 17, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story code{font:500 13px/1.4 "DM Mono",monospace}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line)}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item{border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Thursday, December 17, 2026</div>
+      <div class="range">Covering Wednesday, December 16, 2026, plus significant late items from the last 48 hours</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Four states sue to halt frontier AI — the same day Google ships a cyber model it <em>won't sell to the public</em></h1>
+      <div><p class="dek">Attorneys general from four states asked a federal court to pause frontier model training and release until safety measures are in place, while Google DeepMind unveiled Gemini Titanium, a dedicated cybersecurity model restricted to vetted partners — alongside a $4B Databricks round, a reported $1.5B+ raise for Physical Intelligence, and Meta's new Muse image and video models.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Caveats are clearly marked — several of today's items rest on company-reported figures, source-attributed funding terms, or unreviewed preprints, so check them before citing a claim elsewhere.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#states-sue">Four states sue to halt frontier AI</a></li>
+        <li><span class="num">02</span><a href="#gemini-titanium">Google launches Gemini Titanium</a></li>
+        <li><span class="num">03</span><a href="#databricks-round">Databricks raises $4B at $236B</a></li>
+        <li><span class="num">04</span><a href="#physical-intelligence">Physical Intelligence reportedly raises $1.5B+</a></li>
+        <li><span class="num">05</span><a href="#meta-muse">Meta launches Muse Video 2 and Image 2</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="top" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Products</button>
+        <button class="filter" data-filter="business" aria-pressed="false">Business &amp; Funding</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Safety</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="top">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>A lawsuit to pause frontier AI, a locked-down cyber model, and two giant rounds</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="states-sue" data-cat="top policy">
+          <div class="meta"><span class="tag">Top Story · Policy / Safety</span><span>Dec 16, 2026</span><span class="caveat">Allegations untested — court has not ruled</span></div>
+          <h3>Four states sue to halt frontier model training and release</h3>
+          <p>The attorneys general of <strong>Rhode Island, New Mexico, Kentucky and New Hampshire</strong> — a bipartisan group — sued in <strong>federal court in Rhode Island</strong> against <strong>OpenAI, Anthropic, Google, Meta, SpaceX</strong> and the Chinese labs <strong>Alibaba, DeepSeek, Moonshot AI and Z.ai</strong>.</p>
+          <p>The suit seeks a <strong>preliminary injunction barring US companies from training or releasing high-risk frontier models until they establish safety</strong>, plus <strong>incident reporting, whistleblower protections and safety-research spending</strong>. <strong>No financial penalties are sought.</strong> Former OpenAI and Anthropic staff filed sworn statements in support.</p>
+          <p><strong>Caveat:</strong> the court has not ruled; the allegations are untested in court.</p>
+          <div class="sources"><a href="https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/" target="_blank" rel="noopener">USA TODAY ↗</a></div>
+        </article>
+
+        <article class="story side" id="gemini-titanium" data-cat="top models">
+          <div class="meta"><span class="tag">Top Story · Google DeepMind</span><span>Dec 16, 2026</span><span class="caveat">Company / partner-reported figures</span></div>
+          <h3>Google launches Gemini Titanium, a frontier cybersecurity model for vetted partners only</h3>
+          <p>Google DeepMind's <strong>dedicated cyber model</strong> covers <strong>vulnerability discovery, exploitation, pentesting, patching, malware reverse engineering, security operations and AI red teaming</strong>. Access is only via the new <strong>Fairwind Beacon</strong> tier for approved critical-infrastructure, government and security-testing partners, at a reported <strong>$6 per million input tokens / $30 per million output tokens</strong>.</p>
+          <p>Google says <strong>five outside teams found 100+ zero-days in 48 hours</strong> and its Chrome team found <strong>140 previously unknown Chromium flaws</strong>.</p>
+          <p><strong>Caveat:</strong> all benchmarks and figures are Google/partner-reported, not independently replicated; dual-use access is deliberately restricted.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        </article>
+
+        <article class="story half" id="databricks-round" data-cat="top business">
+          <div class="meta"><span class="tag">Top Story · Databricks</span><span>Dec 16, 2026</span></div>
+          <h3>Databricks raises $4B at a $236B valuation</h3>
+          <p>The round was <strong>led by TPG</strong> and co-led by <strong>Clearlake, J.P. Morgan Asset Management and T. Rowe Price</strong>. The company reported an <strong>~$8B annual revenue run-rate growing more than 70% year over year</strong>, with the capital directed at its <strong>Genie agents</strong> and the <strong>Unity Ontology</strong> context layer.</p>
+          <div class="sources"><a href="https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/" target="_blank" rel="noopener">Reuters ↗</a></div>
+        </article>
+
+        <article class="story half" id="physical-intelligence" data-cat="top business">
+          <div class="meta"><span class="tag">Top Story · Physical Intelligence</span><span>Dec 16, 2026</span><span class="caveat">Reported — source-attributed terms</span></div>
+          <h3>Physical Intelligence reportedly raises $1.5B+ at $20.6B and unveils pi1 robot model</h3>
+          <p>The reported round, led by existing backers <strong>Avenir and Lux Capital</strong>, takes total funding to <strong>~$3.5B</strong>. Its new <strong>pi1</strong> is an <strong>8B-parameter action-native multimodal robot model</strong> with a company-reported <strong>~6m53s task horizon versus 39s for pi0.7</strong>.</p>
+          <p><strong>Caveat:</strong> funding terms are source-attributed (Reuters / Forbes / SiliconANGLE), not confirmed in the company's own announcement; pi1 figures are company-reported and the model is in partner early access only.</p>
+          <div class="sources"><a href="https://pivotnews.ai/five/physical-intelligence-raises-1-5-billion-for-robot-ai" target="_blank" rel="noopener">Pivot News ↗</a></div>
+        </article>
+
+        <article class="story full" id="meta-muse" data-cat="top models">
+          <div class="meta"><span class="tag">Top Story · Meta Superintelligence Labs</span><span>Dec 16, 2026</span><span class="caveat">Capability claims are Meta's</span></div>
+          <h3>Meta launches Muse Video 2 and Muse Image 2</h3>
+          <p>The Meta Superintelligence Labs models power creation and editing in <strong>Muse and Meta AI</strong>, rolling out to <strong>Instagram, Edits, WhatsApp and Messenger</strong>, with a <strong>Meta Model API / Muse Code</strong> for developers. <strong>Video 2</strong> makes clips of up to <strong>30 seconds with synchronized audio and multi-scene extension</strong>; <strong>Image 2</strong> improves realism and editing. Outputs carry the <strong>Content Seal</strong> invisible watermark.</p>
+          <p><strong>Caveat:</strong> capability claims are Meta's; rollout timing per app is unclear.</p>
+          <div class="sources"><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/?noamp=mobile" target="_blank" rel="noopener">Meta ↗</a><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; PRODUCTS</div><h2>Real-time voice goes GA, an Anthropic platform day, and a fine-tuning shutdown</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="gemini-live" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Google</span><span>Dec 16, 2026</span><span class="caveat">Benchmark figures Google-reported</span></div>
+          <h3>Google Gemini Live 1 reaches GA, with Gemini Live Duplex 1 alongside</h3>
+          <p><strong>Live 1</strong> is a production real-time voice/video model with a reported <strong>70+ languages</strong>, available on the Gemini API's free and paid tiers. <strong>Duplex 1</strong> (v1beta) is Google's <strong>first full-duplex model</strong> — it can see, listen and talk simultaneously.</p>
+          <p><strong>Caveat:</strong> benchmark figures are Google-reported.</p>
+          <div class="sources"><a href="https://ihacloud.co/blog/ai-model-news-17-december-2026" target="_blank" rel="noopener">IHA Cloud — summary of Google release notes ↗</a></div>
+        </article>
+
+        <article class="story half" id="anthropic-platform-day" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Anthropic</span><span>Dec 16, 2026</span></div>
+          <h3>Anthropic platform day: Outlook, a Rust SDK, sign-in and telemetry</h3>
+          <p><strong>Claude for Outlook</strong> reached GA on paid plans. A <strong>Rust SDK</strong> entered public beta (works with Bedrock and other clouds), <strong>Sign in with Claude</strong> launched in beta, and <strong>OpenTelemetry export</strong> moved out of beta.</p>
+          <div class="sources"><a href="https://ihacloud.co/blog/ai-model-news-17-december-2026" target="_blank" rel="noopener">IHA Cloud ↗</a></div>
+        </article>
+
+        <article class="story half" id="anthropic-arm-mhs" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Anthropic / Arm</span><span>Dec 16, 2026</span></div>
+          <h3>Anthropic and Arm expand the Model Hardware Standard</h3>
+          <p>Arm is co-developing <strong>MHS</strong> (research preview), which lets agents <strong>discover and operate physical devices through one interface with per-device safety limits</strong>. The standard is extended to <strong>sensors and robots</strong>, with open source planned.</p>
+          <div class="sources"><a href="https://npdev.ai/news/ai/2026-12-17" target="_blank" rel="noopener">NPDev summary ↗</a></div>
+        </article>
+
+        <article class="story half" id="cognition-zellic" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Cognition</span><span>Reported Dec 16, 2026</span></div>
+          <h3>Cognition (Devin) acquires security firm Zellic (brief)</h3>
+          <p>Cognition, maker of the Devin coding agent, has acquired security firm <strong>Zellic</strong>, as reported by TechCrunch. Terms were not disclosed in the summary.</p>
+          <div class="sources"><a href="https://npdev.ai/news/ai/2026-12-17" target="_blank" rel="noopener">NPDev summary ↗</a></div>
+        </article>
+
+        <article class="story full" id="openai-fine-tuning" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · OpenAI</span><span>Dec 15, 2026 — late item</span></div>
+          <h3>OpenAI shut down its self-serve fine-tuning API</h3>
+          <p>New fine-tuning jobs and job history are gone. Existing fine-tuned models keep inference until their base model is shut down.</p>
+          <div class="sources"><a href="https://ihacloud.co/blog/ai-model-news-17-december-2026" target="_blank" rel="noopener">IHA Cloud ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="business">
+      <div class="section-head"><div class="section-no">03 / BUSINESS &amp; FUNDING</div><h2>A $17B chip-financing talk, a $1B security round, and a seed for insurer AI</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="anthropic-chip-financing" data-cat="business">
+          <div class="meta"><span class="tag">Business &amp; Funding · Anthropic</span><span>Reported Dec 16, 2026</span><span class="caveat">Reported — early stage, source-attributed</span></div>
+          <h3>Anthropic in talks to raise ~$17B to buy Nvidia chips</h3>
+          <p>Bloomberg, via Reuters, reported that <strong>Goldman Sachs, Apollo and Blackstone</strong> are in talks to arrange roughly <strong>$17B</strong> in financing for Anthropic to buy Nvidia chips — the first deal from Nvidia's <strong>$500B partnership</strong> announced earlier this year.</p>
+          <p><strong>Caveat:</strong> early stage; size and structure may change. Terms are source-attributed.</p>
+          <div class="sources"><a href="https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/" target="_blank" rel="noopener">Reuters ↗</a></div>
+        </article>
+
+        <article class="story half" id="cyera-round" data-cat="business">
+          <div class="meta"><span class="tag">Business &amp; Funding · Cyera</span><span>Dec 16, 2026</span><span class="caveat">Via funding tracker summary</span></div>
+          <h3>Cyera raises $1B at a $20B valuation for data and AI-agent security</h3>
+          <p>The round was <strong>led by Cyberstarts</strong>, with <strong>Accel, Blackstone, Coatue, Goldman Sachs Alternatives, Morgan Stanley, Sequoia and Temasek</strong> participating.</p>
+          <p><strong>Caveat:</strong> details via a funding tracker summary.</p>
+          <div class="sources"><a href="https://genztech.blog/funding-tracker/2026-12/" target="_blank" rel="noopener">Funding tracker ↗</a></div>
+        </article>
+
+        <article class="story full" id="effective-ai" data-cat="business">
+          <div class="meta"><span class="tag">Business &amp; Funding · Effective AI</span><span>Dec 16, 2026</span></div>
+          <h3>Effective AI raises $10M seed for a governed insurer AI platform</h3>
+          <p>The seed round drew <strong>Lightspeed, Valor, Atreides, Latitude and BoldCap</strong> to back a governed AI platform built for insurers.</p>
+          <div class="sources"><a href="https://www.unite.ai/effective-ai-raises-10m-seed-to-build-governed-platform-for-insurers/" target="_blank" rel="noopener">Unite.AI ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">04 / POLICY &amp; SAFETY</div><h2>An AI Bill of Rights framework in the House, and an EU workplace-algorithm draft</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="ai-bill-of-rights" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · US House Democrats</span><span>Dec 16, 2026</span><span class="caveat">Framework — not law</span></div>
+          <h3>House Democrats release a 10-pillar AI Bill of Rights</h3>
+          <p>Speaker-designate <strong>Hakeem Jeffries</strong> and the House Democratic Commission proposed <strong>pre-deployment review of frontier models</strong>, <strong>data centers only with community consent</strong>, and <strong>worker and civil-rights protections</strong>, with token-fee ideas floated.</p>
+          <p><strong>Caveat:</strong> this is a framework/resolution, not law.</p>
+          <div class="sources"><a href="https://explainx.ai/blog/topics/ai-policy" target="_blank" rel="noopener">ExplainX — AI policy ↗</a></div>
+        </article>
+
+        <article class="story half" id="eu-quality-jobs" data-cat="policy">
+          <div class="meta"><span class="tag">Policy &amp; Safety · European Union</span><span>Dec 15, 2026</span><span class="caveat">Proposal only</span></div>
+          <h3>EU Quality Jobs Act proposal targets workplace algorithms</h3>
+          <p>The draft directive would bar algorithms from deciding <strong>dismissal or significant discipline</strong>, give workers an <strong>explanation plus human review</strong>, and ban <strong>processing brain data, inferring sensitive traits, or predicting use of workers' rights</strong>.</p>
+          <p><strong>Caveat:</strong> proposal only.</p>
+          <div class="sources"><a href="https://trackthenews.com/ai-rules/" target="_blank" rel="noopener">Track the News — AI rules ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">05 / RESEARCH</div><h2>Weight-space foundation models, self-improvement benchmarks, and a crypto preprint to read carefully</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="theta" data-cat="research">
+          <div class="meta"><span class="tag">Research · arXiv:2612.25075</span><span>Dec 16, 2026</span><span class="caveat">Preprint — not peer-reviewed</span></div>
+          <h3>Theta: a foundation model of neural networks</h3>
+          <p>Theta uses <strong>200M–3B transformer autoencoders</strong> that <strong>encode and decode network weights directly</strong> — a foundation model operating on other models' parameters.</p>
+          <div class="sources"><a href="https://paperplaine.com/ai" target="_blank" rel="noopener">PaperPlaine ↗</a></div>
+        </article>
+
+        <article class="story half" id="jit-world" data-cat="research">
+          <div class="meta"><span class="tag">Research · arXiv:2612.22951</span><span>Dec 16, 2026</span><span class="caveat">Preprint — not peer-reviewed</span></div>
+          <h3>JiT-World: an agentic world model that grows only where you go</h3>
+          <p>JiT-World is an agentic world model that expands only into visited regions. The authors flag <strong>compute-constrained training</strong> and <strong>Sekai-data limits</strong>.</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/246" target="_blank" rel="noopener">AI Daily Digest ↗</a></div>
+        </article>
+
+        <article class="story half" id="rsi-cluster" data-cat="research">
+          <div class="meta"><span class="tag">Research · Self-improvement</span><span>Dec 16, 2026</span><span class="caveat">Preprints — v1, not peer-reviewed</span></div>
+          <h3>A recursive self-improvement cluster: benchmarks and concealment measurement</h3>
+          <p>Three v1 preprints landed together: <strong>RoboRSIBench</strong> (arXiv:2612.25122), <strong>BoRSI</strong> (arXiv:2612.24958), and a <strong>concealment/detection measurement across 13 agent models and 27 monitors</strong> (arXiv:2612.25063).</p>
+          <div class="sources"><a href="https://github.com/diclogic/ai-daily-digest/issues/246" target="_blank" rel="noopener">AI Daily Digest ↗</a></div>
+        </article>
+
+        <article class="story half" id="ecdlp-preprint" data-cat="research">
+          <div class="meta"><span class="tag">Research · Cryptography</span><span>Dec 16, 2026</span><span class="caveat">Preprint — theoretical, verification incomplete</span></div>
+          <h3>AI-assisted ECDLP preprint: read with care</h3>
+          <p>Tsinghua researcher <strong>Kaiyi Zhang</strong> proposes a faster elliptic-curve discrete-log method, developed with Codex's help. Experts say the result is <strong>theoretical, competitive only at very large curve sizes, and poses no immediate Bitcoin threat</strong>; human and machine verification remains incomplete.</p>
+          <p><strong>Caveat:</strong> preprint with incomplete verification — do not treat as a demonstrated break.</p>
+          <div class="sources"><a href="https://beincrypto.com/ai-research-bitcoin-encryption-breakthrough/" target="_blank" rel="noopener">BeInCrypto ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">In court</span><p>The court's response to the states' preliminary-injunction motion against frontier model training and release.</p></div>
+        <div class="watch-item"><span class="date">Access model</span><p>Whether Titanium-style vetted-only access becomes the template for dual-use frontier models.</p></div>
+        <div class="watch-item"><span class="date">Financing</span><p>The final terms of Anthropic's reported ~$17B chip financing.</p></div>
+        <div class="watch-item"><span class="date">Valuations</span><p>Databricks' and Physical Intelligence's valuations measured against their revenue.</p></div>
+        <div class="watch-item"><span class="date">January</span><p>The House Democrats' AI framework as the new Congress convenes in January.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Wednesday, December 16, 2026, plus significant late items from the last 48 hours. Dates are shown on every item.</li>
+          <li>Company-reported benchmarks and figures have not been independently replicated — this includes Gemini Titanium's zero-day counts, pi1's task-horizon figures, and Gemini Live's benchmarks.</li>
+          <li>Reported funding and financing terms are source-attributed: Physical Intelligence's round (Reuters/Forbes/SiliconANGLE via Pivot News), Anthropic's ~$17B chip financing (Bloomberg via Reuters), and Cyera's round (funding tracker summary).</li>
+          <li>All research items are preprints and have not been peer-reviewed; the ECDLP preprint's verification is incomplete and experts describe it as theoretical.</li>
+          <li>The four-state lawsuit's allegations are untested in court and the court has not ruled. The House AI Bill of Rights is a framework, not law; the EU Quality Jobs Act is a proposal only.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are company-reported, source-attributed, single-sourced, proposals, or preprints — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Thursday, December 17, 2026. Coverage window Wednesday, December 16, 2026, plus significant late items from the last 48 hours. Items flagged as reported, company-reported or preprints should be read with that caveat.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 17, 2026.<br>19 items across 5 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

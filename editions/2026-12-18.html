@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Friday, December 18, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story ul{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;padding-left:18px;color:var(--copy)}.story li+li{margin-top:6px}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line)}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item{border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Friday, December 18, 2026</div>
+      <div class="range">Covering Thursday, December 17, 2026, plus significant late items from the last 48 hours</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Anthropic offers up to $100M to test Claude's biology conjectures, Mistral ships open-weight Mistral 5, and Google agrees to a <em>record $1B FTC settlement</em></h1>
+      <div><p class="dek">Anthropic is paying outside labs to try to falsify several hundred biology claims its Claude agents generated, Mistral previewed two open-weight models built with Nvidia, and Google agreed to a record $1B children's-privacy settlement — alongside the first publisher copyright class action against OpenAI and a real-time multimodal preview from Thinking Machines.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Caveats are clearly marked — several of today's items rest on vendor-reported benchmarks, single-source roundups, or unreviewed work, and two funding items are clarifications of older deals re-reported today, not new money.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#claude-conjectures">Anthropic offers up to $100M to test Claude's conjectures</a></li>
+        <li><span class="num">02</span><a href="#mistral-5">Mistral previews Mistral 5 Nano and Flash</a></li>
+        <li><span class="num">03</span><a href="#google-ftc">Google to pay record $1B in FTC settlement</a></li>
+        <li><span class="num">04</span><a href="#newsweek-openai">Newsweek files copyright class action against OpenAI</a></li>
+        <li><span class="num">05</span><a href="#inkling-interaction">Thinking Machines opens Inkling Interaction preview</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="top" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Products</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Companies</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research &amp; Policy</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="top">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>$100M to falsify a model's biology claims, open-weight Mistral 5, and a record privacy penalty</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="claude-conjectures" data-cat="top research">
+          <div class="meta"><span class="tag">Top Story · Anthropic</span><span>Dec 17, 2026</span><span class="caveat">Not experimentally confirmed — report not peer reviewed</span></div>
+          <h3>Anthropic launches Claude Conjectures and offers up to $100M to test them</h3>
+          <p>Anthropic published an open catalog of <strong>several hundred biology conjectures — reported as 270</strong> — generated by Claude agents mining public genomic and protein data. They include <strong>unconventional genetic codes, natural gene editors, an overlooked human brain gene, and possible shark smell receptors</strong>.</p>
+          <p>The company will fund academic and nonprofit labs to test them: <strong>up to $100M in total, with $120,000 in cash plus $100,000 in Claude credits per accepted project</strong>, and reviews starting in January. Null results are to be shared.</p>
+          <p><strong>Why it matters:</strong> a frontier lab is moving from AI-for-science demos to paying outsiders to falsify its model's claims. <strong>Caveat:</strong> the conjectures are computationally supported, not experimentally confirmed. Anthropic reports preliminary lab support for four, including <strong>FRIDGE RNA-guided DNA-cutting enzymes</strong>, and the technical report is not peer reviewed.</p>
+          <div class="sources"><a href="https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/" target="_blank" rel="noopener">Reuters ↗</a><a href="https://www.nature.com/articles/d41586-026-04156-y" target="_blank" rel="noopener">Nature ↗</a></div>
+        </article>
+
+        <article class="story side" id="mistral-5" data-cat="top models">
+          <div class="meta"><span class="tag">Top Story · Mistral / Nvidia</span><span>Dec 17, 2026</span><span class="caveat">Preview — benchmarks mostly vendor-reported</span></div>
+          <h3>Mistral previews Mistral 5 Nano and Flash, open-weight models built with Nvidia</h3>
+          <p><strong>Nano:</strong> 95.2B total / 6.7B active parameters, runs on a single H100/H200, API at <strong>$0.105 / $0.30 per 1M input/output tokens</strong>. <strong>Flash:</strong> 422.1B total / 24.1B active, API at <strong>$0.21 / $0.60</strong>.</p>
+          <p>Both are mixture-of-experts models with a <strong>1M-token context</strong>, jointly pretrained with Nvidia through the <strong>Nemotron Coalition</strong> and post-trained by Mistral, under a modified-MIT-style license, in public preview. Artificial Analysis scores were reported at <strong>~36 (Nano) and ~40 (Flash)</strong>.</p>
+          <p><strong>Caveat:</strong> preview weights and behavior may change; most launch benchmarks are vendor-reported.</p>
+          <div class="sources"><a href="https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/" target="_blank" rel="noopener">The Neuron ↗</a><a href="https://openagents.org/blog/posts/2026-12-18-mistral-5-nano-flash-explained" target="_blank" rel="noopener">OpenAgents ↗</a></div>
+        </article>
+
+        <article class="story half" id="google-ftc" data-cat="top research">
+          <div class="meta"><span class="tag">Top Story · Google / FTC</span><span>Announced Dec 16, 2026</span><span class="caveat">Proposed order — needs court approval</span></div>
+          <h3>Google to pay record $1B in FTC children's-privacy settlement over Gemini</h3>
+          <p>The FTC alleges Google <strong>turned the Gemini chatbot and Gemini-powered Search features on by default for children under 13</strong> without clearly notifying parents or schools or obtaining consent, violating <strong>COPPA and the FTC Act</strong>.</p>
+          <p>The proposed order sets a <strong>$1B penalty — the largest ever under the COPPA Rule</strong> — plus a Search version without AI chatbot modes for under-13s, deletion of children's Gemini data absent consent, and parental-control transparency.</p>
+          <p><strong>Caveat:</strong> the proposed, stipulated order needs federal court approval; the allegations were settled without trial.</p>
+          <div class="sources"><a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law" target="_blank" rel="noopener">FTC ↗</a><a href="https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278" target="_blank" rel="noopener">The Register ↗</a></div>
+        </article>
+
+        <article class="story half" id="newsweek-openai" data-cat="top research">
+          <div class="meta"><span class="tag">Top Story · Newsweek / OpenAI</span><span>Dec 17, 2026</span><span class="caveat">Allegations only — no class certified, no ruling</span></div>
+          <h3>Newsweek files first publisher copyright class action against OpenAI</h3>
+          <p>The suit proposes an <strong>opt-out class for newspaper, magazine and periodical owners</strong> — excluding those who licensed to OpenAI — alleging systematic copying via <strong>WebText and Common Crawl</strong> despite paywalls, terms and copyright notices.</p>
+          <p>It seeks up to <strong>$150,000 per willfully infringed work</strong>, up to <strong>$25,000 per copyright-management-information violation</strong>, and destruction of models and datasets incorporating class works. Case <strong>1:26-cv-11125 (S.D.N.Y.)</strong>.</p>
+          <p><strong>Caveat:</strong> allegations only; no class has been certified and there has been no ruling.</p>
+          <div class="sources"><a href="https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/" target="_blank" rel="noopener">TheWrap ↗</a><a href="https://www.cohenmilstein.com/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/" target="_blank" rel="noopener">Cohen Milstein ↗</a></div>
+        </article>
+
+        <article class="story full" id="inkling-interaction" data-cat="top models">
+          <div class="meta"><span class="tag">Top Story · Thinking Machines</span><span>Dec 17, 2026</span><span class="caveat">Lab-reported scores — no independent verdict yet</span></div>
+          <h3>Thinking Machines opens Inkling Interaction preview</h3>
+          <p>Mira Murati's lab opened a <strong>free US playground</strong> — adults only, verified payment method, up to <strong>15 six-minute sessions per day</strong> — for a real-time voice, video and screen model of roughly <strong>410B total / 11.6B active parameters</strong> that <strong>forks branches to call tools while continuing to talk</strong>.</p>
+          <p>The API remains a design-partner waitlist with no price. <strong>Caveat:</strong> benchmark scores — <strong>86.9 standalone on the Speech to Speech Index</strong> — are lab-reported; there is no independent hands-on verdict yet, and access is tightly capped.</p>
+          <div class="sources"><a href="https://timesof.ai/2026/12/thinking-machines-lab-opens-inkling-interaction-real-time-multimodal-preview" target="_blank" rel="noopener">TimesOf.AI ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; PRODUCTS</div><h2>An engineering agent from Perplexity, a song-editing music model, and four briefs</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="perplexity-engineering" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Perplexity</span><span>Dec 17, 2026</span><span class="caveat">Single-source roundup</span></div>
+          <h3>Perplexity launches Perplexity for Engineering</h3>
+          <p>A <strong>Mac app plus CLI for macOS and Linux</strong>, for Pro, Max and Enterprise users, with <strong>Connected Devices</strong> linking laptops, workstations and remote GPU servers while the agent itself runs in Perplexity's cloud.</p>
+          <p><strong>Caveat:</strong> this item rests on a single-source roundup — treat details as unconfirmed elsewhere.</p>
+          <div class="sources"><a href="https://dev.clinkhostels.com/vertical-15-million-autonomous-hardware-engineer-perplexity-for-engineering-coding-agent-factory-autoresearch-161-agents-ai-news-december-2026/" target="_blank" rel="noopener">Roundup ↗</a></div>
+        </article>
+
+        <article class="story half" id="lyria-4" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Google</span><span>Released Dec 15 — widely covered Dec 17, 2026</span></div>
+          <h3>Google Lyria 4 music model plans and edits whole songs</h3>
+          <p>Lyria 4 <strong>plans a timestamped song structure</strong>, generates up to <strong>5 minutes at 48kHz</strong>, builds around uploaded recordings, and edits single sections and stems. It is available in <strong>Flow Music</strong>, via the <strong>Gemini API ($0.10/request)</strong> and AI Studio, as an Ultra preview in the Gemini app, and in YouTube Dream Track. Output carries <strong>SynthID watermarking</strong>.</p>
+          <div class="sources"><a href="https://appdevelopermagazine.com/lyria-4-music-model-edits-songs/" target="_blank" rel="noopener">App Developer Magazine ↗</a></div>
+        </article>
+
+        <article class="story full" id="product-briefs" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Briefs</span><span>Dec 17, 2026</span><span class="caveat">Brief / single-feed items</span></div>
+          <h3>Briefs: an OpenAI impact report, app builders, audio models, and realtime voice</h3>
+          <ul>
+            <li><strong>OpenAI</strong> published its first Public Benefit Impact Report, claiming <strong>1.2B weekly users</strong>.</li>
+            <li><strong>Lovable</strong> launched a chat-based native mobile app builder.</li>
+            <li><strong>Stability AI</strong> launched Stable Audio Signature Models.</li>
+            <li><strong>Meta</strong> launched Muse Realtime Voice via the Meta Model API.</li>
+          </ul>
+          <p><strong>Caveat:</strong> brief items via a single feed (Future Tools); figures such as the user count are company-claimed.</p>
+          <div class="sources"><a href="https://futuretools.io/news" target="_blank" rel="noopener">Future Tools ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">03 / FUNDING &amp; COMPANIES</div><h2>Two small seeds — and two big numbers that are not new raises</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="vertical-labs" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Companies · Vertical Labs</span><span>Dec 17, 2026</span><span class="caveat">Waitlist-only — no named customers or accuracy figures</span></div>
+          <h3>Vertical Labs emerges from stealth with $15M seed for an autonomous hardware engineer</h3>
+          <p>The seed was <strong>led by Founders Fund and Creandum</strong>, to build an autonomous engineer for <strong>space, defence, fusion and robotics hardware</strong>.</p>
+          <p><strong>Caveat:</strong> the product is waitlist-only, with no named customers or accuracy figures.</p>
+          <div class="sources"><a href="https://dev.clinkhostels.com/vertical-15-million-autonomous-hardware-engineer-perplexity-for-engineering-coding-agent-factory-autoresearch-161-agents-ai-news-december-2026/" target="_blank" rel="noopener">Roundup ↗</a></div>
+        </article>
+
+        <article class="story half" id="solid-seed" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Companies · Solid</span><span>Dec 17, 2026</span></div>
+          <h3>Solid raises $6M seed for agents that run business operations end to end</h3>
+          <p>The round was <strong>co-led by Glasswing Ventures and Runa Capital</strong>, backing autonomous agents that run end-to-end business operations.</p>
+          <div class="sources"><a href="https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html" target="_blank" rel="noopener">GlobeNewswire ↗</a></div>
+        </article>
+
+        <article class="story half" id="anthropic-placement" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Companies · Anthropic</span><span>Re-reported Dec 17, 2026</span><span class="caveat">Clarification — not new money</span></div>
+          <h3>Clarification: Anthropic's ~$26B private placement is not a fresh Dec 17 raise</h3>
+          <p>The placement — <strong>313M Class N shares at $83</strong> to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC Partners — <strong>closed immediately after Anthropic's Nov 20 IPO</strong> and was re-reported on Dec 17. It is not a new raise.</p>
+          <div class="sources"><a href="https://aireporter.news/anthropics-ipo-and-private-placement-underscore-ties-to-semiconductor-industry-nasdaqant/" target="_blank" rel="noopener">AI Reporter ↗</a></div>
+        </article>
+
+        <article class="story half" id="deepseek-round" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Companies · DeepSeek</span><span>Re-reported Dec 17, 2026</span><span class="caveat">Clarification — unconfirmed by DeepSeek</span></div>
+          <h3>Clarification: DeepSeek's reported ~$15B round closed in Oct/Nov, per filings and reporting</h3>
+          <p>The reported round — <strong>105.5B yuan (~$15B) at a ~615B yuan valuation</strong> — closed in October/November per filings and reporting, and was re-reported on Dec 17.</p>
+          <p><strong>Caveat:</strong> DeepSeek has not confirmed the size or valuation.</p>
+          <div class="sources"><a href="https://www.tech-quire.com/articles/deepseek-100-billion-yuan-round-star-market-ipo/" target="_blank" rel="noopener">Tech-Quire ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">04 / RESEARCH &amp; POLICY</div><h2>Productivity gains without a jobs hit — and a famous conjecture claim that is not settled</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="anthropic-economic-index" data-cat="research">
+          <div class="meta"><span class="tag">Research &amp; Policy · Anthropic</span><span>Dec 15, 2026 — covered Dec 16–17</span><span class="caveat">Correlational — Anthropic studying its own exposure measure</span></div>
+          <h3>Anthropic Economic Index 'Undercurrents': output up in AI-exposed industries, no jobs signal yet</h3>
+          <p>Output per hour in AI-exposed industries is <strong>more than 20% above late-2022 levels, versus ~3% elsewhere</strong>. The authors' cautious estimate is that AI has added <strong>0.3–1 percentage point per year to US labor productivity growth since 2025</strong>, with <strong>no visible effect yet on unemployment (4.0%) or pay</strong>.</p>
+          <p><strong>Caveat:</strong> Anthropic is studying its own product's exposure measure; the findings are correlational and the authors flag their method choices.</p>
+          <div class="sources"><a href="https://aidigested.com/news/anthropic-economic-index-productivity-jobs-pay" target="_blank" rel="noopener">AI Digested ↗</a></div>
+        </article>
+
+        <article class="story half" id="beal-conjecture" data-cat="research">
+          <div class="meta"><span class="tag">Research &amp; Policy · OpenAI</span><span>Posted Dec 14–15 — debated Dec 17, 2026</span><span class="caveat">Not peer reviewed — promising but unsettled</span></div>
+          <h3>OpenAI's Beal's conjecture claim: a Lean check that verifies less than the headline</h3>
+          <p>The claim rests on a <strong>45-page paper from an unnamed internal model</strong> plus a Lean formalization that MIT's <strong>Andrew Sutherland verified compiles</strong> against the standard statement.</p>
+          <p>But the Lean proof uses a <strong>different argument from the paper</strong>, the paper is not peer reviewed, and the $1M prize requires journal publication plus two years' acceptance. Present it as promising but unsettled.</p>
+          <div class="sources"><a href="https://thesuperintelligencenews.com/articles/openai-beal-conjecture-proof-claim-lean-checked-what-is-and-is-not-verified-december-15-2026" target="_blank" rel="noopener">The Superintelligence News ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">In court</span><p>Whether the four-states preliminary-injunction motion (filed Dec 16, covered yesterday) gets an expedited hearing; response deadline reported Dec 30.</p></div>
+        <div class="watch-item"><span class="date">FTC order</span><p>Court approval of the Google FTC order, and the timeline for AI-free Search for schools and families.</p></div>
+        <div class="watch-item"><span class="date">Independent tests</span><p>Independent testing of Mistral 5 Nano/Flash and Inkling Interaction beyond vendor numbers.</p></div>
+        <div class="watch-item"><span class="date">January</span><p>First Claude Conjectures grant reviews in January, and any lab confirmations or refutations.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Thursday, December 17, 2026, plus significant late items from the last 48 hours. Dates shown are announcement dates, which sometimes precede coverage by a day or two — Lyria 4 was released Dec 15 and the FTC settlement announced Dec 16, both widely covered Dec 17.</li>
+          <li>Vendor-reported benchmarks: Mistral 5's launch figures, Inkling Interaction's Speech to Speech Index score, and Claude Conjectures' computational support have not been independently replicated. The conjectures' technical report is not peer reviewed.</li>
+          <li>Single-sourced items are flagged in place: Perplexity for Engineering and Vertical Labs rest on one roundup, and the Models &amp; Products briefs come from a single feed (Future Tools).</li>
+          <li>Re-reported funding: Anthropic's ~$26B private placement closed after its Nov 20 IPO, and DeepSeek's reported round closed in Oct/Nov and is unconfirmed by the company — neither is a fresh Dec 17 raise.</li>
+          <li>Allegations are not findings: the Newsweek suit's claims are untested, with no class certified and no ruling; the Google FTC matter is a proposed, stipulated order settled without trial and still needs court approval.</li>
+          <li>Research flags: the Anthropic Economic Index is correlational and uses Anthropic's own exposure measure; the Beal's conjecture paper is not peer reviewed and its Lean proof uses a different argument.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are vendor-reported, single-sourced, re-reported, unconfirmed, or allegations — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Friday, December 18, 2026. Coverage window Thursday, December 17, 2026, plus significant late items from the last 48 hours. Items flagged as reported, vendor-reported or single-sourced should be read with that caveat.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 18, 2026.<br>14 items across 4 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

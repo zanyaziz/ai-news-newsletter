@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Saturday, December 19, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story ul{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;padding-left:18px;color:var(--copy)}.story li+li{margin-top:6px}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line)}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item{border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Saturday, December 19, 2026</div>
+      <div class="range">Covering Friday, December 18, 2026, plus significant late items from the last 48 hours</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Anthropic will block pretraining research on its next Opus, Neel Nanda quits DeepMind for METR, and Google, OpenAI, Meta and Nvidia <em>ship new models</em></h1>
+      <div><p class="dek">Anthropic will withhold a whole category of research help from customers while keeping it internally, DeepMind's interpretability lead is leaving to assess labs from outside, and a wave of model releases — Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5 and Nemotron Cascade-3 — lands alongside OpenAI's own finding that its researchers spot their agents' most important decisions only 51% of the time.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Caveats are clearly marked — several of today's model scores are vendor-reported, two research systems are company claims not yet independently verified, and one risk rating rests on a single secondary source.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#anthropic-pretraining">Anthropic will block LLM pretraining research on its next Opus</a></li>
+        <li><span class="num">02</span><a href="#neel-nanda">Neel Nanda quits DeepMind for METR, urges slowdown</a></li>
+        <li><span class="num">03</span><a href="#gemini-helium">Google releases Gemini Helium</a></li>
+        <li><span class="num">04</span><a href="#gpt-live">OpenAI GPT-Live-1.2: a voice model that watches live video</a></li>
+        <li><span class="num">05</span><a href="#openai-oversight">OpenAI study: researchers caught agents' key decisions 51% of the time</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="top" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Products</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Companies</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research &amp; Policy</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="top">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>A lab withholding research help, a safety lead walking out, and two flagship model releases</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="anthropic-pretraining" data-cat="top research">
+          <div class="meta"><span class="tag">Top Story · Anthropic</span><span>Dec 18, 2026</span><span class="caveat">No next-Opus release date given</span></div>
+          <h3>Anthropic will block LLM pretraining research starting with its next Opus</h3>
+          <p>Co-founder and Responsible Scaling Officer <strong>Sam McCandlish</strong>, in “Expanding our safeguards on AI research,” said the next Opus will block help with <strong>LLM pretraining data, tokenizers, architectures, optimizers and scaling — at all model sizes, for all users by default</strong>. Blocks will be visible; fallback to an earlier Claude is automatic in apps and opt-in on the API. Most RL and kernel work is not blocked yet.</p>
+          <p>Anthropic's <strong>internal research models are exempt</strong> — critics call that a moat or monopoly move; Anthropic says it can guard internal discoveries but not ones made with released models. Since Fable 5.2 in November it has trained public models to improve more slowly at pretraining research, aiming to cap released models near <strong>Opus 5.5</strong> in this area.</p>
+          <p>It also <strong>delayed its next major pretraining run by 6+ weeks</strong>, is testing a <strong>14-day wait</strong> before using new frontier models for capability research, and supports laws with <strong>60–90 day waiting periods</strong> and government power to block runs or releases.</p>
+          <p><strong>Why it matters:</strong> the first frontier lab to deliberately withhold a whole research category from customers while keeping it internally — a safety measure and a competitive flashpoint in one.</p>
+          <div class="sources"><a href="https://growthengineer.ai/news/anthropic-to-block-llm-pretraining-research-on-its-next-opus-model" target="_blank" rel="noopener">Growth Engineer ↗</a><a href="https://theloop.techdani.cc/posts/anthropic-blocks-claude-pretraining-research-opus-exempts-internal-december-18" target="_blank" rel="noopener">The Loop ↗</a></div>
+        </article>
+
+        <article class="story side" id="neel-nanda" data-cat="top research">
+          <div class="meta"><span class="tag">Top Story · DeepMind / METR</span><span>Announced Dec 18, 2026</span><span class="caveat">Timeline estimate differs by source</span></div>
+          <h3>Neel Nanda quits Google DeepMind for METR, urges slowdown</h3>
+          <p>Nanda ran DeepMind's interpretability team for <strong>three years</strong> and, per the Guardian, left on <strong>Dec 17</strong>. He says the field is not on track to solve safety and interpretability in time, and joins nonprofit <strong>METR</strong> for embedded alignment assessments. Google declined comment.</p>
+          <p>He warns chain-of-thought monitoring may stop being reliable in <strong>6–12 months</strong> in his Guardian op-ed — <strong>3–12 months</strong> on X. That discrepancy is his own estimate either way, so treat the window as indicative, not precise.</p>
+          <p><strong>Why it matters:</strong> a prominent safety insider exit on the same day Anthropic restricts research help — the pacing argument now has faces.</p>
+          <div class="sources"><a href="https://growthengineer.ai/news/deepmind-interpretability-lead-neel-nanda-quits-for-metr-and-urges-slowdown" target="_blank" rel="noopener">Growth Engineer ↗</a><a href="https://news.sulat.com/2026/12/19/neel-nanda-resignation/" target="_blank" rel="noopener">Sulat News ↗</a></div>
+        </article>
+
+        <article class="story half" id="gemini-helium" data-cat="top models">
+          <div class="meta"><span class="tag">Top Story · Google</span><span>Dec 18, 2026</span><span class="caveat">Efficiency claims vendor-reported</span></div>
+          <h3>Google releases Gemini Helium</h3>
+          <p>Helium succeeds Gemini 4 Hydrogen (Nov 12) at the same <strong>$1.50 / $7.50 per 1M input/output tokens</strong>, with a <strong>1M-token context</strong> and <strong>five thinking levels</strong>, built for high-volume workloads, parallel subagents and coding. It is rolling out across the Gemini API, AI Studio (free and paid), Antigravity, Gemini for business, the Gemini app (AI Pro/Ultra; free via Auto) and AI Mode.</p>
+          <p>Google says it matches Hydrogen's top score at default settings with <strong>40%+ fewer output tokens</strong>. Artificial Analysis puts it at <strong>55 on index v5.1 at xhigh</strong>, level with Claude Opus 5.5 Max at roughly <strong>one-third the cost per task</strong> — an independent index, but read alongside the vendor claims.</p>
+          <p><strong>Caveat:</strong> PDFs are read as page images by default per one brief, and early checks note hallucination trade-offs.</p>
+          <div class="sources"><a href="https://9to5google.com/2026/12/18/gemini-helium/" target="_blank" rel="noopener">9to5Google ↗</a><a href="https://www.neowin.net/news/googles-gemini-helium-matches-claude-opus-55-at-a-third-of-the-cost/" target="_blank" rel="noopener">Neowin ↗</a></div>
+        </article>
+
+        <article class="story half" id="gpt-live" data-cat="top models">
+          <div class="meta"><span class="tag">Top Story · OpenAI</span><span>Dec 18, 2026</span><span class="caveat">Bio/chem rating single secondary source</span></div>
+          <h3>OpenAI GPT-Live-1.2: a voice model that watches live video</h3>
+          <p>A <strong>full-duplex</strong> model that listens, speaks and sees via camera or a shared phone screen. It is the default voice for <strong>Plus, Pro, Business and Enterprise</strong> in ChatGPT (iOS/Android), Codex and Dots, with a Quip variant for Free/Go. API pricing is <strong>$0.05/min audio, $0.07/min with video, $0.02 standby</strong>, with back-end delegation extra. There are <strong>15 new ChatGPT voices — 41 total across 11 languages</strong>.</p>
+          <p>OpenAI warns it can <strong>miss fast motion, misread small text, and wrongly confirm skipped steps</strong>.</p>
+          <p><strong>Caveat:</strong> the report that its system card rates it <strong>High for bio/chem</strong> under the Preparedness Framework rests on a single secondary source.</p>
+          <div class="sources"><a href="https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/" target="_blank" rel="noopener">MacRumors ↗</a><a href="https://news.sulat.com/2026/12/19/gpt-live-video/" target="_blank" rel="noopener">Sulat News ↗</a></div>
+        </article>
+
+        <article class="story full" id="openai-oversight" data-cat="top research">
+          <div class="meta"><span class="tag">Top Story · OpenAI</span><span>Dec 18, 2026</span><span class="caveat">Retrospective — caveats stated by OpenAI</span></div>
+          <h3>OpenAI study: researchers identified their agents' most important decisions only 51% of the time</h3>
+          <p>In “Staying in the loop,” <strong>94 researchers</strong> answered <strong>540 questions</strong> and were correct on maximum-importance decisions <strong>51% of the time, versus 33% at random</strong>. Codex disclosed just under half its decisions — <strong>60% of high-importance ones</strong>. Design decisions rose <strong>16× from April to November</strong> against 8× traffic growth, and about <strong>6%</strong> of decisions drew later objections.</p>
+          <p><strong>Caveats, as OpenAI states them:</strong> the study is retrospective, many decisions were low-stakes, important results get extra checks, and it does not prove AI hurt understanding. Even so, it is an oversight gap measured by the lab itself.</p>
+          <div class="sources"><a href="https://www.reuters.com/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-2026-12-18/" target="_blank" rel="noopener">Reuters ↗</a><a href="https://growthengineer.ai/news/openai-study-finds-researchers-often-cant-tell-what-codex-decided" target="_blank" rel="noopener">Growth Engineer ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; PRODUCTS</div><h2>Open weights from Meta and Nvidia, both with vendor-heavy scorecards</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="muse-glimmer" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Meta</span><span>Dec 18, 2026</span><span class="caveat">Benchmarks largely Meta-reported</span></div>
+          <h3>Meta releases Muse Glimmer 1.5 open weights</h3>
+          <p>A <strong>30B (29.6B) dense multimodal</strong> model under <strong>Apache 2.0</strong>, taking text, image and video input with a <strong>1M+ context</strong>, in INT4/NVFP4 builds. Meta says <strong>32GB of RAM holds the full context</strong> with a 4-bit KV cache, via the muse-inference local engine; there is no Meta API at launch.</p>
+          <p>Artificial Analysis scores it <strong>31 at xhigh</strong>, the best open model under 40B per AA. Its weakness: it <strong>declines 51% of AA-Omniscience questions</strong> and answers with <strong>21% accuracy</strong>.</p>
+          <p><strong>Caveat:</strong> benchmarks are largely Meta-reported.</p>
+          <div class="sources"><a href="https://llmsranked.com/news/muse-glimmer-1-5-launch/" target="_blank" rel="noopener">LLMs Ranked ↗</a><a href="https://neuralbrew.ai/en/articles/2026/12/meta-muse-glimmer-1-5-30b-apache-local-muse-inference/" target="_blank" rel="noopener">NeuralBrew ↗</a></div>
+        </article>
+
+        <article class="story half" id="nemotron-cascade" data-cat="models">
+          <div class="meta"><span class="tag">Models &amp; Products · Nvidia</span><span>Dec 18, 2026</span><span class="caveat">Scores not independently reproduced</span></div>
+          <h3>Nvidia releases Nemotron-Labs Cascade-3</h3>
+          <p>An open <strong>30B mixture-of-experts</strong> model with about <strong>3B active parameters</strong> and a <strong>1M-token context</strong>, under OpenMDW 1.1 on Hugging Face. Full weights are <strong>63GB</strong>, tested on H100, H200 and GB200.</p>
+          <p>Nvidia reports <strong>SWE-bench Verified 75.7</strong> and <strong>Terminal Bench 2.1 85.3</strong>.</p>
+          <p><strong>Caveat:</strong> the technical report is not yet out and the scores have not been independently reproduced.</p>
+          <div class="sources"><a href="https://growthengineer.ai/news/nvidia-releases-nemotron-cascade-3-open-30b-coding-agent-model" target="_blank" rel="noopener">Growth Engineer ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">03 / RESEARCH &amp; POLICY</div><h2>Claimed proof advances, a verified language preview, and 47 new Entity List names</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="cogentic" data-cat="research">
+          <div class="meta"><span class="tag">Research &amp; Policy · Google</span><span>Dec 18, 2026</span><span class="caveat">Company claims — not peer-reviewed catalog</span></div>
+          <h3>Google's Cogentic multi-agent system claims advances on nine open problems</h3>
+          <p>Google says its Gemini-based Cogentic system made advances on <strong>nine open problems</strong>, including a factoring proven bound improved from <strong>LN[1/2] to LN[1/3]</strong> — the first proven bound of its kind, but slower than practical methods, so <strong>no cryptography threat</strong> — approximate Nash equilibrium from <strong>1/3 to 1/5</strong>, and an exact Cohen-Lenstra case.</p>
+          <p>Google says results were <strong>expert-verified or Lean 4 machine-checked</strong>, but per-result verification, compute and attempt counts are not disclosed, and there is no product, API or code.</p>
+          <p><strong>Caveat:</strong> company claims, not yet a peer-reviewed catalog.</p>
+          <div class="sources"><a href="https://letsdatascience.com/news/google-research-says-gemini-based-cogentic-system-proved-ope-8a4eb1ae" target="_blank" rel="noopener">Let's Data Science ↗</a><a href="https://airun.live/en/article/google-cogentic-gemini-math-proof-discovery-20153bca5622" target="_blank" rel="noopener">AI Run ↗</a></div>
+        </article>
+
+        <article class="story half" id="rattle" data-cat="research">
+          <div class="meta"><span class="tag">Research &amp; Policy · Anthropic</span><span>Repo Dec 17, 2026</span><span class="caveat">Unmaintained preview — do not use in production</span></div>
+          <h3>Anthropic's Rattle: a verified language, explicitly a research preview</h3>
+          <p>Rattle is a <strong>Rust-like, dependently typed language</strong> whose contracts are proven to a modeled x86/Linux backend, released under <strong>Apache 2.0</strong>. A verified zlib runs about <strong>1.5× libdeflate</strong> in Anthropic's preliminary benchmark.</p>
+          <p><strong>Caveat:</strong> it is explicitly an <strong>unmaintained research preview with known holes, not audited — do not use in production</strong>. The proofs end at a machine model that is tested, not proved.</p>
+          <div class="sources"><a href="https://blog.johandev.com/en/posts/rattle-anthropic-verified-language-x86" target="_blank" rel="noopener">Johan Dev Blog ↗</a></div>
+        </article>
+
+        <article class="story full" id="entity-list" data-cat="research">
+          <div class="meta"><span class="tag">Research &amp; Policy · US export controls</span><span>Effective Dec 18, 2026</span><span class="caveat">Risk judgments — not court findings</span></div>
+          <h3>US adds 47 entities to the Entity List over AI chip diversion</h3>
+          <p>The additions, effective <strong>Dec 18</strong> with Federal Register publication on <strong>Dec 22</strong> (document 2026-26009), span <strong>12 destinations</strong> and include <strong>PT Megaspeed International in Indonesia</strong>, Novagate Cloud affiliates, and Taiwan/Japan chip-and-server diversion groups. A license is now required for all EAR items, with a <strong>presumption of denial</strong>; in-transit shipments may complete by <strong>Jan 19, 2027</strong>.</p>
+          <p><strong>Caveat:</strong> listings are export-control determinations and risk judgments, not court findings — and Megaspeed denies wrongdoing.</p>
+          <div class="sources"><a href="https://growthengineer.ai/news/us-blacklists-47-entities-including-megaspeed-indonesia-over-ai-chip-diversion" target="_blank" rel="noopener">Growth Engineer ↗</a><a href="https://dealroom.co/news/183454-us-blacklists-47-entities-including-megaspeed-s-indonesian-arm-over-chip/" target="_blank" rel="noopener">Dealroom ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">04 / FUNDING &amp; COMPANIES</div><h2>$400M of GPU-backed debt in Sydney, plus three funding briefs</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="sharon-ai" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Companies · Sharon AI / Brookfield</span><span>Announced Dec 18, 2026</span><span class="caveat">Debt, not equity</span></div>
+          <h3>Sharon AI secures $400M GPU-backed debt facility from Brookfield</h3>
+          <p>A <strong>senior secured SPV facility</strong> with Brookfield as sole lender, at a fixed <strong>12.67%</strong> per SEC 8-K reporting. An <strong>8,000 Nvidia B300</strong> cluster is deployed in Sydney, with <strong>more than 68,000 GPUs planned through 2027</strong> and, per the company, <strong>more than $3B of capital secured in 12 months</strong>.</p>
+          <p><strong>Flag:</strong> this is debt, not an equity raise — the GPUs are the collateral.</p>
+          <div class="sources"><a href="https://www.morningstar.com/news/pr-newswire/20261218cn23883/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield" target="_blank" rel="noopener">Morningstar / PR Newswire ↗</a><a href="https://convergedigest.com/sharon-ai-brookfield-400m-gpu-financing-12-67-percent/" target="_blank" rel="noopener">Converge Digest ↗</a></div>
+        </article>
+
+        <article class="story half" id="funding-briefs" data-cat="funding">
+          <div class="meta"><span class="tag">Funding &amp; Companies · Briefs</span><span>Dec 18, 2026</span><span class="caveat">Roundup-tracker items</span></div>
+          <h3>Funding briefs: cleaning robots, an energy OS, and UK cyber defence</h3>
+          <ul>
+            <li><strong>LionsBot</strong> raised an <strong>$84.4M Series B2</strong> for autonomous cleaning robots (Singapore).</li>
+            <li><strong>Savitar Enterprises</strong> raised <strong>$45M</strong> for an AI-native operating system for energy and utilities.</li>
+            <li><strong>Sablefell</strong> raised a <strong>$7M pre-seed</strong>, led by Balderton, for UK AI cyber defence.</li>
+          </ul>
+          <p><strong>Caveat:</strong> these come from a funding-roundup tracker; larger tracker-only claims circulating today were not corroborated in reputable coverage and are omitted.</p>
+          <div class="sources"><a href="https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-18-2026" target="_blank" rel="noopener">StartupHub ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">Next Opus</span><p>The next Opus release date, how often the pretraining block hits legitimate work, and whether rival labs follow Anthropic's lead.</p></div>
+        <div class="watch-item"><span class="date">METR access</span><p>Whether METR's embedded assessments get lab access and publishable findings now that Neel Nanda has joined.</p></div>
+        <div class="watch-item"><span class="date">Verification</span><p>The Cogentic catalog and independent verification of each claimed proof; likewise independent benchmark reproduction for Helium, Glimmer 1.5 and Cascade-3.</p></div>
+        <div class="watch-item"><span class="date">Dec 22</span><p>Formal Federal Register publication of the 47 Entity List additions, and any further Megaspeed response.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage window: Friday, December 18, 2026, plus significant late items from the last 48 hours — Anthropic's Rattle repo (Dec 17) is the one item dated before Friday. Yesterday's edition items are not repeated as new.</li>
+          <li>Vendor-reported benchmarks: Gemini Helium's efficiency claims, Muse Glimmer 1.5's largely Meta-reported scores, and Nemotron Cascade-3's Nvidia-reported SWE-bench and Terminal Bench numbers have not been independently reproduced; Cascade-3's technical report is not yet out.</li>
+          <li>Company research claims: Google's Cogentic proof advances are not yet a peer-reviewed catalog, with per-result verification undisclosed; Anthropic's Rattle is an unmaintained, unaudited preview with known holes.</li>
+          <li>Single-sourced and discrepant items are flagged in place: GPT-Live-1.2's High bio/chem rating rests on one secondary source, and Neel Nanda's chain-of-thought timeline is 6–12 months in the Guardian versus 3–12 months on X.</li>
+          <li>Determinations are not findings: the 47 Entity List additions are export-control risk judgments, not court findings, and Megaspeed denies wrongdoing. Sharon AI's $400M is GPU-backed debt, not equity.</li>
+          <li>Funding briefs come from a roundup tracker; uncorroborated larger tracker-only claims are omitted rather than repeated.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are vendor-reported, single-sourced, unconfirmed, or allegations — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Saturday, December 19, 2026. Coverage window Friday, December 18, 2026, plus significant late items from the last 48 hours. Items flagged as reported, vendor-reported or single-sourced should be read with that caveat.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 19, 2026.<br>12 items across 4 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

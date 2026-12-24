@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Thursday, December 24, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story ul{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;padding-left:18px;color:var(--copy)}.story li+li{margin-top:6px}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line)}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item{border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Thursday, December 24, 2026</div>
+      <div class="range">Covering Wednesday, December 23, 2026, plus significant late-breaking items from the last 48 hours</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Altman asks Washington to <em>cap the frontier</em>, while open weights and agent deals keep moving</h1>
+      <div><p class="dek">Sam Altman proposed a federal agency that could eventually limit how smart AI can be relative to people — a day after the White House argued existing laws already police AI. Meanwhile Z.ai released 754B-parameter GLM-5.4 weights, SAP and Palo Alto Networks moved on AI acquisitions, and Prime Intellect said agents ran a 1,024-H100 pretraining run.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Reported deal prices, company-reported figures, and unproven claims are flagged in place — see the caveats box at the end before citing them.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#altman-agency">Altman proposes a federal AI agency with capability limits</a></li>
+        <li><span class="num">02</span><a href="#glm-54">Z.ai open-weights GLM-5.4, a 754B Loop Transformer</a></li>
+        <li><span class="num">03</span><a href="#sap-pigment">SAP in exclusive talks to acquire Pigment at a reported ~$3B</a></li>
+        <li><span class="num">04</span><a href="#palo-alto-terra">Palo Alto Networks to acquire Terra Security, reported ~$550M</a></li>
+        <li><span class="num">05</span><a href="#prime-intellect">Prime Intellect says agents ran a 1,024-H100 pretraining run</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="lead" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="products" aria-pressed="false">Products &amp; Agents</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Physical AI</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="lead">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>A cap on the frontier, open weights, and two big deals</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="altman-agency" data-cat="lead">
+          <div class="meta"><span class="tag">Policy · OpenAI</span><span>Dec 23, 2026</span><span class="caveat">Proposal only — no bill</span></div>
+          <h3>Altman proposes a federal AI agency with capability limits</h3>
+          <p>OpenAI CEO Sam Altman proposed on X a dual-mandate U.S. federal agency focused only on the handful of frontier labs and systems reasonably capable of catastrophic harm, with <strong>common capability limits</strong>, safety-case requirements to advance beyond them, inspection powers, and eventually limits on how smart AI can be relative to people. He said OpenAI has <strong>“substantially slowed”</strong> its capability improvement for safety, with no metric given.</p>
+          <p><strong>Why it matters:</strong> the head of a frontier lab is asking for a regulator that could cap model intelligence, a day after the White House argued existing laws already police AI.</p>
+          <p><strong>Caveat:</strong> proposal only — no bill, sponsor, budget, or timeline; the slowdown claim is unmeasured.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.gadgets360.com/ai/news/sam-altman-says-openai-slowed-ai-development-for-safety-calls-for-federal-oversight-12507199/amp" target="_blank" rel="noopener">Gadgets 360 ↗</a></div>
+        </article>
+
+        <article class="story side" id="glm-54" data-cat="lead">
+          <div class="meta"><span class="tag">Open weights · Z.ai</span><span>Dec 23, 2026</span><span class="caveat">Custom licence, not MIT</span></div>
+          <h3>Z.ai open-weights GLM-5.4, a 754B Loop Transformer</h3>
+          <p>Z.ai (Zhipu) published GLM-5.4 weights on Hugging Face a month after its in-product launch: about <strong>754B parameters</strong>, <strong>1M-token context</strong>, 128K output, roughly 780GB in MXFP8 (1.5TB BF16), with SGLang/vLLM/Transformers serving routes.</p>
+          <p><strong>Why it matters:</strong> another frontier-scale open-weight release, but the custom GLM-5.4 License is not MIT — large model-as-a-service operators need a Zhipu security review, and that revenue threshold was cut from $10B to <strong>$1B</strong> on release day.</p>
+          <p><strong>Caveat:</strong> no flagship benchmark table against Claude/GPT on the model card; treat vendor capability claims as unproven.</p>
+          <div class="sources"><a href="https://onthewire.ai/article/z-ai-releases-glm-5-4-s-weights-with-a-security-review-for-large-model-hosting-b" target="_blank" rel="noopener">On The Wire ↗</a><a href="https://tomai.uk/en/articles/zai-glm-5-4-open-weights-754b-december-2026" target="_blank" rel="noopener">Tomai ↗</a></div>
+        </article>
+
+        <article class="story half" id="sap-pigment" data-cat="lead">
+          <div class="meta"><span class="tag">Deals · SAP / Pigment</span><span>Announced Dec 22, widely covered Dec 23, 2026</span><span class="caveat">Price press-reported</span></div>
+          <h3>SAP in exclusive talks to acquire Pigment at a reported ~$3B</h3>
+          <p>Paris-based Pigment makes AI enterprise planning software, passed <strong>$100M annualized revenue</strong>, and raised at a $2.3B valuation in October.</p>
+          <p><strong>Why it matters:</strong> at the reported price it would be SAP's largest acquisition since Qualtrics, and a sign legacy enterprise software is buying AI-native planning rather than building it.</p>
+          <p><strong>Caveat:</strong> terms undisclosed; $3B (CNBC source) / €3B (FT sources) are press-reported, and closing needs works-council consultation and regulatory approvals, expected H1 2027.</p>
+          <div class="sources"><a href="https://www.computerweekly.com/news/366656043/SAP-poised-to-add-3bn-AI-Pigment-to-palette" target="_blank" rel="noopener">Computer Weekly ↗</a><a href="https://preipodata.com/news/sap-exclusive-talks-acquire-pigment/" target="_blank" rel="noopener">PreIPOData ↗</a></div>
+        </article>
+
+        <article class="story half" id="palo-alto-terra" data-cat="lead">
+          <div class="meta"><span class="tag">Deals · Palo Alto Networks</span><span>Dec 23, 2026</span><span class="caveat">Price press-reported</span></div>
+          <h3>Palo Alto Networks to acquire Terra Security, reported ~$550M</h3>
+          <p>Terra's AI agent swarms continuously simulate attacks to find exploitable vulnerabilities; it will fold into Palo Alto's Cortex platform and Unit 42 services.</p>
+          <p><strong>Why it matters:</strong> offensive AI security is consolidating into the big platforms as open hacking tools proliferate.</p>
+          <p><strong>Caveat:</strong> price undisclosed by the companies ($550M is Calcalist via TechCrunch); Terra had raised $38M; close expected fiscal Q3 2027.</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html" target="_blank" rel="noopener">PR Newswire ↗</a></div>
+        </article>
+
+        <article class="story full" id="prime-intellect" data-cat="lead">
+          <div class="meta"><span class="tag">Agents · Prime Intellect</span><span>Announced Dec 22, reported Dec 23, 2026</span><span class="caveat">Company-reported figures</span></div>
+          <h3>Prime Intellect says agents ran a 1,024-H100 pretraining run</h3>
+          <p>INTELLECT-5-mini (87B total, 3.6B active per token) trained on <strong>5.5T tokens over 5.5 days</strong> at a reported <strong>91.6% goodput</strong>, with an operator agent monitoring the cluster and handling failure recovery and agents writing most custom GPU kernels; the pretraining team was three people formed less than two months earlier.</p>
+          <p><strong>Why it matters:</strong> a concrete claim that agents can operate fragile training infrastructure, not just write code.</p>
+          <p><strong>Caveats:</strong> company-reported figures, failure count and goodput method undisclosed, no weights/code/data released yet, and “no human intervention” covers infrastructure only.</p>
+          <div class="sources"><a href="https://www.techtimes.com/articles/332904/20261223/ai-agents-ran-1024-gpu-pretraining-cluster-prime-intellect-says-failure-count-undisclosed.htm" target="_blank" rel="noopener">Tech Times ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="products">
+      <div class="section-head"><div class="section-no">02 / PRODUCTS &amp; AGENTS</div><h2>Prebuilt agents, computer-use Droids, and 3D builds</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="openai-agents-api" data-cat="products">
+          <div class="meta"><span class="tag">Products · OpenAI</span><span>Dec 23, 2026</span><span class="caveat">Beta, no accuracy figures</span></div>
+          <h3>OpenAI adds three prebuilt Agents API agents</h3>
+          <p>Code review, CI failure diagnosis, and security review agents drawn from OpenAI's internal engineering tools, with read-only GitHub access; none can merge, approve, patch, or retry jobs.</p>
+          <p><strong>Caveat:</strong> beta, and OpenAI published no accuracy figures.</p>
+          <div class="sources"><a href="https://developers.openai.com/api/docs/guides/agents-api/configuration" target="_blank" rel="noopener">OpenAI docs ↗</a><a href="https://www.midnightai.dev/2026/12/openai-agents-api-prebuilt-agents.html" target="_blank" rel="noopener">Midnight AI ↗</a></div>
+        </article>
+
+        <article class="story half" id="factory-composite" data-cat="products">
+          <div class="meta"><span class="tag">Products · Factory</span><span>Dec 23, 2026</span><span class="caveat">Terms undisclosed</span></div>
+          <h3>Factory acquires Composite for computer-use Droids</h3>
+          <p>Co-founder Charlie Deane and team join so Factory's Droid coding agents can click and type across browser and desktop apps, not just edit codebases.</p>
+          <p><strong>Caveat:</strong> terms undisclosed; full computer use is a goal, not a shipped feature.</p>
+          <div class="sources"><a href="https://agentdex.app/news/2026-12-24/" target="_blank" rel="noopener">Agentdex roundup ↗</a></div>
+        </article>
+
+        <article class="story half" id="claude-3d-builds" data-cat="products">
+          <div class="meta"><span class="tag">Products · Claude</span><span>Surfaced Dec 23, 2026</span><span class="caveat">Launch date differs across reports</span></div>
+          <h3>Claude 3D Builds in beta</h3>
+          <p>Describe an object or share a photo/sketch/CAD file, test the editable 3D model in simulation, export STL/3MF/STEP to print or build; Pro/Max/Ultra.</p>
+          <p><strong>Caveat:</strong> some reports date the launch to the Dec 21 Claude 5.6 release — the exact launch date differs across reports (Dec 21 vs Dec 23 beta surfacing).</p>
+          <div class="sources"><a href="https://lumofyi.com/en/daily/2026-12-24/" target="_blank" rel="noopener">Lumo FYI ↗</a></div>
+        </article>
+
+        <article class="story half" id="also-shipped" data-cat="products">
+          <div class="meta"><span class="tag">Products · Roundup</span><span>Dec 23, 2026</span></div>
+          <h3>Also shipped/noted Dec 23</h3>
+          <ul>
+            <li>Google Antigravity v2.43.0 opens Remote Agents to all personal plans.</li>
+            <li>Cognition offers 30 days of free Devin (up to Devin Max usage) to ChatGPT users redeemed by Jan 3.</li>
+            <li>GitHub Security Lab released the free <code>gh secure</code> CLI extension.</li>
+          </ul>
+          <div class="sources"><a href="https://arun477.github.io/feed/release/" target="_blank" rel="noopener">Release feed ↗</a><a href="https://agentdex.app/news/2026-12-24/" target="_blank" rel="noopener">Agentdex roundup ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">03 / FUNDING &amp; PHYSICAL AI</div><h2>Factory automation money and smaller rounds</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="mujin" data-cat="funding">
+          <div class="meta"><span class="tag">Funding · Mujin</span><span>Dec 22, 2026</span></div>
+          <h3>Mujin raises $168M Series D extension</h3>
+          <p><strong>$70M equity</strong> from DENSO, Hulic, Mizuho Capital and others plus <strong>$98M debt</strong>, cumulative $579M, to scale MujinOS factory and warehouse automation.</p>
+          <div class="sources"><a href="https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation" target="_blank" rel="noopener">Mujin ↗</a></div>
+        </article>
+
+        <article class="story half" id="smaller-rounds" data-cat="funding">
+          <div class="meta"><span class="tag">Funding · Roundup</span><span>Dec 23, 2026</span><span class="caveat">LionsBot single-sourced</span></div>
+          <h3>Smaller Dec 23 rounds</h3>
+          <ul>
+            <li><strong>LionsBot $84.4M Series B2</strong> backed by Freudenberg Group for autonomous cleaning/physical AI — single-sourced in this research.</li>
+            <li><strong>Avartha $7M</strong> led by Air Street for real-time AI agents.</li>
+            <li><strong>Galaxies $4M seed</strong> from Google AI Futures Fund for synthetic-consumer ad testing.</li>
+            <li><strong>Foundry Robotics $40M debt</strong> from Erebor.</li>
+            <li><strong>BionIT Labs €6.7M</strong> for bionic/robotic hands.</li>
+          </ul>
+          <div class="sources"><a href="https://dailyaibrief.com/categories/funding-mergers-acquisitions" target="_blank" rel="noopener">Daily AI Brief ↗</a><a href="https://worldonomics.in/singapore-robot-startup-lionsbot-raises-us84-4-million/" target="_blank" rel="noopener">Worldonomics (LionsBot) ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">04 / RESEARCH</div><h2>NMR agents, a learning chip, and claimed proofs</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="nmr-agents" data-cat="research">
+          <div class="meta"><span class="tag">Research · Google</span><span>Dec 23, 2026</span><span class="caveat">Small curated benchmark, preprint</span></div>
+          <h3>Google Research NMR agents rank the right molecule first in 19 of 20 tests</h3>
+          <p>A Gemini 4 Argon multi-agent system with deterministic chemistry gates and an NMR simulator hit <strong>95% top-1</strong> exact structure match and <strong>100% top-3</strong>.</p>
+          <p><strong>Caveat:</strong> small curated 20-compound benchmark, half chosen because a single agent found them hard; preprint, not a lab trial.</p>
+          <div class="sources"><a href="https://atomspark.dev/2026/12/23/google-ai-ranks-the-correct-molecular-structure-first-in-19-of-20-nmr-tests/" target="_blank" rel="noopener">AtomSpark ↗</a></div>
+        </article>
+
+        <article class="story half" id="memristive-chip" data-cat="research">
+          <div class="meta"><span class="tag">Research · Nature</span><span>Dec 23, 2026</span><span class="caveat">Simulated demonstrations</span></div>
+          <h3>Nature: a memristive chip learns a cognitive map on-chip and plans with it</h3>
+          <p>Local prediction instead of backpropagation, <strong>25x</strong> vector-matrix speed vs the chip's own CPU and <strong>36.7x</strong> peak energy efficiency.</p>
+          <p><strong>Caveat:</strong> demonstrations are simulated mazes and Tower of Hanoi.</p>
+          <div class="sources"><a href="https://blog.dfrchain.com/memristive-chip-cognitive-map-on-chip-training-planning-nature-dec-2026/" target="_blank" rel="noopener">DFR Chain blog ↗</a></div>
+        </article>
+
+        <article class="story full" id="math-proofs" data-cat="research">
+          <div class="meta"><span class="tag">Research · arXiv</span><span>Dec 23, 2026</span><span class="caveat">Claimed only, unverified</span></div>
+          <h3>Claimed AI-assisted math proofs</h3>
+          <p>Two Dec 23 arXiv announcements: Thompson's group F is not automatic (ChatGPT 6.2/6.3 credited, author-supplied Lean verification), and Pisier's 1981 dichotomy proved with an AI-generated proof per the authors.</p>
+          <p><strong>Caveat:</strong> claimed only, no independent third-party check yet.</p>
+          <div class="sources"><a href="https://arxiv.org/abs/2612.37669" target="_blank" rel="noopener">arXiv: Thompson's group F ↗</a><a href="https://arxiv.org/abs/2612.36542" target="_blank" rel="noopener">arXiv: Pisier's dichotomy ↗</a><a href="https://github.com/jaredec/todayinai/issues/333" target="_blank" rel="noopener">Today in AI sweep ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">Altman proposal</span><p>Whether any lawmaker picks up Altman's federal-agency proposal, or the White House existing-laws approach stands.</p></div>
+        <div class="watch-item"><span class="date">Nvidia–Hugging Face</span><p>EU Commission review (announced Dec 21) still awaits Nvidia's formal notification; U.S. senators pressed DOJ this week.</p></div>
+        <div class="watch-item"><span class="date">SAP–Pigment</span><p>SAP–Pigment works-council consultation and whether terms get disclosed.</p></div>
+        <div class="watch-item"><span class="date">GLM-5.4</span><p>Independent benchmarks of GLM-5.4 and whether the $1B licence threshold chills hosting.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Reported deal prices (SAP–Pigment ~$3B/€3B, Palo Alto–Terra ~$550M) are press-sourced; both deals' terms are officially undisclosed and neither has closed.</li>
+          <li>Altman's “substantially slowed” claim has no metric; his agency is a proposal, not legislation.</li>
+          <li>Prime Intellect's goodput and no-intervention claims are company-reported with the failure count undisclosed.</li>
+          <li>GLM-5.4 capability comparisons are vendor/reviewer-cited; its licence is custom, not open-source in the MIT sense.</li>
+          <li>Math results are claimed proofs awaiting independent verification. LionsBot's round is single-sourced here. Claude 3D Builds' exact launch date differs across reports (Dec 21 vs Dec 23 beta surfacing).</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are press-reported, company-reported, single-source, or otherwise unverified — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Thursday, December 24, 2026. Coverage window Wednesday, December 23, 2026, plus significant late-breaking items from the last 48 hours. Reported prices and company-reported numbers are labeled as such; single-source items are flagged in place.<br><a href="https://zanyaziz.github.io/ai-news-newsletter/" target="_blank" rel="noopener">Browse the newsletter archive ↗</a></div>
+      <div>AI News — December 24, 2026.<br>14 items across 4 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

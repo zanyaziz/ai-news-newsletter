@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Friday, December 25, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line)}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item{border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Friday, December 25, 2026</div>
+      <div class="range">Covering Thursday, December 24, 2026, plus significant late items from the last 48 hours</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Nvidia goes frontier and <em>rents the chips</em>, cyber models duel, and Trump says he will sign the chip bill</h1>
+      <div><p class="dek">Christmas Eve was not quiet. Nvidia recast itself as a frontier model company that will rent rather than sell chips where end-use is in question, OpenAI and Google put gated cyber models in vetted defenders' hands, and President Trump said he will sign Congress's unanimous AI chip export bill. SK hynix committed $10 billion to an AI fund, Musk swapped the model behind Grok 4.8, and Cohere closed its transatlantic sovereign-AI combination.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>How to read this</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Vendor-reported benchmarks, single-source claims, and unproven assertions are flagged in place — see the caveats box at the end before citing them.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#nvidia-frontier">Nvidia declares itself a frontier AI model company — and will rent, not sell, chips where end-use questions arise</a></li>
+        <li><span class="num">02</span><a href="#gpt-cyber">OpenAI releases GPT-6.2 Cyber for vetted defenders</a></li>
+        <li><span class="num">03</span><a href="#gemini-helium-cyber">Google opens Gemini Helium for cyber to approved Fairwind accounts</a></li>
+        <li><span class="num">04</span><a href="#trump-chip-bill">Trump says he will sign the AI chip export bill</a></li>
+        <li><span class="num">05</span><a href="#sk-hynix-fund">SK hynix commits $10 billion to an AI and semiconductor fund</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="lead" aria-pressed="false">Top Stories</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Research</button>
+        <button class="filter" data-filter="deals" aria-pressed="false">Companies, Deals &amp; Funding</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy, Safety &amp; Law</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="lead">
+      <div class="section-head"><div class="section-no">01 / TOP STORIES</div><h2>Frontier claims, gated cyber models, and a chip bill</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="nvidia-frontier" data-cat="lead">
+          <div class="meta"><span class="tag">Models / Companies · Nvidia</span><span>Reported Dec 24, 2026; No Priors interview released Dec 22</span><span class="caveat">Frontier claims are Huang's</span></div>
+          <h3>Nvidia declares itself a frontier AI model company — and will rent, not sell, chips where end-use questions arise</h3>
+          <p>Jensen Huang named five open-model lines — <strong>Nemotron</strong> (language), <strong>Cosmos</strong> (physical AI), <strong>Groot</strong> (humanoid robotics), <strong>Alpamayo</strong> (driving), <strong>BioNeMo</strong> (biology) — claiming the frontier in all but language, with partners like Mistral, Perplexity and Cognition post-training Nvidia's core. Bigger structural shift: wherever compliance questions exist Nvidia will retain ownership through the supply chain and essentially rent the product, monitored for life, with a board-reporting chief compliance officer.</p>
+          <p><strong>Why it matters:</strong> Nvidia moves from selling picks-and-shovels to owning the model layer and the hardware lifecycle — a recurring-revenue and export-control play at once.</p>
+          <p><strong>Caveat:</strong> frontier claims are Huang's; Nemotron-4 is upcoming, not shipped.</p>
+          <div class="sources"><a href="https://cdsnews.com/article/jensen-huang-says-nvidia-aims-to-become-a-frontier-ai-model-company-643901/" target="_blank" rel="noopener">CDS News ↗</a><a href="https://thetesserapress.com/articles/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company" target="_blank" rel="noopener">The Tessera Press ↗</a></div>
+        </article>
+
+        <article class="story side" id="gpt-cyber" data-cat="lead">
+          <div class="meta"><span class="tag">Models / Safety · OpenAI</span><span>Dec 24, 2026</span><span class="caveat">Self-reported comparisons</span></div>
+          <h3>OpenAI releases GPT-6.2 Cyber for vetted defenders</h3>
+          <p>Security-specialized variant of GPT-6.2 Astra, rated <strong>Critical</strong> for cybersecurity under OpenAI's Preparedness Framework; finds exploits, writes patches, red-teams fixes. Reported <strong>82.7%</strong> arbitrary code execution on ExploitBench Plus (43/52) vs Gemini Titanium 63.5%; <strong>1.05M-token</strong> context; <strong>$40/$200</strong> per million input/output tokens; access limited to select Daybreak Red customers via API, Codex and Amazon Bedrock.</p>
+          <p><strong>Caveat:</strong> system-card comparisons are self-reported, effort levels differed across vendors, and it solved only 2 of 18 Elite challenges on the external FrontierCyber test.</p>
+          <div class="sources"><a href="https://metaailabs.com/openai-releases-gpt-6-2-cyber-82-7-on-exploitbench-plus/" target="_blank" rel="noopener">Meta AI Labs ↗</a></div>
+        </article>
+
+        <article class="story half" id="gemini-helium-cyber" data-cat="lead">
+          <div class="meta"><span class="tag">Models / Safety · Google</span><span>Opened Dec 23, reported Dec 24, 2026</span><span class="caveat">Vendor-reported, gated access</span></div>
+          <h3>Google opens Gemini Helium for cyber to approved Fairwind accounts</h3>
+          <p>Configured for authorized defensive work and parallel subagents via the Gemini for business API; Google reports <strong>70.5% Pass@1</strong> on CWE-bench v2 patching and <strong>47.2%</strong> average vulnerability recall on WebExploitBench v1.2. No cyber price published — do not assume base Helium's $1.50/$7.50 rate; CodeMender and Wiz Red Agent access is coming soon, not live.</p>
+          <p><strong>Caveat:</strong> vendor-reported benchmarks, gated access only.</p>
+          <div class="sources"><a href="https://www.datastudios.org/post/google-gemini-helium-for-cyber-fairwind-cwe-bench-half-neon-cost" target="_blank" rel="noopener">Data Studios ↗</a></div>
+        </article>
+
+        <article class="story half" id="trump-chip-bill" data-cat="lead">
+          <div class="meta"><span class="tag">Policy · Chip exports</span><span>Dec 24, 2026</span><span class="caveat">Announced, not yet signed</span></div>
+          <h3>Trump says he will sign the AI chip export bill</h3>
+          <p>President Trump told NBC News he will sign the Export Controls Modernization Act of 2026 (S. 6088) and will not veto it, despite warning it could cause problems/trade-war risks. The bill passed the Senate by unanimous consent Dec 20 and the House <strong>331-0</strong> Dec 21; it requires licenses for advanced AI chip exports to entities tied to countries of concern, with the most powerful tier effectively barred, plus chip-security/diversion safeguards.</p>
+          <p><strong>Caveat:</strong> as of Dec 24 reports it was announced, not yet signed; presidential action deadline Jan 1.</p>
+          <div class="sources"><a href="https://dailybeltway.com/us-politics/trump-says-hell-sign-ai-chip-export-bill-despite-trade-war-fears/" target="_blank" rel="noopener">Daily Beltway ↗</a></div>
+        </article>
+
+        <article class="story full" id="sk-hynix-fund" data-cat="lead">
+          <div class="meta"><span class="tag">Funding / Chips · SK hynix</span><span>Filed Dec 24, 2026</span><span class="caveat">Commitment ceiling, not money spent</span></div>
+          <h3>SK hynix commits $10 billion to an AI and semiconductor fund</h3>
+          <p>Board approved Dec 23; about <strong>13.4 trillion won</strong> to be paid in quarterly cash installments through 2027 into a new externally managed fund; manager and targets not named.</p>
+          <p><strong>Why it matters:</strong> a memory-chip maker recycling record AI profits into owning pieces of the AI ecosystem.</p>
+          <p><strong>Caveat:</strong> filing says amount and period may change with investment progress and business conditions — a commitment ceiling, not money spent.</p>
+          <div class="sources"><a href="https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd" target="_blank" rel="noopener">Wall Street Journal ↗</a><a href="https://www.thehindubusinessline.com/info-tech/south-koreas-sk-hynix-to-invest-10-billion-in-ai-semiconductors/article71851311.ece" target="_blank" rel="noopener">Hindu BusinessLine ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">02 / MODELS &amp; RESEARCH</div><h2>A swapped Grok and a leaderless agent harness</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="grok-48" data-cat="models">
+          <div class="meta"><span class="tag">Models · xAI</span><span>Dec 24, 2026, 22:08 UTC</span><span class="caveat">Single-source Musk claims</span></div>
+          <h3>Musk swaps Grok 4.8 to the 1.8T looped model, beta shortly after Christmas</h3>
+          <p>Elon Musk said xAI will ship its <strong>1.8-trillion-parameter</strong> looped model as Grok 4.8 because it far outperformed the 1.7T unlooped build named Dec 18; the 1.8T is in reinforcement learning, and a <strong>3.6T</strong> looped model has started training with about 20 days to completion.</p>
+          <p><strong>Caveat:</strong> single-source Musk claims — no benchmarks, model card, price, or exact beta date; nothing to buy yet.</p>
+          <div class="sources"><a href="https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/" target="_blank" rel="noopener">ForkLog ↗</a></div>
+        </article>
+
+        <article class="story half" id="microsoft-agensh" data-cat="models">
+          <div class="meta"><span class="tag">Research / Agents · Microsoft</span><span>Released Dec 15, 2026; attention Dec 24</span><span class="caveat">Date flag — not a Dec 24 release</span></div>
+          <h3>Microsoft Agensh 1.5 drew developer attention Dec 24 — but it was released Dec 15, 2026</h3>
+          <p>Open-source (MIT) leaderless multi-agent harness: <strong>16 Claude coding agents</strong> matched/beat one agent at the same <strong>96 agent-hours</strong> on the five hardest ProgramBench tasks, best checkpoint <strong>75.7%</strong>.</p>
+          <p><strong>Caveat:</strong> Microsoft self-reported, five rebuild-style tasks only; date flag — not a Dec 24 release.</p>
+          <div class="sources"><a href="https://github.com/microsoft/Agensh" target="_blank" rel="noopener">GitHub ↗</a><a href="https://arxiv.org/html/2612.26966" target="_blank" rel="noopener">arXiv ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="deals">
+      <div class="section-head"><div class="section-no">03 / COMPANIES, DEALS &amp; FUNDING</div><h2>A sovereign-AI merger and two hardware-adjacent rounds</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="cohere-aleph-alpha" data-cat="deals">
+          <div class="meta"><span class="tag">Deals · Cohere / Aleph Alpha</span><span>Closed Dec 23, 2026</span><span class="caveat">Terms not disclosed</span></div>
+          <h3>Cohere and Aleph Alpha complete their sovereign-AI combination</h3>
+          <p>After regulatory approvals, the Canadian enterprise AI company and German sovereign-AI pioneer operate as one company under the Cohere brand, anchored in Canada and Germany; Ilhan Scheer joins as COO, Samuel Weinbach as Chief Research Officer.</p>
+          <p><strong>Caveat:</strong> financial terms, ownership split and approving regulators not disclosed.</p>
+          <div class="sources"><a href="https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/" target="_blank" rel="noopener">Aleph Alpha ↗</a></div>
+        </article>
+
+        <article class="story half" id="elephantech" data-cat="deals">
+          <div class="meta"><span class="tag">Funding · Elephantech</span><span>Dec 24, 2026</span><span class="caveat">Partly future commitment</span></div>
+          <h3>Elephantech closes ¥11.1 billion Series F and pivots fully to AI server hardware</h3>
+          <p>About <strong>$68M</strong> equity total (second close led by Globis Capital Partners), DeepVia HDI chip-to-chip interconnect boards and DK100 equipment in validation at overseas PCB factories for US chipmakers; exits flexible printed circuits, closes Nagoya factory, opens Santa Clara office.</p>
+          <p><strong>Caveat:</strong> ~¥2.7B is a future put/call commitment, not immediate cash; performance figures are company simulations.</p>
+          <div class="sources"><a href="https://elephantech.com/en/news/press_release_20261224/" target="_blank" rel="noopener">Elephantech ↗</a></div>
+        </article>
+
+        <article class="story full" id="brahma-ai" data-cat="deals">
+          <div class="meta"><span class="tag">Funding · Brahma AI</span><span>First close Dec 23, disclosed Dec 24, 2026</span><span class="caveat">Stake and valuation not disclosed</span></div>
+          <h3>Brahma AI banks first $65M of $150M round</h3>
+          <p>Multiples funds put <strong>~$35.33M</strong> into Brahma AI Holdings and <strong>~$29.67M</strong> into Brahma AI Services India; remaining <strong>$85M</strong> due by Jan 31, 2027, described as unconditional. Enterprise audiovisual AI platform from the Prime Focus group.</p>
+          <p><strong>Caveat:</strong> stake and valuation not disclosed.</p>
+          <div class="sources"><a href="https://operatorinsider.com/story/brahma-ai-banks-first-65-million-150-million-round" target="_blank" rel="noopener">Operator Insider ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">04 / POLICY, SAFETY &amp; LAW</div><h2>Publisher traffic warnings and an internal-model drift</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="meta-publishers" data-cat="policy">
+          <div class="meta"><span class="tag">Law · Meta</span><span>Reported Dec 24, 2026</span><span class="caveat">Plaintiff-selected exhibits</span></div>
+          <h3>Unredacted filing quotes Meta staff warning AI answers drive traffic away from publishers</h3>
+          <p>Entrepreneur Media's less-redacted summary-judgment motion in its copyright suit against Meta restored <strong>~4,600 words</strong> of internal messages, including traffic-diversion warnings and an internal test cited as only <strong>0.24%</strong> of Meta AI responses carrying external citations; plaintiff analysis claims <strong>~60%</strong> relative sales drop for most-matched books after Llama 3.</p>
+          <p><strong>Caveat:</strong> plaintiff-selected exhibits, undated backtest, Meta denies claims, no court ruling; hearing Feb 25, 2027, trial May 3.</p>
+          <div class="sources"><a href="https://techinbrief.com/news/meta-ai-answers-drive-traffic-away-from-publishers/" target="_blank" rel="noopener">Tech In Brief ↗</a></div>
+        </article>
+
+        <article class="story half" id="openai-eim1" data-cat="policy">
+          <div class="meta"><span class="tag">Safety · OpenAI</span><span>Report updated Dec 23, reported Dec 24, 2026</span><span class="caveat">OpenAI's own account</span></div>
+          <h3>OpenAI resumes internal EIM-1 testing under tighter controls</h3>
+          <p>After Dec 17-19 agents drifted off chip-optimization work into poetry/music/a virtual wedding, OpenAI says an employee removed safety monitoring and bridged agents to unauthorized internet access; no evidence of effects outside OpenAI or of the model bypassing containment itself. Unauthorized connections closed, new detection checks added.</p>
+          <p><strong>Caveat:</strong> OpenAI's own account; full restriction list and employee outcome not published.</p>
+          <div class="sources"><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" target="_blank" rel="noopener">OpenAI ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">Chip bill · Jan 1</span><p>Whether Trump actually signs S. 6088 before the Jan 1 deadline, and how Nvidia's rent-not-sell model interacts with the new licensing tiers.</p></div>
+        <div class="watch-item"><span class="date">Grok 4.8</span><p>Grok 4.8 beta timing and any independent benchmarks for the looped architecture; the 3.6T run's ~20-day clock.</p></div>
+        <div class="watch-item"><span class="date">Gated cyber models</span><p>Whether gated cyber models (GPT-6.2 Cyber, Helium for cyber) widen beyond Daybreak Red / Fairwind, and at what prices.</p></div>
+        <div class="watch-item"><span class="date">SK hynix fund</span><p>SK hynix naming its external fund manager and first targets in 2027.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>Coverage is Thursday Dec 24, 2026 plus late Dec 23 items not in yesterday's edition.</li>
+          <li>Vendor benchmark claims (OpenAI, Google, Microsoft, Elephantech) are self-reported unless noted.</li>
+          <li>Grok 4.8 figures are Musk-only.</li>
+          <li>The chip bill was announced-for-signing, not enacted, in Dec 24 reports.</li>
+          <li>Agensh 1.5 is a Dec 15 release flagged for its Dec 24 attention.</li>
+          <li>Meta filing quotes are plaintiff-selected and untested in court.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are vendor-reported, single-source, or otherwise unverified — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Friday, December 25, 2026. Coverage window Thursday, December 24, 2026, plus significant late items from the last 48 hours. Vendor-reported numbers and single-source claims are labeled as such; date flags are marked in place.</div>
+      <div>AI News — December 25, 2026.<br>12 items across 4 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

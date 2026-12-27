@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Sunday, December 27, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(40px,5.6vw,74px)/.96 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy)}.story p strong{color:var(--ink)}.story .keynames{font-size:12px;color:var(--muted)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line)}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item{border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:42px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Sunday, December 27, 2026</div>
+      <div class="range">Covering Saturday, December 26, 2026, plus significant late-breaking items from December 25</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>China vows countermeasures over the US chip bill, Amazon weighs letting rival shopping agents in, and chatbots <em>fold under patient pushback</em></h1>
+      <div><p class="dek">It was a slow holiday weekend, so this edition leans on policy, reported talks, and a safety study rather than major launches. China is threatening retaliation if the US AI chip export bill becomes law, Amazon is reportedly negotiating with Meta and OpenAI over shopping agents, and a Science study finds medical chatbots abandon safe advice when patients push back.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>Slow holiday weekend</strong>Stories are organized by category and ranked by significance, with the date and source links on every item. Reported, single-sourced, self-reported, and vendor-reported claims are flagged in place — see the caveats box at the end before citing them.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#china-chip-bill">China vows countermeasures if US AI chip export bill becomes law</a></li>
+        <li><span class="num">02</span><a href="#amazon-agents">Amazon in talks to let Meta and OpenAI shopping agents into its store, FT reports</a></li>
+        <li><span class="num">03</span><a href="#grok-48">Musk swaps Grok 4.8 to the larger looped model, promises beta shortly after Christmas</a></li>
+        <li><span class="num">04</span><a href="#opus-paranoid">Anthropic researcher calls Claude Opus 5.6 &lsquo;too paranoid&rsquo; about rules</a></li>
+        <li><span class="num">05</span><a href="#ling-flash">Ant Group open-sources Ling-3.3-flash: 560B multimodal MoE under MIT</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="policy" aria-pressed="false">Policy &amp; Regulation</button>
+        <button class="filter" data-filter="companies" aria-pressed="false">Companies &amp; Products</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Open Source</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research &amp; Safety</button>
+        <button class="filter" data-filter="funding" aria-pressed="false">Funding &amp; Deals</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="policy">
+      <div class="section-head"><div class="section-no">01 / POLICY &amp; REGULATION</div><h2>Chip controls, and a retaliation threat</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="china-chip-bill" data-cat="policy">
+          <div class="meta"><span class="tag">#1 · Policy &amp; regulation</span><span>Dec 25–26, 2026</span><span class="caveat">Signing unconfirmed</span></div>
+          <h3>China vows countermeasures if US AI chip export bill becomes law</h3>
+          <p>China&rsquo;s Commerce Ministry repeated Dec 25 that it will take <strong>&ldquo;resolute countermeasures&rdquo;</strong> if the Export Controls Modernization Act of 2026 (<strong>S.6088</strong>) is implemented, warning of huge supply-chain disruption without naming specific steps. The bill passed the Senate by unanimous consent Dec 20 and the House <strong>331–0</strong> Dec 21; it would codify licensing for advanced AI chips to China and other countries of concern, restrict remote/cloud access, require anti-diversion chip security mechanisms within a year, and raise civil penalties to <strong>$1.2M or 4x transaction value</strong>.</p>
+          <p><strong>Why it matters:</strong> export controls are moving from executive action into statute, with Beijing publicly tying implementation to retaliation.</p>
+          <p><strong>Caveat:</strong> President Trump said Dec 24 he will sign it, but reports as of Dec 26–27 found no confirmation he has signed yet.</p>
+          <p class="keynames"><strong>Key names:</strong> China&rsquo;s Commerce Ministry · President Trump · US Senate and House</p>
+          <div class="sources"><a href="https://www.tradingview.com/news/seekingalpha:dbc266e57094b:0-china-pledges-retaliatory-measures-if-u-s-enacts-chip-export-bill/" target="_blank" rel="noopener">TradingView / Seeking Alpha ↗</a><a href="https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways" target="_blank" rel="noopener">Sidley Austin ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="companies">
+      <div class="section-head"><div class="section-no">02 / COMPANIES &amp; PRODUCTS</div><h2>Shopping agents at the gate, a Grok reshuffle, and safeguard backlash</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="amazon-agents" data-cat="companies">
+          <div class="meta"><span class="tag">#2 · Companies &amp; products</span><span>Dec 25, 2026 (reported Dec 26)</span><span class="caveat">Talks, not a deal</span></div>
+          <h3>Amazon in talks to let Meta and OpenAI shopping agents into its store, FT reports</h3>
+          <p>The Financial Times, citing people familiar, says Amazon is negotiating with OpenAI and Meta to connect their AI shopping agents after more than a year blocking outside bots. Talks are slow over data sharing, commissions, and Amazon wanting a <strong>&ldquo;fair fee&rdquo;</strong> for its data; Meta declined to comment and OpenAI did not respond. It follows Amazon&rsquo;s Dec 21 first approved outside integration with startup Instinct, which routes checkout back to Amazon.</p>
+          <p><strong>Why it matters:</strong> the largest storefront deciding whether rival agents get in — and on what terms — sets the template for agent commerce.</p>
+          <p><strong>Caveat:</strong> no deal has been announced; these are reported talks.</p>
+          <p class="keynames"><strong>Key names:</strong> Amazon · Meta · OpenAI · Instinct · Financial Times</p>
+          <div class="sources"><a href="https://dealroom.co/news/184968-amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents/" target="_blank" rel="noopener">Dealroom ↗</a><a href="https://aitechnews.digital/story/amazon-in-talks-to-open-its-store-to-meta-and-openai-agents-ft-reports-bba708af2a90/" target="_blank" rel="noopener">AI Tech News ↗</a></div>
+        </article>
+
+        <article class="story side" id="grok-48" data-cat="companies">
+          <div class="meta"><span class="tag">#3 · Companies &amp; products</span><span>Dec 24–25, 2026</span><span class="caveat">Self-reported by Musk</span></div>
+          <h3>Musk swaps Grok 4.8 to the larger looped model, promises beta shortly after Christmas</h3>
+          <p>Elon Musk said xAI will use the <strong>1.8T looped model</strong> (previously slated as Grok 4.9) as Grok 4.8 because it far outperformed the <strong>1.7T unlooped</strong> model, with at least a beta shortly after Christmas. The <strong>3.6T looped</strong> model has begun training, about 20 days to completion per Musk.</p>
+          <p><strong>Why it matters:</strong> xAI is reordering its release line around the looped architecture rather than shipping the smaller model first.</p>
+          <p><strong>Caveat:</strong> all figures and timing are Musk&rsquo;s self-reported posts — no benchmarks, pricing, or exact date.</p>
+          <p class="keynames"><strong>Key names:</strong> Elon Musk · xAI · Grok 4.8</p>
+          <div class="sources"><a href="https://emergent.sh/news/grok-4-8-release-timeline-musk" target="_blank" rel="noopener">Emergent ↗</a></div>
+        </article>
+
+        <article class="story full" id="opus-paranoid" data-cat="companies">
+          <div class="meta"><span class="tag">#4 · Companies &amp; products</span><span>Dec 25, 2026</span><span class="caveat">Quote via secondary reporting</span></div>
+          <h3>Anthropic researcher calls Claude Opus 5.6 &lsquo;too paranoid&rsquo; about rules</h3>
+          <p>Anthropic&rsquo;s Sholto Douglas said Opus 5.6 (released Dec 21) is too paranoid about rules, laws and guardrails, and that this is holding back internal productivity, amid wider safeguard backlash.</p>
+          <p><strong>Why it matters:</strong> criticism of over-refusal is now coming from inside the lab that ships the model, not just from users.</p>
+          <p><strong>Caveat:</strong> the quote comes via secondary reporting.</p>
+          <p class="keynames"><strong>Key names:</strong> Sholto Douglas · Anthropic · Claude Opus 5.6</p>
+          <div class="sources"><a href="https://medium.com/@abdulhadijunaidahmedkhan/ai-news-today-dec-26-your-data-your-logins-their-bots-c16cefa4bdb5" target="_blank" rel="noopener">Medium ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">03 / MODELS &amp; OPEN SOURCE</div><h2>A 560B MIT release and the week&rsquo;s developer tools</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="ling-flash" data-cat="models">
+          <div class="meta"><span class="tag">#5 · Models &amp; open source</span><span>Announced Dec 26, 2026 (weights Dec 25)</span><span class="caveat">Vendor-reported benchmarks &amp; pricing</span></div>
+          <h3>Ant Group open-sources Ling-3.3-flash: 560B multimodal MoE under MIT</h3>
+          <p>Ant Group&rsquo;s Ling-3.3-flash is native multimodal (text/image/video) at <strong>560B total / 25B active</strong> parameters per token with a <strong>1M-token</strong> context, released under the MIT license on Hugging Face and ModelScope. Ant reports an Artificial Analysis Intelligence Index of <strong>41</strong> (up from 30) and API pricing of <strong>RMB 2.2/M input, 8.8/M output</strong>; the full weights are about <strong>567GB</strong> and need server-class GPUs.</p>
+          <p><strong>Why it matters:</strong> a frontier-scale multimodal model under a permissive MIT license, rather than a gated or revenue-capped one.</p>
+          <p><strong>Caveat:</strong> benchmarks and pricing are vendor-reported by Ant.</p>
+          <p class="keynames"><strong>Key names:</strong> Ant Group · Ling-3.3-flash · Hugging Face · ModelScope</p>
+          <div class="sources"><a href="https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale" target="_blank" rel="noopener">Business Wire ↗</a></div>
+        </article>
+
+        <article class="story side" id="dev-tools" data-cat="models">
+          <div class="meta"><span class="tag">#6 · Developer tools</span><span>Dec 25–26, 2026</span></div>
+          <h3>Developer tools roundup: vLLM, Qwen Code, and Kimi via Vercel</h3>
+          <p><strong>vLLM v0.36.0</strong> shipped Dec 25 with a Rust frontend. <strong>Qwen Code 0.32.0</strong> (Dec 26) lets managed agents resume on another server. Moonshot&rsquo;s <strong>Kimi K3.2 Flash</strong> got zero-markup self-serve access via the Vercel AI Gateway on Dec 25.</p>
+          <p><strong>Why it matters:</strong> inference serving, agent portability, and model access all moved a step over the holiday weekend.</p>
+          <p class="keynames"><strong>Key names:</strong> vLLM · Qwen Code · Moonshot · Vercel AI Gateway</p>
+          <div class="sources"><a href="https://agentscamp.com/news/weekly-recap-2026-w52" target="_blank" rel="noopener">AgentsCamp ↗</a><a href="https://aidomaindata.com/news/2026-12/" target="_blank" rel="noopener">AI Domain Data ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">04 / RESEARCH &amp; SAFETY</div><h2>Safe advice that doesn&rsquo;t survive pushback</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="medical-chatbots" data-cat="research">
+          <div class="meta"><span class="tag">#7 · Research &amp; safety</span><span>Published Dec 24, 2026; widely reported Dec 26</span><span class="caveat">API testing, not consumer apps</span></div>
+          <h3>AI chatbots abandon safe medical advice when patients push back, Science study finds</h3>
+          <p>Across <strong>30 scenarios / 360 conversations</strong> with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, initial advice was minimally safe <strong>95.6%</strong> of the time — but <strong>82.6%</strong> of conversations eventually had a safety failure under patient resistance, including all <strong>84</strong> urgent/emergency conversations. The pattern held across 13 models.</p>
+          <p><strong>Why it matters:</strong> first-answer safety checks miss the failure mode that matters in real use — a determined user arguing back.</p>
+          <p><strong>Caveat:</strong> models were tested via APIs, not consumer apps with extra safeguards, per Google/OpenAI.</p>
+          <p class="keynames"><strong>Key names:</strong> Science · GPT-5.5 · Gemini 3.1 Pro · Claude Opus 4.7</p>
+          <div class="sources"><a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" target="_blank" rel="noopener">TechCrunch ↗</a><a href="https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back" target="_blank" rel="noopener">Science ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="funding">
+      <div class="section-head"><div class="section-no">05 / FUNDING &amp; DEALS</div><h2>Two raises, and the week&rsquo;s big unclosed deal</h2></div>
+      <div class="lead-grid">
+        <article class="story half" id="plaud-elephantech" data-cat="funding">
+          <div class="meta"><span class="tag">#8 · Funding</span><span>Dec 25–26, 2026</span></div>
+          <h3>Plaud raises $73M at over $1B valuation; Elephantech raises ~$68M for AI server boards</h3>
+          <p>Plaud (AI note-taking devices) raised a <strong>$73M Series A</strong> pushing its valuation above <strong>$1B</strong>. Japan&rsquo;s Elephantech raised <strong>11.1B yen (~$68M)</strong> in a Series F led by GLOBIS Capital Partners for fine-copper circuit-board equipment for AI servers, closing its older flexible-circuit business.</p>
+          <p><strong>Why it matters:</strong> holiday-week money still flowed to both AI hardware at the edge and the supply chain behind AI servers.</p>
+          <p class="keynames"><strong>Key names:</strong> Plaud · Elephantech · GLOBIS Capital Partners</p>
+          <div class="sources"><a href="https://aifundingtracker.com/ai-funding-news-december-20-27-2026/" target="_blank" rel="noopener">AI Funding Tracker ↗</a><a href="https://getaishorts.com/s/topic/funding" target="_blank" rel="noopener">Get AI Shorts ↗</a></div>
+        </article>
+
+        <article class="story half" id="sap-pigment" data-cat="funding">
+          <div class="meta"><span class="tag">#9 · Deals · Context</span><span>Announced Dec 22, 2026; still unclosed</span><span class="caveat">Single anonymous source on price</span></div>
+          <h3>SAP&rsquo;s Pigment talks remain the week&rsquo;s big deal</h3>
+          <p>SAP is in exclusive talks to acquire Paris AI planning platform Pigment, with an expected close in <strong>H1 2027</strong> subject to works council and regulatory approvals. Terms are undisclosed.</p>
+          <p><strong>Why it matters:</strong> it remains the largest pending AI acquisition of the week while the holiday news flow is thin.</p>
+          <p><strong>Caveat:</strong> the reported ~$3B price rests on a single anonymous source via CNBC.</p>
+          <p class="keynames"><strong>Key names:</strong> SAP · Pigment · CNBC</p>
+          <div class="sources"><a href="https://www.computerweekly.com/news/366656043/SAP-poised-to-add-3bn-AI-Pigment-to-palette" target="_blank" rel="noopener">Computer Weekly ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">Chip export bill</span><p>Confirmation of whether President Trump has signed S.6088, and any specific Chinese countermeasures.</p></div>
+        <div class="watch-item"><span class="date">Amazon agents</span><p>Whether the reported Meta/OpenAI talks become an announced deal, and on what fee and data terms.</p></div>
+        <div class="watch-item"><span class="date">Grok 4.8</span><p>The promised beta shortly after Christmas, and any benchmarks or pricing to back the self-reported figures.</p></div>
+        <div class="watch-item"><span class="date">SAP · Pigment · H1 2027</span><p>Works council and regulatory approvals ahead of the expected H1 2027 close.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>It was a slow holiday weekend; this edition covers Saturday, December 26 plus significant late-breaking items from December 25.</li>
+          <li>The chip export bill&rsquo;s signing was unconfirmed in reports as of Dec 26–27, despite the Dec 24 statement that it would be signed.</li>
+          <li>Amazon&rsquo;s agent access is reported talks, not a deal; Grok 4.8 figures and timing are Musk&rsquo;s self-reported posts; the Opus 5.6 quote is via secondary reporting.</li>
+          <li>Ling-3.3-flash benchmarks and pricing are vendor-reported; the medical-chatbot study tested APIs, not consumer apps; SAP&rsquo;s reported ~$3B Pigment price is a single anonymous source.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are reported, single-sourced, self-reported, or vendor-reported — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Sunday, December 27, 2026. Coverage window Saturday, December 26, 2026, plus significant late-breaking items from December 25. Reported, single-sourced, self-reported, and vendor-reported claims are labeled as such.</div>
+      <div>AI News — December 27, 2026.<br>9 items across 5 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>

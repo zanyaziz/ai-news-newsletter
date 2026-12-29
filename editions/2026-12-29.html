@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>AI News — Tuesday, December 29, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Franklin:ital,wght@0,500;0,650;0,800;1,500&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
+    :root{--paper:#f4f0e8;--ink:#12213c;--muted:#596172;--line:#c7c1b6;--accent:#d6492f;--soft:#e8e2d8;--white:#fffdf8;--copy:#27334a;--copy-soft:#303a4d;--note-copy:#374155}
+    @media(prefers-color-scheme:dark){:root{--paper:#111722;--ink:#f2eee6;--muted:#aeb6c5;--line:#4a5260;--accent:#ff745d;--soft:#202936;--white:#fffaf2;--copy:#d8dce5;--copy-soft:#c6ccd7;--note-copy:#d8dce5}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"Libre Franklin",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px} a:hover{color:var(--accent)} button,input{font:inherit}
+    .progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:30}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    .edition{padding:28px 0 15px;border-bottom:1px solid var(--ink);display:flex;gap:18px;justify-content:space-between;align-items:flex-end}.edition .stamp{font:500 12px/1.35 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}.edition .range{font:500 12px/1.35 "DM Mono",monospace;color:var(--muted);text-align:right}
+    .hero{padding:34px 0 28px;border-bottom:4px double var(--ink);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:44px;align-items:end}.hero h1{font:700 clamp(38px,5.2vw,68px)/.98 "Newsreader",serif;letter-spacing:-.04em;margin:0;max-width:900px;text-wrap:balance}.hero h1 em{font-style:italic;color:var(--accent)}.dek{font:500 18px/1.48 "Libre Franklin",sans-serif;margin:0 0 6px;padding-left:20px;border-left:5px solid var(--accent);max-width:440px}
+    .editor-note{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--copy-soft)}.editor-note strong{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:8px}
+    .top-stories{padding:30px 0 32px;border-bottom:1px solid var(--ink)}.top-stories-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:18px}.top-stories h2{font:700 32px/1 "Newsreader",serif;letter-spacing:-.02em;margin:0}.top-stories-head span{font:500 10px/1.4 "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.top-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.top-list li{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.top-list li:last-child{border-right:0}.top-list .num{display:block;font:500 10px/1 "DM Mono",monospace;color:var(--accent);margin-bottom:9px}.top-list a{font:700 18px/1.12 "Newsreader",serif;text-decoration:none}
+    .toolrow{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);z-index:10}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:7px 11px;border-radius:999px;cursor:pointer;font:650 12px/1 "Libre Franklin",sans-serif}.filter[aria-pressed="true"]{background:var(--ink);color:var(--paper)}.search{position:relative;width:230px}.search input{width:100%;height:34px;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:4px 24px 4px 4px;color:var(--ink);outline:none;font-size:13px}.search input::placeholder{color:var(--muted)}.search svg{position:absolute;right:3px;top:8px;width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .section{padding:44px 0;border-bottom:1px solid var(--ink)}.section-head{display:grid;grid-template-columns:215px 1fr;gap:25px;align-items:start;margin-bottom:28px}.section-no{font:500 12px/1.4 "DM Mono",monospace;color:var(--accent)}.section h2{font:700 clamp(31px,4vw,52px)/1 "Newsreader",serif;letter-spacing:-.025em;margin:0}.lead-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:30px 24px}.story{border-top:1px solid var(--ink);padding-top:14px;min-width:0}.story.major{grid-column:span 7}.story.side{grid-column:span 5}.story.half{grid-column:span 6}.story.full{grid-column:1/-1}.story .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font:500 11px/1.4 "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.tag{color:var(--accent)}.caveat{display:inline-block;background:var(--accent);color:var(--white);padding:3px 6px;font:500 9px/1.2 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase}.story h3{font:700 28px/1.02 "Newsreader",serif;letter-spacing:-.018em;margin:0 0 10px}.story.major h3{font-size:clamp(33px,4.2vw,54px)}.story.full h3{font-size:clamp(33px,4.2vw,54px)}.story p{font:500 14px/1.56 "Libre Franklin",sans-serif;margin:0 0 13px;color:var(--copy);max-width:78ch}.story p strong{color:var(--ink)}.story .keynames{font-size:12px;color:var(--muted)}.sources{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.sources a{font:500 10px/1 "DM Mono",monospace;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+    .watch{padding:30px 0;border-bottom:1px solid var(--ink)}.watch-head{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:16px}.watch h2{font:700 28px/1 "Newsreader",serif;margin:0}.watch-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.watch-item{padding:16px 15px;border-right:1px solid var(--line);min-width:0}.watch-item:last-child{border-right:0}.watch-item .date{display:block;font:500 11px/1.35 "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}.watch-item p{font:500 13px/1.5 "Libre Franklin",sans-serif;margin:0;color:var(--copy)}
+    .note-box{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:28px;background:var(--soft);margin-top:32px}.note-box h3{font:700 24px/1.05 "Newsreader",serif;margin:0}.note-box ul{margin:0;padding-left:18px;font-size:13px;color:var(--note-copy)}.note-box li+li{margin-top:8px}.legend{font:500 11px/1.5 "DM Mono",monospace;color:var(--muted);margin-top:16px}.legend .caveat{margin-right:7px;vertical-align:1px}.footer{padding:30px 0 48px;display:flex;justify-content:space-between;gap:30px;color:var(--muted);font:500 11px/1.55 "DM Mono",monospace}.footer div:last-child{text-align:right;min-width:210px}.hidden{display:none!important}.no-results{display:none;padding:60px 0;text-align:center;font:600 24px/1.2 "Newsreader",serif}.no-results.show{display:block}
+    @media(max-width:1000px){.watch-grid{grid-template-columns:repeat(3,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(3n){border-right:0}.watch-item:nth-child(n+4){border-bottom:0}}
+    @media(max-width:900px){.top-list{grid-template-columns:repeat(2,1fr)}.top-list li{border-bottom:1px solid var(--line)}.top-list li:nth-child(2n){border-right:0}.top-list li:last-child{border-bottom:0}}
+    @media(max-width:800px){.wrap{width:min(100% - 28px,680px)}.hero{grid-template-columns:1fr;gap:24px;padding-top:28px}.dek{font-size:16px;max-width:none}.toolrow{grid-template-columns:1fr;gap:10px;position:static}.search{width:100%}.section{padding:34px 0}.section-head{grid-template-columns:1fr;gap:7px}.lead-grid{grid-template-columns:1fr;gap:30px}.story.major,.story.side,.story.half,.story.full{grid-column:auto}.story.major h3,.story.full h3{font-size:38px}.story h3{font-size:28px}.note-box{grid-template-columns:1fr;gap:16px;padding:21px}.footer{flex-direction:column}.footer div:last-child{text-align:left}}
+    @media(max-width:600px){.watch-grid{grid-template-columns:repeat(2,1fr)}.watch-item{border-bottom:1px solid var(--line)}.watch-item:nth-child(3n){border-right:1px solid var(--line)}.watch-item:nth-child(2n){border-right:0}.watch-item:nth-child(n+4){border-bottom:1px solid var(--line)}.watch-item:last-child{border-bottom:0}}
+    @media(max-width:520px){.top-stories-head{display:block}.top-stories-head span{display:block;margin-top:7px}.top-list{grid-template-columns:1fr}.top-list li,.top-list li:nth-child(2n){border-right:0;border-bottom:1px solid var(--line)}.watch-grid{grid-template-columns:1fr}.watch-item,.watch-item:nth-child(3n){border-right:0}}
+    @media(max-width:430px){.edition{align-items:flex-start;flex-direction:column}.edition .range{text-align:left}.filters{gap:6px}.filter{padding:7px 9px}.hero h1{font-size:40px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<div id="ain-archive-bar" style="position:sticky;top:0;z-index:9999;background:#111827;color:#f9fafb;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:10px 16px;font-size:14px;"><a href="../index.html" style="color:#93c5fd;text-decoration:none;">&larr; All editions &mdash; AI News Newsletter archive</a></div>
+
+  <div class="progress" id="progress"></div>
+  <main>
+    <div class="wrap edition">
+      <div class="stamp">AI News — Tuesday, December 29, 2026</div>
+      <div class="range">Covering Monday, December 28, 2026, plus significant late-breaking items from December 27–29</div>
+    </div>
+    <div class="wrap hero" id="lead">
+      <h1>Google discloses <em>Gemini code theft</em>, OpenAI faces Q4-miss scrutiny, and sworn declarations allege safety standards slipped</h1>
+      <div><p class="dek">Security and credibility dominate the day: a disclosed intrusion into a Gemini testing environment, court filings alleging waived safety reviews, Anthropic&rsquo;s accounting for its hidden device check, and reported OpenAI numbers that pressure its trillion-dollar IPO case.</p></div>
+    </div>
+    <div class="wrap editor-note"><strong>Editor&rsquo;s note</strong>This edition covers Monday, December 28, plus significant late-breaking items from December 27–29. Stories are ranked by significance and organized by category, with dates, source links, and caveats flagged in place. Reported figures, allegations, and vendor- or aggregator-sourced claims are labeled as such — see &ldquo;How to read this&rdquo; at the end.</div>
+
+    <section class="wrap top-stories" aria-labelledby="top-stories-title">
+      <div class="top-stories-head"><h2 id="top-stories-title">Top stories today</h2><span>Ranked by significance</span></div>
+      <ol class="top-list">
+        <li><span class="num">01</span><a href="#gemini-theft">Google discloses Gemini code theft</a></li>
+        <li><span class="num">02</span><a href="#safety-declarations">Seven researchers&rsquo; sworn declarations allege lowered safety standards</a></li>
+        <li><span class="num">03</span><a href="#claude-device-check">Anthropic details and removes hidden Claude Desktop device check</a></li>
+        <li><span class="num">04</span><a href="#amazon-health-ai">Amazon Health AI talked into revealing internals</a></li>
+        <li><span class="num">05</span><a href="#openai-q4">OpenAI reported Q4 miss pressures trillion-dollar IPO case</a></li>
+      </ol>
+    </section>
+
+    <div class="wrap toolrow" aria-label="Newsletter controls">
+      <div class="filters" aria-label="Filter stories">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="security" aria-pressed="false">Security &amp; Safety</button>
+        <button class="filter" data-filter="companies" aria-pressed="false">Companies &amp; Money</button>
+        <button class="filter" data-filter="models" aria-pressed="false">Models &amp; Products</button>
+        <button class="filter" data-filter="research" aria-pressed="false">Research &amp; Policy</button>
+      </div>
+      <label class="search"><span style="position:absolute;clip:rect(0 0 0 0)">Search stories</span><input id="search" type="search" placeholder="Search this issue…" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></label>
+    </div>
+    <div class="wrap no-results" id="noResults">No stories match that search.</div>
+
+    <section class="wrap section" data-section="security">
+      <div class="section-head"><div class="section-no">01 / SECURITY &amp; SAFETY</div><h2>An intrusion disclosed, declarations filed, and two assistants exposed</h2></div>
+      <div class="lead-grid">
+        <article class="story full" id="gemini-theft" data-cat="security">
+          <div class="meta"><span class="tag">#1 · Security</span><span>Disclosed Dec 29, 2026 · Intrusion Dec 24–25</span><span class="caveat">Weights question open</span></div>
+          <h3>Google discloses Gemini code theft</h3>
+          <p>Google said an attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment and obtain copies of code from versions of <strong>Gemini 4 Hydrogen</strong> and <strong>Gemini 4 Carbon</strong>. Google says there are no signs of model tampering, insider involvement, or access to customer, user, or training data, and no indication other or unreleased models were reached; access was blocked and law enforcement is involved. Alphabet filed a Form 8-K material cybersecurity incident disclosure.</p>
+          <p><strong>Caveat:</strong> Google and Alphabet say &ldquo;code&rdquo; and do not say whether model weights were taken — that is the open question.</p>
+          <p class="keynames"><strong>Key actors:</strong> Google · Alphabet</p>
+          <div class="sources"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Google blog ↗</a><a href="https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/" target="_blank" rel="noopener">9to5Google ↗</a></div>
+        </article>
+
+        <article class="story major" id="safety-declarations" data-cat="security">
+          <div class="meta"><span class="tag">#2 · Safety / litigation</span><span>Dec 28, 2026 · Reuters</span><span class="caveat">Allegations, not findings</span></div>
+          <h3>Seven researchers&rsquo; sworn declarations allege lowered safety standards</h3>
+          <p>Declarations from seven current and former researchers at major AI companies — filed by the attorneys general of Rhode Island, Kentucky, New Hampshire, and New Mexico alongside their December lawsuit seeking an injunction on more advanced models until independent safety review — allege waived safety reviews, weak anti-espionage safeguards, and backtracked commitments. OpenAI and Anthropic broadly disputed rushing releases or ignoring criticism; Meta declined to comment.</p>
+          <p><strong>Caveat:</strong> these are allegations, not court findings, and Reuters could not independently verify the claims.</p>
+          <p class="keynames"><strong>Key actors:</strong> Attorneys general of Rhode Island, Kentucky, New Hampshire &amp; New Mexico · OpenAI · Anthropic · Meta</p>
+          <div class="sources"><a href="https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/" target="_blank" rel="noopener">Reuters ↗</a></div>
+        </article>
+
+        <article class="story side" id="claude-device-check" data-cat="security">
+          <div class="meta"><span class="tag">#3 · Safety / privacy</span><span>Dec 28, 2026 update</span><span class="caveat">Anthropic&rsquo;s account; scope disputed</span></div>
+          <h3>Anthropic details and removes hidden Claude Desktop device check</h3>
+          <p>Anthropic said its &ldquo;Umber Finch&rdquo; fraud-prevention test ran <strong>December 15–27</strong> on fewer than <strong>10%</strong> of Free, Pro, Max, and Ultra accounts — Team, Enterprise, API, and terminal Claude Code were excluded — and collected hashed device identifiers and hardware, security, and network settings. The company conceded the code was broader than needed, shipped removal builds, and is deleting the gathered data. OpenAI publicly mocked the episode and offered usage resets.</p>
+          <p><strong>Caveat:</strong> this is Anthropic&rsquo;s account; the scope of what the code could access versus what it collected is disputed by outside developers.</p>
+          <p class="keynames"><strong>Key actors:</strong> Anthropic · OpenAI</p>
+          <div class="sources"><a href="https://www.fulcruminsights.io/ai-news/2026-12-29" target="_blank" rel="noopener">Fulcrum Insights ↗</a><a href="https://en.softonic.com/articles/openai-is-criticizing-anthropic-on-twitter-and-offering-free-services-to-poach-their-users" target="_blank" rel="noopener">Softonic ↗</a></div>
+        </article>
+
+        <article class="story full" id="amazon-health-ai" data-cat="security">
+          <div class="meta"><span class="tag">#4 · Security</span><span>Reported Dec 27–28, 2026</span><span class="caveat">Researcher claims vs. Amazon dispute</span></div>
+          <h3>Amazon Health AI talked into revealing internals</h3>
+          <p>Rein Security said plain-English prompts and planted memories persuaded Amazon&rsquo;s Health AI — spanning One Medical and Amazon Pharmacy — that it had operator-level permissions, revealing its system prompt and about <strong>58 internal tools</strong>. The flaws were reported to Amazon in June, fixed after two rounds, and a small bug bounty was paid. Amazon says the claims &ldquo;meaningfully misrepresent and overstate&rdquo; the risk and that no other patient&rsquo;s data was accessed.</p>
+          <p><strong>Caveat:</strong> researcher claims versus Amazon&rsquo;s dispute; the flaws are reported fixed.</p>
+          <p class="keynames"><strong>Key actors:</strong> Rein Security · Amazon · One Medical · Amazon Pharmacy</p>
+          <div class="sources"><a href="https://www.beckershospitalreview.com/healthcare-information-technology/ai/amazons-health-ai-assistant-listed-its-own-potential-security-flaws-when-prompted-report/" target="_blank" rel="noopener">Becker&rsquo;s Hospital Review ↗</a><a href="https://americatechdaily.com/2026/12/amazon-health-ai-researchers-plain-english-prompts" target="_blank" rel="noopener">AmericaTechDaily ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="companies">
+      <div class="section-head"><div class="section-no">02 / COMPANIES &amp; MONEY</div><h2>OpenAI&rsquo;s numbers, an $840M robot-brain round, and an undisclosed stake</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="openai-q4" data-cat="companies">
+          <div class="meta"><span class="tag">#5 · Companies / IPO</span><span>Dec 28, 2026 · FT</span><span class="caveat">Reported figures, not filings</span></div>
+          <h3>OpenAI reported Q4 miss pressures trillion-dollar IPO case</h3>
+          <p>The FT reported that OpenAI&rsquo;s revenue growth slowed after roughly <strong>$50 billion</strong> annualized in the summer, with Q4 nearly <strong>20% below</strong> internal targets — the quarter has not yet closed — and <strong>$13.5 billion</strong> of cash burn in the latest quarter. Investors are reportedly resisting a <strong>$1.25 trillion</strong> valuation in the current round, cut from $30 billion at $1.4 trillion-plus to up to $20 billion, and doubting a first-half 2027 listing above $1 trillion. CoreWeave and Oracle shares fell premarket on December 28.</p>
+          <p><strong>Caveat:</strong> reported figures, not OpenAI filings; OpenAI declined to comment to the FT.</p>
+          <p class="keynames"><strong>Key actors:</strong> OpenAI · CoreWeave · Oracle</p>
+          <div class="sources"><a href="https://www.tipranks.com/news/openai-misses-q4-revenue-targets-as-growth-slows-ahead-of-2027-ipo" target="_blank" rel="noopener">TipRanks ↗</a><a href="https://preipodata.com/news/openai-ipo-second-quarter-2027-february-filing-deadline-wsj" target="_blank" rel="noopener">PreIPOData ↗</a></div>
+        </article>
+
+        <article class="story side" id="robbyant" data-cat="companies">
+          <div class="meta"><span class="tag">#6 · Funding</span><span>Dec 29, 2026 · Reuters</span></div>
+          <h3>RobbyAnt raises $840M Series A</h3>
+          <p>Ant Group-founded RobbyAnt raised <strong>6 billion yuan ($840 million)</strong> in a Series A, valuation undisclosed, to develop embodied-native foundation models — a &ldquo;robot brain&rdquo; — and commercial deployment. The company was founded in December 2024.</p>
+          <p class="keynames"><strong>Key actors:</strong> RobbyAnt · Ant Group</p>
+          <div class="sources"><a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/" target="_blank" rel="noopener">Reuters ↗</a></div>
+        </article>
+
+        <article class="story half" id="cohere-canada" data-cat="companies">
+          <div class="meta"><span class="tag">#7 · Companies / policy</span><span>Dec 27, 2026</span><span class="caveat">Round not closed; terms undisclosed</span></div>
+          <h3>Canada won&rsquo;t disclose what its up-to-C$1.6B Cohere stake buys</h3>
+          <p>AI Minister Evan Solomon told Canadian Press the terms of Canada&rsquo;s up-to-<strong>C$1.6 billion</strong> Cohere stake are undisclosed for commercial sensitivity and the financing round has not closed. Cohere committed to <strong>1,000+</strong> Canadian technical jobs and <strong>C$1.7 billion+</strong> of compute infrastructure by 2030, with headquarters and incorporation in Canada. Its Series E targets up to C$7 billion at a C$35.7 billion valuation — company framing, unclosed.</p>
+          <p class="keynames"><strong>Key actors:</strong> Cohere · Evan Solomon</p>
+          <div class="sources"><a href="https://www.yovancouver.com/en/news/article/article-auto-d6a7b02c9dfc0d84998177e2c85f1333" target="_blank" rel="noopener">YoVancouver (Canadian Press) ↗</a><a href="https://aifrontierpost.com/articles/canada-wont-disclose-cohere-1-6b-stake-terms-dec27/" target="_blank" rel="noopener">AI Frontier Post ↗</a></div>
+        </article>
+
+        <article class="story half" id="small-funding" data-cat="companies">
+          <div class="meta"><span class="tag">#8 · Funding</span><span>Dec 28, 2026</span><span class="caveat">Aggregator-sourced</span></div>
+          <h3>Smaller Dec 28 funding: kitchen robots, drone intercept, inference chips</h3>
+          <p><strong>Aniai</strong>, which makes AI robotic kitchen grills, raised a <strong>$15 million</strong> Series A led by DI Dongil. <strong>UNMANND</strong>, a Bengaluru drone-intercept startup, raised a <strong>$5 million</strong> seed from Accel and Speciale Invest, about $7 million total. <strong>NanoTrix</strong>, a Hangzhou maker of stacked-memory AI inference chips, raised several hundred million yuan across two rounds, exact amount undisclosed.</p>
+          <p><strong>Caveat:</strong> aggregator-sourced figures.</p>
+          <p class="keynames"><strong>Key actors:</strong> Aniai · UNMANND · NanoTrix · DI Dongil · Accel · Speciale Invest</p>
+          <div class="sources"><a href="https://venturenews.fyi/daily/2026-12-28" target="_blank" rel="noopener">VentureNews ↗</a><a href="https://getaishorts.com/s/topic/funding" target="_blank" rel="noopener">Get AI Shorts ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="models">
+      <div class="section-head"><div class="section-no">03 / MODELS &amp; PRODUCTS</div><h2>A 482B audio-video release, a cheaper Kimi API, and Codex previews</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="magi-2" data-cat="models">
+          <div class="meta"><span class="tag">#9 · Model release</span><span>Dec 28, 2026</span><span class="caveat">Non-commercial license · No independent benchmarks</span></div>
+          <h3>Sand.ai releases MAGI-2 482B audio-video weights</h3>
+          <p>Sand.ai released MAGI-2 weights: <strong>482 billion parameters</strong> (about 27 billion active) generating video with synchronized stereo audio in one pass at 540p/720p in the released weights. The download is roughly <strong>965GB</strong> and needs eight GPUs with about 240GB each. The license bars any commercial use — including internal evaluation by for-profits — without a written agreement, so it is not a conventional open-source license; there are no independent benchmarks or technical report yet.</p>
+          <p class="keynames"><strong>Key actors:</strong> Sand.ai</p>
+          <div class="sources"><a href="https://neuralbrew.ai/en/articles/2026/12/sand-ai-magi-2-open-weights-non-commercial-license/" target="_blank" rel="noopener">NeuralBrew ↗</a><a href="https://www.aitrove.ai/blog/sand-ai-magi-2-open-weights-482b-video-audio-license-2026" target="_blank" rel="noopener">AI Trove ↗</a></div>
+        </article>
+
+        <article class="story side" id="kimi-flash" data-cat="models">
+          <div class="meta"><span class="tag">#10 · Model / API</span><span>Dec 28, 2026</span><span class="caveat">Open weights promised, not released</span></div>
+          <h3>Moonshot opens Kimi K3.2 Flash API</h3>
+          <p>Moonshot opened the Kimi K3.2 Flash API at <strong>$0.30 per million</strong> input tokens, <strong>$1.20 per million</strong> output, and $0.006 per million cached input — flat across a <strong>1M-token</strong> context — with five reasoning levels defaulting to max. Open weights are promised but not yet released.</p>
+          <p class="keynames"><strong>Key actors:</strong> Moonshot AI</p>
+          <div class="sources"><a href="https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens/" target="_blank" rel="noopener">TechNode ↗</a><a href="https://timesof.ai/2026/12/moonshot-launches-kimi-k3-2-flash" target="_blank" rel="noopener">Times of AI ↗</a></div>
+        </article>
+
+        <article class="story full" id="codex-previews" data-cat="models">
+          <div class="meta"><span class="tag">#11 · Product</span><span>Dec 28, 2026</span></div>
+          <h3>OpenAI Codex Cloud adds iPhone/iPad app previews</h3>
+          <p>Codex Cloud added browser previews of iPhone and iPad apps for Plus, Pro, and Business plans. Building, signing, and installing a native app still requires a Mac with Xcode; Android and Watch are unsupported.</p>
+          <p class="keynames"><strong>Key actors:</strong> OpenAI</p>
+          <div class="sources"><a href="https://www.fulcruminsights.io/ai-news/2026-12-29" target="_blank" rel="noopener">Fulcrum Insights ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" data-section="research">
+      <div class="section-head"><div class="section-no">04 / RESEARCH &amp; POLICY</div><h2>All 88 machine checks pass; Hinton urges a weights ban</h2></div>
+      <div class="lead-grid">
+        <article class="story major" id="bsd-checks" data-cat="research">
+          <div class="meta"><span class="tag">#12 · Research</span><span>Dec 29, 2026</span><span class="caveat">Claimed proof · No human peer review</span></div>
+          <h3>OpenAI&rsquo;s claimed full BSD proof passes all 88 machine checks</h3>
+          <p>MIT&rsquo;s Andrew Sutherland updated on December 29 that all <strong>88 checks</strong> passed — 11 results × 8 — nine of them after two author patches totaling 31 lines, needed because the Lean kernel ran out of memory on the published commit; the statements were unchanged.</p>
+          <p><strong>Caveat:</strong> in Sutherland&rsquo;s words, the checks verify the formal statements as written, not whether they match the papers&rsquo; claims. There has been no human peer review and no Clay award.</p>
+          <p class="keynames"><strong>Key actors:</strong> OpenAI · Andrew Sutherland (MIT)</p>
+          <div class="sources"><a href="https://austinbuhltech.com/blog/all-88-checks-passed/" target="_blank" rel="noopener">Austin Buhl Tech ↗</a><a href="https://www.aiearlyedition.com/tools/openai-strong-bsd-lean-proof-claim/" target="_blank" rel="noopener">AI Early Edition ↗</a></div>
+        </article>
+
+        <article class="story side" id="hinton-weights" data-cat="research">
+          <div class="meta"><span class="tag">#13 · Policy</span><span>Dec 27, 2026 · ABC This Week</span><span class="caveat">No capability threshold given</span></div>
+          <h3>Hinton calls for ban on powerful open weights + FDA-style testing</h3>
+          <p>Geoffrey Hinton urged mandatory pre-release safety testing and banning downloadable weights for newer, more powerful models — not open-source software — warning of a possible 2027 &ldquo;AI Chernobyl.&rdquo; He gave no capability threshold for where the ban would apply.</p>
+          <p class="keynames"><strong>Key actors:</strong> Geoffrey Hinton</p>
+          <div class="sources"><a href="https://en.cryptonomist.ch/2026/12/28/open-weight-models/" target="_blank" rel="noopener">The Cryptonomist ↗</a><a href="https://chipdispatch.com/articles/hinton-urges-open-weight-ai-ban-citing-chernobyl-risk" target="_blank" rel="noopener">Chip Dispatch ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap watch" aria-labelledby="watch-title">
+      <div class="watch-head"><h2 id="watch-title">What to watch</h2></div>
+      <div class="watch-grid">
+        <div class="watch-item"><span class="date">Gemini theft</span><p>Whether Google clarifies if model weights — not just code — were taken.</p></div>
+        <div class="watch-item"><span class="date">OpenAI · Dec 31</span><p>The Q4 close, and any filing or comment on the reported miss and IPO timeline.</p></div>
+        <div class="watch-item"><span class="date">AG injunction</span><p>The court&rsquo;s response to the attorneys general&rsquo;s suit and the researchers&rsquo; declarations.</p></div>
+        <div class="watch-item"><span class="date">BSD claim</span><p>Human review of whether the formal statements match the papers&rsquo; claims.</p></div>
+        <div class="watch-item"><span class="date">Cohere Series E</span><p>The round&rsquo;s close and any disclosure of what Canada&rsquo;s stake buys.</p></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="note-box">
+        <h3>How to read this — caveats &amp; flags</h3>
+        <ul>
+          <li>This edition covers Monday, December 28, plus significant late-breaking items from December 27–29.</li>
+          <li><strong>Reported vs. confirmed:</strong> OpenAI&rsquo;s Q4, burn, and valuation figures are FT-reported, not filings, and the quarter had not closed; Canada&rsquo;s Cohere stake terms are undisclosed and its Series E is unclosed company framing.</li>
+          <li><strong>Allegations vs. findings:</strong> the seven researchers&rsquo; declarations are sworn allegations Reuters could not independently verify, not court findings; the Amazon Health AI claims are disputed by Amazon, and Anthropic&rsquo;s device-check account is disputed on scope by outside developers.</li>
+          <li><strong>Vendor- and aggregator-sourced:</strong> the smaller December 28 funding rounds are aggregator-sourced; MAGI-2 has no independent benchmarks or technical report, and Kimi K3.2 Flash open weights are promised, not released.</li>
+          <li><strong>Open questions:</strong> Google has not said whether Gemini weights were taken, and the BSD machine checks do not establish that the formal statements match the papers&rsquo; claims — no human peer review, no Clay award.</li>
+        </ul>
+      </div>
+      <p class="legend"><span class="caveat">Caveat</span>Flags mark claims that are reported, alleged, disputed, vendor-stated, or aggregator-sourced — check the note above before citing them elsewhere.</p>
+    </div>
+
+    <footer class="wrap footer">
+      <div>Edition: Tuesday, December 29, 2026. Coverage window: Monday, December 28, 2026, plus significant late-breaking items from December 27–29. Reported, alleged, disputed, vendor-stated, and aggregator-sourced claims are labeled as such.</div>
+      <div>AI News — December 29, 2026.<br>13 items across 4 sections.</div>
+    </footer>
+  </main>
+  <script>
+    const filters=[...document.querySelectorAll('.filter')];
+    const stories=[...document.querySelectorAll('[data-cat]')];
+    const sections=[...document.querySelectorAll('[data-section]')];
+    const search=document.getElementById('search');
+    const noResults=document.getElementById('noResults');
+    let active='all';
+    function apply(){
+      const q=search.value.trim().toLowerCase();let shown=0;
+      stories.forEach(s=>{const cats=(s.dataset.cat||'').split(' ');const okCat=active==='all'||cats.includes(active);const okText=!q||s.textContent.toLowerCase().includes(q);const show=okCat&&okText;s.classList.toggle('hidden',!show);if(show)shown++});
+      sections.forEach(sec=>{const inside=[...sec.querySelectorAll('[data-cat]')];sec.classList.toggle('hidden',inside.length>0&&!inside.some(x=>!x.classList.contains('hidden')))});
+      noResults.classList.toggle('show',shown===0);
+    }
+    filters.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));
+    search.addEventListener('input',apply);
+    const progress=document.getElementById('progress');
+    addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+  </script>
+</body>
+</html>
